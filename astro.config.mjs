@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 const technicalNavigation=JSON.parse(readFileSync(new URL('./src/data/technical/navigation.json',import.meta.url),'utf8'));
 
 export default defineConfig({
-  site: 'https://zencodeai.github.io',
+  site: 'https://payzensecurity.ca',
   base: '/care-link-docs',
   trailingSlash: 'always',
   image: { service: passthroughImageService() },

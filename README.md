@@ -2,7 +2,7 @@
 
 An independent, responsive documentation portal for CARE-Link and CARE-Link Demo. The portal describes the two projects; it is not a crisis-support application or an authorization system.
 
-**Status:** version 0.1.0 local static release candidate with extended technical reference. The GitHub repository is public; GitHub Pages publication is authorized for the reviewed documentation artifact. Initial remote deployment is pending.
+**Status:** version 0.1.0 local static release candidate with extended technical reference. The GitHub repository is public; GitHub Pages publication is authorized for the reviewed documentation artifact. GitHub Pages is configured; the publication workflow deploys reviewed static builds.
 
 ## Start here
 
@@ -61,4 +61,4 @@ Source repositories remain read-only. Publish only reviewed synthetic-demo docum
 
 ## GitHub Pages
 
-The target project URL is https://zencodeai.github.io/care-link-docs/. The repository uses a public GitHub Pages project site with GitHub Actions as its publication source (configuration and initial deployment performed separately). The publish workflow is manually dispatched on main after source verification. Roll back by re-running a reviewed earlier release from the authorized publication process. The live-site status is recorded separately in publication evidence.
+The public project URL is https://payzensecurity.ca/care-link-docs/. GitHub redirects the default project URL (https://zencodeai.github.io/care-link-docs/) to the organization’s inherited Pages domain. HTTPS is enforced. The repository uses a public GitHub Pages project site with GitHub Actions as its publication source (configuration and initial deployment performed separately). The publish workflow is manually dispatched on main after source verification. Roll back by re-running a reviewed earlier release from the authorized publication process. The live-site status is recorded separately in publication evidence.

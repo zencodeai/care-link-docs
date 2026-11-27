@@ -36,7 +36,7 @@ for file, page in pages.items():
     for link in page.links:
         if link.startswith(("https:", "http:", "mailto:")):
             continue
-        url = urlsplit(urljoin("https://zencodeai.github.io" + prefix + str(file.relative_to(root)).removesuffix("index.html"), link))
+        url = urlsplit(urljoin("https://payzensecurity.ca" + prefix + str(file.relative_to(root)).removesuffix("index.html"), link))
         if not url.path.startswith(prefix):
             errors.append((file, link, "outside prefix"))
             continue
