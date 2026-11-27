@@ -1,0 +1,32 @@
+---
+title: "Generative AI fundamentals"
+description: "Generative models produce candidate outputs; they do not establish service facts or authority."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Generative models produce candidate outputs; they do not establish service facts or authority.
+
+## Technical explanation
+
+A model predicts output based on context and learned parameters. Even plausible, fluent text can be incomplete or unsupported. CARE-Link uses bounded generation for preparation rather than clinical decisions.
+
+Deterministic services own selected context, allowed request scope and result validation. The human sees sourced information and can edit or reject a draft.
+
+Function-specific qualification measures observed usefulness and constraints; one passing function does not qualify all generative behavior.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+No clinical validity or calibrated confidence is inferred from model fluency.
+
+Project sources: [D14 — AI high-level design](/care-link-docs/references/#source-d14); [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D52 — Actor assistance requirements](/care-link-docs/references/#source-d52); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10).
+
+## Related technical reference
+
+- [Language model and selected Qwen artifact](/care-link-docs/ai-agents/concepts/model/)
+- [AI trust and threat model](/care-link-docs/ai-agents/security/trust-model/)

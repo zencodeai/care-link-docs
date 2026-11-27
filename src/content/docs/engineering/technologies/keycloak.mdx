@@ -1,0 +1,33 @@
+---
+title: "Keycloak"
+description: "An identity and access management product supporting standards-based authentication."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Selected identity provider • scoped composition**
+
+An identity and access management product supporting standards-based authentication.
+
+## Selection, placement and operation
+
+The demo selects Keycloak/OIDC as the human identity provider family, separating authentication from business-scope decisions. Identity adapters mediate human evidence, account lifecycle and role-facing sessions.
+
+Role entitlement, ownership, assignment and consent are determined by the appropriate domain authority, not merely an identity token.
+
+The identity composition and deployment evidence distinguish product selection, configured candidate and actual observed sign-in behavior.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-keycloak" client:visible />
+
+## Boundary and evidence
+
+Identity provider availability alone does not establish business access or real-user admission.
+
+Project sources: [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D43 — Identity implementation overview](/care-link-docs/references/#source-d43); [D54 — Local design decisions](/care-link-docs/references/#source-d54).
+- [Official documentation](https://www.keycloak.org/documentation) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Human identity and sessions](/care-link-docs/security/concepts/human-identity/)
+- [OpenID Connect](/care-link-docs/engineering/technologies/oidc/)

@@ -1,0 +1,33 @@
+---
+title: "GitHub Actions"
+description: "Workflow automation for repeatable build and verification tasks."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Development and verification**
+
+Workflow automation for repeatable build and verification tasks.
+
+## Selection, placement and operation
+
+CI can verify locked dependencies, source and application behavior, and produce reviewed artifacts. It records execution independently from human or release decisions.
+
+Demo candidate verification and the documentation portal build are distinct workflows; a green portal pipeline does not qualify the demo.
+
+Artifact deployment, access and activation have their own scoped authority.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-github-actions" client:visible />
+
+## Boundary and evidence
+
+Automated CI alone cannot establish clinical, human usability or production readiness.
+
+Project sources: [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50); [M1 — CARE-Link model README and source model](/care-link-docs/references/#source-m1).
+- [Official documentation](https://docs.github.com/en/actions) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [GitHub](/care-link-docs/engineering/technologies/github/)
+- [Verification and traceability design](/care-link-docs/engineering/low-level-design/verification/)

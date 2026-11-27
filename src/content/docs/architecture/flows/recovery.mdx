@@ -1,0 +1,35 @@
+---
+title: "Protected recovery and promotion"
+description: "Restore durable state without restoring obsolete authority."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Restore durable state without restoring obsolete authority.
+
+## Data and authority flow
+
+**Information and ownership.** Recovery control owns current restrictions and promotion evidence separate from the historical store.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-recovery" />
+
+**Alternative outcomes.** Missing current authority, incompatible target or unresolved reconciliation retains restricted serving; a restored snapshot cannot approve itself.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-recovery" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29); [D48 — Recovery control implementation](/care-link-docs/references/#source-d48); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [Backup, recovery and serving design](/care-link-docs/engineering/low-level-design/recovery/)
+- [Recovery control](/care-link-docs/architecture/subsystems/recovery/)

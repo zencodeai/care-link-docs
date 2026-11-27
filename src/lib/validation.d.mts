@@ -1,0 +1,10 @@
+export type Status = 'not-tested' | 'pass' | 'fail' | 'blocked';
+export type Step = {id:string;action:string;expected:string};
+export type Scenario = {id:string;revision:string;steps:Step[]};
+export type State = {candidate:string;started:string;updated:string;results:Record<string,Status>};
+export const statuses: Status[];
+export const version:string;
+export function storageKey(scenario:Scenario,candidate:string):string;
+export function emptyState(scenario:Scenario,candidate:string):State;
+export function readState(raw:string|null,scenario:Scenario,candidate:string):State;
+export function reportFor(state:State,scenario:Scenario,baseline:unknown):unknown;

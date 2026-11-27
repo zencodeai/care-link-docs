@@ -1,0 +1,32 @@
+---
+title: "Operational architecture"
+description: "Operations preserve honest service continuity and scoped observability."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Operations preserve honest service continuity and scoped observability.
+
+## Technical explanation
+
+Operational views distinguish health, workload capacity, errors, queued work and service availability. Redacted telemetry provides evidence without becoming decision truth or broad access to business records.
+
+Optional AI unavailability does not itself stop manual service. Main application failure may permit narrow host help if current private authority is available; independently reviewed static information remains a distinct path.
+
+Recovery is a controlled promotion of a compatible target with current authority history, not merely restarting processes or loading an old backup.
+
+## Visual reference
+
+<DiagramViewer diagramId="continuity" client:visible />
+
+## Boundary and evidence
+
+Same-host power/storage failure, missing authorities and unresolved outcome evidence remain limitations.
+
+Project sources: [D16 — Reliability and operations design](/care-link-docs/references/#source-d16); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29); [D46 — Independent help implementation](/care-link-docs/references/#source-d46); [D47 — Static information implementation](/care-link-docs/references/#source-d47); [D48 — Recovery control implementation](/care-link-docs/references/#source-d48); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [Reliability and continuity](/care-link-docs/assurance/continuity/)
+- [Protected recovery and promotion](/care-link-docs/architecture/flows/recovery/)

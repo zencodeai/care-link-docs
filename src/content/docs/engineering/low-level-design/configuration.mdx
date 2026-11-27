@@ -1,0 +1,32 @@
+---
+title: "Typed configuration and release bindings"
+description: "Configuration defines compatible artifact identities, scope and operational behavior."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Configuration defines compatible artifact identities, scope and operational behavior.
+
+## Technical explanation
+
+The LLD describes versioned configuration inputs, model/prompt, policy, directory/content, application and migration compatibility. Runtime keys and credential custody remain separate from checked-in manifests.
+
+Design parameters and selected defaults are not automatically active settings. Actual candidate configuration, artifact identity and verification establish the observed environment.
+
+Later decisions preserve historical values and explicitly supersede the relevant selection.
+
+## Visual reference
+
+<DiagramViewer diagramId="deployment" client:visible />
+
+## Boundary and evidence
+
+No private configuration values or secrets should enter the static portal.
+
+Project sources: [D28 — Deployment and configuration LLD](/care-link-docs/references/#source-d28); [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D17 — Design decisions and implementation boundaries](/care-link-docs/references/#source-d17); [D5 — Current inference model decision, 20 November](/care-link-docs/references/#source-d5); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50).
+
+## Related technical reference
+
+- [Artifact and knowledge governance](/care-link-docs/governance/concepts/artifact-governance/)
+- [Technical decisions and supersession](/care-link-docs/engineering/low-level-design/decisions/)

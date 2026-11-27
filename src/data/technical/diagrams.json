@@ -1,0 +1,3651 @@
+[
+  {
+    "id": "logical",
+    "title": "Logical service architecture",
+    "description": "Conceptual responsibility view. Arrows are mediated logical relationships, not actual network routes or deployment permissions.",
+    "type": "graph",
+    "width": 1450,
+    "height": 920,
+    "nodes": [
+      {
+        "id": "actor",
+        "label": "Actor interfaces",
+        "x": 725,
+        "y": 95,
+        "route": "architecture/subsystems/actor-apps",
+        "kind": "human"
+      },
+      {
+        "id": "id",
+        "label": "Identity and access",
+        "x": 185,
+        "y": 270,
+        "route": "architecture/subsystems/edge-identity",
+        "kind": "control"
+      },
+      {
+        "id": "core",
+        "label": "Deterministic service core",
+        "x": 725,
+        "y": 270,
+        "route": "architecture/subsystems/core",
+        "kind": "control"
+      },
+      {
+        "id": "fallback",
+        "label": "Independent fallback",
+        "x": 1290,
+        "y": 95,
+        "route": "architecture/subsystems/static-info",
+        "kind": "fallback"
+      },
+      {
+        "id": "policy",
+        "label": "Policy and governance",
+        "x": 150,
+        "y": 505,
+        "route": "architecture/subsystems/policy-control",
+        "kind": "control"
+      },
+      {
+        "id": "data",
+        "label": "Data and audit gateway",
+        "x": 430,
+        "y": 505,
+        "route": "architecture/subsystems/data",
+        "kind": "data"
+      },
+      {
+        "id": "runtime",
+        "label": "Bounded agent runtime",
+        "x": 725,
+        "y": 505,
+        "route": "architecture/subsystems/runtime",
+        "kind": "ai"
+      },
+      {
+        "id": "inference",
+        "label": "Inference gateway",
+        "x": 1010,
+        "y": 505,
+        "route": "architecture/subsystems/inference",
+        "kind": "ai"
+      },
+      {
+        "id": "sim",
+        "label": "Simulated services",
+        "x": 1300,
+        "y": 505,
+        "route": "architecture/subsystems/simulators",
+        "kind": "simulation"
+      },
+      {
+        "id": "store",
+        "label": "Durable store",
+        "x": 430,
+        "y": 780,
+        "route": "engineering/technologies/postgresql",
+        "kind": "data"
+      },
+      {
+        "id": "knowledge",
+        "label": "Scoped knowledge",
+        "x": 725,
+        "y": 780,
+        "route": "architecture/subsystems/knowledge",
+        "kind": "data"
+      },
+      {
+        "id": "host",
+        "label": "Host bridge / model",
+        "x": 1010,
+        "y": 780,
+        "route": "architecture/subsystems/host-bridge",
+        "kind": "ai"
+      },
+      {
+        "id": "obs",
+        "label": "Operations",
+        "x": 1290,
+        "y": 270,
+        "route": "architecture/subsystems/jobs-telemetry",
+        "kind": "control"
+      }
+    ],
+    "edges": [
+      {
+        "source": "actor",
+        "target": "id",
+        "label": "identity",
+        "kind": "authority"
+      },
+      {
+        "source": "actor",
+        "target": "core",
+        "label": "actor commands",
+        "kind": "service"
+      },
+      {
+        "source": "actor",
+        "target": "fallback",
+        "label": "separate path",
+        "kind": "continuity"
+      },
+      {
+        "source": "core",
+        "target": "policy",
+        "label": "decision",
+        "kind": "authority",
+        "labelPoint": [
+          425,
+          350
+        ]
+      },
+      {
+        "source": "core",
+        "target": "data",
+        "label": "scoped state",
+        "kind": "data",
+        "labelPoint": [
+          530,
+          420
+        ]
+      },
+      {
+        "source": "runtime",
+        "target": "core",
+        "label": "broker requests",
+        "kind": "ai",
+        "labelPoint": [
+          725,
+          370
+        ]
+      },
+      {
+        "source": "core",
+        "target": "inference",
+        "label": "admitted inference",
+        "kind": "ai",
+        "labelPoint": [
+          925,
+          423
+        ]
+      },
+      {
+        "source": "core",
+        "target": "sim",
+        "label": "synthetic effect",
+        "kind": "service",
+        "labelPoint": [
+          1060,
+          350
+        ]
+      },
+      {
+        "source": "data",
+        "target": "store",
+        "label": "durability",
+        "kind": "data"
+      },
+      {
+        "source": "core",
+        "target": "knowledge",
+        "label": "Scoped context",
+        "kind": "data",
+        "waypoints": [
+          [
+            575,
+            335
+          ],
+          [
+            575,
+            665
+          ],
+          [
+            725,
+            665
+          ]
+        ],
+        "labelPoint": [
+          575,
+          620
+        ]
+      },
+      {
+        "source": "inference",
+        "target": "host",
+        "label": "local generation",
+        "kind": "ai"
+      },
+      {
+        "source": "core",
+        "target": "obs",
+        "label": "redacted signals",
+        "kind": "continuity",
+        "labelPoint": [
+          1005,
+          270
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Human access and separate fallback",
+        "x": 25,
+        "y": 22,
+        "width": 1400,
+        "height": 150,
+        "kind": "human"
+      },
+      {
+        "label": "Service and governance responsibilities",
+        "x": 25,
+        "y": 195,
+        "width": 1400,
+        "height": 395,
+        "kind": "service"
+      },
+      {
+        "label": "Durable and supporting responsibilities",
+        "x": 25,
+        "y": 680,
+        "width": 1400,
+        "height": 210,
+        "kind": "data"
+      }
+    ]
+  },
+  {
+    "id": "context",
+    "title": "System context",
+    "description": "Human actors interact with the private synthetic demonstrator and approved static information. No live receiving-service integrations are depicted.",
+    "type": "graph",
+    "width": 1050,
+    "height": 630,
+    "nodes": [
+      {
+        "id": "p",
+        "label": "Participant / carer",
+        "x": 160,
+        "y": 100,
+        "route": "features",
+        "kind": "human"
+      },
+      {
+        "id": "w",
+        "label": "Worker / supervisor",
+        "x": 525,
+        "y": 100,
+        "route": "features",
+        "kind": "human"
+      },
+      {
+        "id": "o",
+        "label": "Assurance roles",
+        "x": 890,
+        "y": 100,
+        "route": "governance",
+        "kind": "human"
+      },
+      {
+        "id": "d",
+        "label": "CARE-Link Demo",
+        "x": 525,
+        "y": 285,
+        "route": "projects/care-link-demo",
+        "kind": "control"
+      },
+      {
+        "id": "s",
+        "label": "Fictional receiving service",
+        "x": 160,
+        "y": 490,
+        "route": "architecture/subsystems/simulators",
+        "kind": "simulation"
+      },
+      {
+        "id": "src",
+        "label": "Reviewed reference sources",
+        "x": 525,
+        "y": 490,
+        "route": "ai-agents/concepts/knowledge",
+        "kind": "data"
+      },
+      {
+        "id": "f",
+        "label": "Independent static information",
+        "x": 890,
+        "y": 490,
+        "route": "architecture/subsystems/static-info",
+        "kind": "fallback"
+      }
+    ],
+    "edges": [
+      {
+        "source": "p",
+        "target": "d",
+        "label": "needs and choices",
+        "kind": "service"
+      },
+      {
+        "source": "w",
+        "target": "d",
+        "label": "human service",
+        "kind": "service"
+      },
+      {
+        "source": "o",
+        "target": "d",
+        "label": "scoped review",
+        "kind": "authority"
+      },
+      {
+        "source": "d",
+        "target": "s",
+        "label": "simulated coordination",
+        "kind": "service"
+      },
+      {
+        "source": "src",
+        "target": "d",
+        "label": "source-qualified context",
+        "kind": "data"
+      },
+      {
+        "source": "p",
+        "target": "f",
+        "label": "separate information",
+        "kind": "continuity"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "functional",
+    "title": "Functional architecture",
+    "description": "Business capability view: accountable actor-led service progression with optional assistance and separate assurance.",
+    "type": "graph",
+    "width": 1150,
+    "height": 650,
+    "nodes": [
+      {
+        "id": "intake",
+        "label": "Participant intake",
+        "x": 140,
+        "y": 120,
+        "route": "architecture/flows/intake",
+        "kind": "human"
+      },
+      {
+        "id": "request",
+        "label": "Human request",
+        "x": 410,
+        "y": 120,
+        "route": "architecture/flows/human-request",
+        "kind": "human"
+      },
+      {
+        "id": "handoff",
+        "label": "Worker handoff",
+        "x": 680,
+        "y": 120,
+        "route": "architecture/flows/handoff",
+        "kind": "human"
+      },
+      {
+        "id": "follow",
+        "label": "Follow-up",
+        "x": 940,
+        "y": 120,
+        "route": "architecture/flows/follow-up",
+        "kind": "human"
+      },
+      {
+        "id": "directory",
+        "label": "Service discovery",
+        "x": 140,
+        "y": 335,
+        "route": "architecture/flows/service-discovery",
+        "kind": "data"
+      },
+      {
+        "id": "consent",
+        "label": "Consent / plan",
+        "x": 410,
+        "y": 335,
+        "route": "architecture/flows/consent",
+        "kind": "control"
+      },
+      {
+        "id": "referral",
+        "label": "Simulated referral",
+        "x": 680,
+        "y": 335,
+        "route": "architecture/flows/referral",
+        "kind": "simulation"
+      },
+      {
+        "id": "audit",
+        "label": "Accountability",
+        "x": 940,
+        "y": 335,
+        "route": "architecture/flows/audit",
+        "kind": "control"
+      },
+      {
+        "id": "ai",
+        "label": "Optional AI draft",
+        "x": 410,
+        "y": 535,
+        "route": "architecture/flows/ai-preparation",
+        "kind": "ai"
+      },
+      {
+        "id": "manual",
+        "label": "Manual continuity",
+        "x": 680,
+        "y": 535,
+        "route": "assurance/continuity",
+        "kind": "fallback"
+      }
+    ],
+    "edges": [
+      {
+        "source": "intake",
+        "target": "request",
+        "label": "request help",
+        "kind": "service"
+      },
+      {
+        "source": "request",
+        "target": "handoff",
+        "label": "human acceptance",
+        "kind": "service"
+      },
+      {
+        "source": "handoff",
+        "target": "follow",
+        "label": "owned continuation",
+        "kind": "service"
+      },
+      {
+        "source": "directory",
+        "target": "consent",
+        "label": "review options",
+        "kind": "data"
+      },
+      {
+        "source": "consent",
+        "target": "referral",
+        "label": "selected scope",
+        "kind": "authority"
+      },
+      {
+        "source": "referral",
+        "target": "audit",
+        "label": "observed outcome",
+        "kind": "data"
+      },
+      {
+        "source": "handoff",
+        "target": "consent",
+        "label": "service choice",
+        "kind": "service"
+      },
+      {
+        "source": "ai",
+        "target": "handoff",
+        "label": "draft for review",
+        "kind": "ai"
+      },
+      {
+        "source": "handoff",
+        "target": "manual",
+        "label": "if optional unavailable",
+        "kind": "continuity"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "trust",
+    "title": "Defensive trust boundaries",
+    "description": "Responsibilities and trust transitions, not private network configuration. Each boundary requires independent evidence.",
+    "type": "graph",
+    "width": 1050,
+    "height": 660,
+    "nodes": [
+      {
+        "id": "human",
+        "label": "Authenticated human",
+        "x": 525,
+        "y": 90,
+        "route": "security/concepts/human-identity",
+        "kind": "human"
+      },
+      {
+        "id": "edge",
+        "label": "Identity and edge",
+        "x": 525,
+        "y": 235,
+        "route": "architecture/subsystems/edge-identity",
+        "kind": "control"
+      },
+      {
+        "id": "runtime",
+        "label": "Untrusted proposal runtime",
+        "x": 150,
+        "y": 410,
+        "route": "architecture/subsystems/runtime",
+        "kind": "ai"
+      },
+      {
+        "id": "core",
+        "label": "Service / enforcement",
+        "x": 525,
+        "y": 410,
+        "route": "architecture/subsystems/core",
+        "kind": "control"
+      },
+      {
+        "id": "policy",
+        "label": "Deterministic policy",
+        "x": 900,
+        "y": 410,
+        "route": "architecture/subsystems/policy-control",
+        "kind": "control"
+      },
+      {
+        "id": "data",
+        "label": "Scoped data custody",
+        "x": 525,
+        "y": 575,
+        "route": "architecture/subsystems/data",
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      {
+        "source": "human",
+        "target": "edge",
+        "label": "identity evidence",
+        "kind": "authority"
+      },
+      {
+        "source": "edge",
+        "target": "core",
+        "label": "scoped human action",
+        "kind": "authority"
+      },
+      {
+        "source": "runtime",
+        "target": "core",
+        "label": "mediated proposal",
+        "kind": "ai"
+      },
+      {
+        "source": "core",
+        "target": "policy",
+        "label": "deterministic evaluation",
+        "kind": "authority"
+      },
+      {
+        "source": "core",
+        "target": "data",
+        "label": "guarded operation",
+        "kind": "data"
+      }
+    ],
+    "groups": [
+      {
+        "label": "Human identity boundary",
+        "x": 290,
+        "y": 20,
+        "width": 470,
+        "height": 280,
+        "kind": "human"
+      },
+      {
+        "label": "Proposal-only boundary",
+        "x": 35,
+        "y": 330,
+        "width": 230,
+        "height": 155,
+        "kind": "ai"
+      },
+      {
+        "label": "Service authority",
+        "x": 325,
+        "y": 330,
+        "width": 705,
+        "height": 155,
+        "kind": "control"
+      },
+      {
+        "label": "Data custody boundary",
+        "x": 290,
+        "y": 500,
+        "width": 470,
+        "height": 140,
+        "kind": "data"
+      }
+    ]
+  },
+  {
+    "id": "authority",
+    "title": "Decision authority and enforcement",
+    "description": "Proposals, human dispositions, sourced facts and deterministic decisions remain separate. Monitoring observes; it does not confer permission.",
+    "type": "graph",
+    "width": 1100,
+    "height": 655,
+    "nodes": [
+      {
+        "id": "human",
+        "label": "Human authority",
+        "x": 190,
+        "y": 100,
+        "route": "governance/concepts/human-authority",
+        "kind": "human"
+      },
+      {
+        "id": "proposal",
+        "label": "AI proposer",
+        "x": 550,
+        "y": 100,
+        "route": "ai-agents/security/agent-authority",
+        "kind": "ai"
+      },
+      {
+        "id": "truth",
+        "label": "Sourced facts",
+        "x": 910,
+        "y": 100,
+        "route": "architecture/subsystems/knowledge",
+        "kind": "data"
+      },
+      {
+        "id": "decision",
+        "label": "Deterministic decision",
+        "x": 550,
+        "y": 300,
+        "route": "governance/concepts/policy-decisions",
+        "kind": "control"
+      },
+      {
+        "id": "enforce",
+        "label": "Enforcement point",
+        "x": 550,
+        "y": 470,
+        "route": "security/concepts/enforcement",
+        "kind": "control"
+      },
+      {
+        "id": "effect",
+        "label": "Owned effect",
+        "x": 190,
+        "y": 595,
+        "route": "architecture/subsystems/core",
+        "kind": "service"
+      },
+      {
+        "id": "audit",
+        "label": "Audit / observation",
+        "x": 910,
+        "y": 595,
+        "route": "governance/concepts/audit-accountability",
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      {
+        "source": "human",
+        "target": "decision",
+        "label": "attributed disposition",
+        "kind": "authority"
+      },
+      {
+        "source": "proposal",
+        "target": "decision",
+        "label": "proposal only",
+        "kind": "ai"
+      },
+      {
+        "source": "truth",
+        "target": "decision",
+        "label": "trusted context",
+        "kind": "data"
+      },
+      {
+        "source": "decision",
+        "target": "enforce",
+        "label": "scoped decision",
+        "kind": "authority"
+      },
+      {
+        "source": "enforce",
+        "target": "effect",
+        "label": "permitted effect",
+        "kind": "authority"
+      },
+      {
+        "source": "effect",
+        "target": "audit",
+        "label": "observed result",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "data",
+    "title": "Data ownership and consistency",
+    "description": "Logical information custody. A local accepted transition, audit and reliable work intent are consistent; external observation is separate.",
+    "type": "graph",
+    "width": 1100,
+    "height": 660,
+    "nodes": [
+      {
+        "id": "identity",
+        "label": "Identity facts",
+        "x": 140,
+        "y": 110,
+        "route": "architecture/subsystems/edge-identity",
+        "kind": "control"
+      },
+      {
+        "id": "session",
+        "label": "Session / assertions",
+        "x": 410,
+        "y": 110,
+        "route": "architecture/flows/intake",
+        "kind": "data"
+      },
+      {
+        "id": "consent",
+        "label": "Consent / plans",
+        "x": 690,
+        "y": 110,
+        "route": "architecture/flows/consent",
+        "kind": "data"
+      },
+      {
+        "id": "ref",
+        "label": "Referral intent / receipt",
+        "x": 960,
+        "y": 110,
+        "route": "architecture/flows/referral",
+        "kind": "data"
+      },
+      {
+        "id": "core",
+        "label": "Owned domain command",
+        "x": 550,
+        "y": 280,
+        "route": "architecture/subsystems/core",
+        "kind": "control"
+      },
+      {
+        "id": "gateway",
+        "label": "Scoped data gateway",
+        "x": 550,
+        "y": 420,
+        "route": "architecture/subsystems/data",
+        "kind": "control"
+      },
+      {
+        "id": "state",
+        "label": "Business state",
+        "x": 200,
+        "y": 585,
+        "route": "engineering/low-level-design/data-model",
+        "kind": "data"
+      },
+      {
+        "id": "audit",
+        "label": "Canonical audit",
+        "x": 550,
+        "y": 585,
+        "route": "architecture/flows/audit",
+        "kind": "data"
+      },
+      {
+        "id": "intent",
+        "label": "Reliable work intent",
+        "x": 900,
+        "y": 585,
+        "route": "engineering/low-level-design/events",
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      {
+        "source": "identity",
+        "target": "core",
+        "label": "identity evidence",
+        "kind": "authority"
+      },
+      {
+        "source": "session",
+        "target": "core",
+        "label": "attributed state",
+        "kind": "data"
+      },
+      {
+        "source": "consent",
+        "target": "core",
+        "label": "current scope",
+        "kind": "authority"
+      },
+      {
+        "source": "ref",
+        "target": "core",
+        "label": "intent / outcome",
+        "kind": "data"
+      },
+      {
+        "source": "core",
+        "target": "gateway",
+        "label": "owned command",
+        "kind": "data"
+      },
+      {
+        "source": "gateway",
+        "target": "state",
+        "label": "state",
+        "kind": "data"
+      },
+      {
+        "source": "gateway",
+        "target": "audit",
+        "label": "audit",
+        "kind": "data"
+      },
+      {
+        "source": "gateway",
+        "target": "intent",
+        "label": "work intent",
+        "kind": "data"
+      }
+    ],
+    "groups": [
+      {
+        "label": "Accountable information domains",
+        "x": 22,
+        "y": 28,
+        "width": 1056,
+        "height": 160,
+        "kind": "data"
+      },
+      {
+        "label": "Consistent local durable boundary",
+        "x": 60,
+        "y": 500,
+        "width": 980,
+        "height": 148,
+        "kind": "data"
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "title": "Bounded AI architecture",
+    "description": "The coordinator mediates runtime context and inference requests. Human review and domain execution stay separate.",
+    "type": "graph",
+    "width": 1120,
+    "height": 670,
+    "nodes": [
+      {
+        "id": "worker",
+        "label": "Assigned worker",
+        "x": 560,
+        "y": 80,
+        "route": "governance/concepts/human-authority",
+        "kind": "human"
+      },
+      {
+        "id": "core",
+        "label": "Coordinator / broker",
+        "x": 560,
+        "y": 240,
+        "route": "architecture/subsystems/core",
+        "kind": "control"
+      },
+      {
+        "id": "runtime",
+        "label": "Bounded agent runtime",
+        "x": 150,
+        "y": 400,
+        "route": "architecture/subsystems/runtime",
+        "kind": "ai"
+      },
+      {
+        "id": "knowledge",
+        "label": "Scoped context / knowledge",
+        "x": 425,
+        "y": 400,
+        "route": "architecture/subsystems/knowledge",
+        "kind": "data"
+      },
+      {
+        "id": "infer",
+        "label": "Inference gateway",
+        "x": 700,
+        "y": 400,
+        "route": "architecture/subsystems/inference",
+        "kind": "ai"
+      },
+      {
+        "id": "review",
+        "label": "Human review / disposition",
+        "x": 970,
+        "y": 240,
+        "route": "ai-agents/concepts/human-review",
+        "kind": "human"
+      },
+      {
+        "id": "data",
+        "label": "Authoritative task / audit",
+        "x": 425,
+        "y": 580,
+        "route": "architecture/subsystems/data",
+        "kind": "data"
+      },
+      {
+        "id": "model",
+        "label": "Host bridge / model",
+        "x": 700,
+        "y": 580,
+        "route": "engineering/technologies/qwen",
+        "kind": "ai"
+      }
+    ],
+    "edges": [
+      {
+        "source": "worker",
+        "target": "core",
+        "label": "opt in",
+        "kind": "authority"
+      },
+      {
+        "source": "runtime",
+        "target": "core",
+        "label": "broker requests",
+        "kind": "ai"
+      },
+      {
+        "source": "core",
+        "target": "knowledge",
+        "label": "scope-qualified retrieval",
+        "kind": "data"
+      },
+      {
+        "source": "core",
+        "target": "infer",
+        "label": "admitted inference",
+        "kind": "ai"
+      },
+      {
+        "source": "infer",
+        "target": "model",
+        "label": "bounded generation",
+        "kind": "ai"
+      },
+      {
+        "source": "core",
+        "target": "data",
+        "label": "durable task state",
+        "kind": "data"
+      },
+      {
+        "source": "core",
+        "target": "review",
+        "label": "unsent draft",
+        "kind": "ai"
+      },
+      {
+        "source": "review",
+        "target": "worker",
+        "label": "review outcome",
+        "kind": "authority"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "ai-trust",
+    "title": "AI trust and control model",
+    "description": "AI material remains untrusted until appropriate deterministic validation and human disposition; generated content never grants authority.",
+    "type": "graph",
+    "width": 1120,
+    "height": 620,
+    "nodes": [
+      {
+        "id": "actor",
+        "label": "Human actor",
+        "x": 145,
+        "y": 90,
+        "route": "governance/concepts/human-authority",
+        "kind": "human"
+      },
+      {
+        "id": "source",
+        "label": "Provenance-bearing sources",
+        "x": 410,
+        "y": 90,
+        "route": "ai-agents/security/knowledge-security",
+        "kind": "data"
+      },
+      {
+        "id": "scope",
+        "label": "Deterministic task scope",
+        "x": 680,
+        "y": 90,
+        "route": "ai-agents/security/tool-authorization",
+        "kind": "control"
+      },
+      {
+        "id": "core",
+        "label": "Coordinator and broker",
+        "x": 560,
+        "y": 255,
+        "route": "architecture/subsystems/core",
+        "kind": "control"
+      },
+      {
+        "id": "runtime",
+        "label": "Proposal runtime",
+        "x": 145,
+        "y": 420,
+        "route": "architecture/subsystems/runtime",
+        "kind": "ai"
+      },
+      {
+        "id": "model",
+        "label": "Mediated local inference",
+        "x": 410,
+        "y": 420,
+        "route": "architecture/subsystems/inference",
+        "kind": "ai"
+      },
+      {
+        "id": "validate",
+        "label": "Trusted validation",
+        "x": 680,
+        "y": 420,
+        "route": "ai-agents/security/output-validation",
+        "kind": "control"
+      },
+      {
+        "id": "review",
+        "label": "Human disposition",
+        "x": 950,
+        "y": 420,
+        "route": "ai-agents/security/human-approval",
+        "kind": "human"
+      }
+    ],
+    "edges": [
+      {
+        "source": "actor",
+        "target": "core",
+        "label": "request",
+        "kind": "authority"
+      },
+      {
+        "source": "source",
+        "target": "core",
+        "label": "scoped context",
+        "kind": "data"
+      },
+      {
+        "source": "scope",
+        "target": "core",
+        "label": "admission",
+        "kind": "authority"
+      },
+      {
+        "source": "runtime",
+        "target": "core",
+        "label": "permitted request",
+        "kind": "ai"
+      },
+      {
+        "source": "core",
+        "target": "model",
+        "label": "bounded generation",
+        "kind": "ai"
+      },
+      {
+        "source": "model",
+        "target": "validate",
+        "label": "untrusted result",
+        "kind": "ai"
+      },
+      {
+        "source": "validate",
+        "target": "review",
+        "label": "validated proposal",
+        "kind": "authority"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "deployment",
+    "title": "Deployment responsibilities",
+    "description": "Local host failure domain; quantities, private addresses and configuration are intentionally not represented. Design and protected candidate evidence are distinct.",
+    "type": "graph",
+    "width": 1200,
+    "height": 770,
+    "nodes": [
+      {
+        "id": "browser",
+        "label": "Authorized browsers",
+        "x": 600,
+        "y": 80,
+        "route": "architecture/subsystems/actor-apps",
+        "kind": "human"
+      },
+      {
+        "id": "edge",
+        "label": "Edge / identity",
+        "x": 200,
+        "y": 245,
+        "route": "architecture/subsystems/edge-identity",
+        "kind": "control"
+      },
+      {
+        "id": "core",
+        "label": "Core / policy",
+        "x": 600,
+        "y": 245,
+        "route": "architecture/subsystems/core",
+        "kind": "control"
+      },
+      {
+        "id": "data",
+        "label": "Data / persistence",
+        "x": 1000,
+        "y": 245,
+        "route": "architecture/subsystems/data",
+        "kind": "data"
+      },
+      {
+        "id": "runtime",
+        "label": "Proposal runtime",
+        "x": 200,
+        "y": 420,
+        "route": "architecture/subsystems/runtime",
+        "kind": "ai"
+      },
+      {
+        "id": "inference",
+        "label": "Inference gateway",
+        "x": 600,
+        "y": 420,
+        "route": "architecture/subsystems/inference",
+        "kind": "ai"
+      },
+      {
+        "id": "sim",
+        "label": "Simulated receivers",
+        "x": 1000,
+        "y": 420,
+        "route": "architecture/subsystems/simulators",
+        "kind": "simulation"
+      },
+      {
+        "id": "help",
+        "label": "Host help / static",
+        "x": 200,
+        "y": 650,
+        "route": "architecture/subsystems/minimal-help",
+        "kind": "fallback"
+      },
+      {
+        "id": "model",
+        "label": "Host LM Studio",
+        "x": 600,
+        "y": 650,
+        "route": "engineering/technologies/lm-studio",
+        "kind": "ai"
+      },
+      {
+        "id": "recovery",
+        "label": "Host recovery custody",
+        "x": 1000,
+        "y": 650,
+        "route": "architecture/subsystems/recovery",
+        "kind": "control"
+      }
+    ],
+    "edges": [
+      {
+        "source": "browser",
+        "target": "edge",
+        "label": "actor access",
+        "kind": "service"
+      },
+      {
+        "source": "edge",
+        "target": "core",
+        "label": "scoped requests",
+        "kind": "service"
+      },
+      {
+        "source": "core",
+        "target": "data",
+        "label": "durable state",
+        "kind": "data"
+      },
+      {
+        "source": "runtime",
+        "target": "core",
+        "label": "broker",
+        "kind": "ai"
+      },
+      {
+        "source": "core",
+        "target": "inference",
+        "label": "mediation",
+        "kind": "ai"
+      },
+      {
+        "source": "core",
+        "target": "sim",
+        "label": "synthetic effects",
+        "kind": "service"
+      },
+      {
+        "source": "inference",
+        "target": "model",
+        "label": "host inference",
+        "kind": "ai"
+      },
+      {
+        "source": "data",
+        "target": "recovery",
+        "label": "protected history",
+        "kind": "continuity"
+      },
+      {
+        "source": "browser",
+        "target": "help",
+        "label": "separate entry",
+        "kind": "continuity"
+      }
+    ],
+    "groups": [
+      {
+        "label": "Private application environment \u2022 container responsibilities",
+        "x": 24,
+        "y": 160,
+        "width": 1152,
+        "height": 345,
+        "kind": "service"
+      },
+      {
+        "label": "Separate host responsibilities \u2022 shared physical host",
+        "x": 24,
+        "y": 555,
+        "width": 1152,
+        "height": 190,
+        "kind": "fallback"
+      }
+    ]
+  },
+  {
+    "id": "continuity",
+    "title": "Continuity and recovery",
+    "description": "Distinct availability and authority paths. Lines show alternatives and reviewed recovery, not guarantees of service.",
+    "type": "graph",
+    "width": 1120,
+    "height": 650,
+    "nodes": [
+      {
+        "id": "actor",
+        "label": "Authorized actor",
+        "x": 560,
+        "y": 90,
+        "route": "features",
+        "kind": "human"
+      },
+      {
+        "id": "manual",
+        "label": "Manual core service",
+        "x": 150,
+        "y": 265,
+        "route": "architecture/subsystems/core",
+        "kind": "service"
+      },
+      {
+        "id": "help",
+        "label": "Independent minimal help",
+        "x": 560,
+        "y": 265,
+        "route": "architecture/subsystems/minimal-help",
+        "kind": "fallback"
+      },
+      {
+        "id": "static",
+        "label": "Independent static info",
+        "x": 970,
+        "y": 265,
+        "route": "architecture/subsystems/static-info",
+        "kind": "fallback"
+      },
+      {
+        "id": "recover",
+        "label": "Recovery control",
+        "x": 150,
+        "y": 485,
+        "route": "architecture/subsystems/recovery",
+        "kind": "control"
+      },
+      {
+        "id": "current",
+        "label": "Current authority / restrictions",
+        "x": 560,
+        "y": 485,
+        "route": "engineering/low-level-design/recovery",
+        "kind": "control"
+      },
+      {
+        "id": "target",
+        "label": "Approved serving target",
+        "x": 970,
+        "y": 485,
+        "route": "architecture/flows/recovery",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "actor",
+        "target": "manual",
+        "label": "if available",
+        "kind": "continuity"
+      },
+      {
+        "source": "actor",
+        "target": "help",
+        "label": "if scope available",
+        "kind": "continuity"
+      },
+      {
+        "source": "actor",
+        "target": "static",
+        "label": "reviewed information",
+        "kind": "continuity"
+      },
+      {
+        "source": "recover",
+        "target": "current",
+        "label": "reconcile",
+        "kind": "authority"
+      },
+      {
+        "source": "current",
+        "target": "target",
+        "label": "scoped promotion",
+        "kind": "authority"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "er",
+    "title": "Conceptual entity relationships",
+    "description": "Shows domain concepts and relationships, not physical column/schema or confidential payloads.",
+    "type": "graph",
+    "width": 1120,
+    "height": 700,
+    "nodes": [
+      {
+        "id": "account",
+        "label": "Account",
+        "x": 160,
+        "y": 110,
+        "route": "architecture/subsystems/edge-identity",
+        "kind": "control"
+      },
+      {
+        "id": "session",
+        "label": "Synthetic session",
+        "x": 560,
+        "y": 110,
+        "route": "architecture/flows/session",
+        "kind": "data"
+      },
+      {
+        "id": "assertion",
+        "label": "Attributed assertion",
+        "x": 960,
+        "y": 110,
+        "route": "architecture/flows/intake",
+        "kind": "data"
+      },
+      {
+        "id": "plan",
+        "label": "Plan / field share",
+        "x": 160,
+        "y": 330,
+        "route": "architecture/flows/crisis-plan",
+        "kind": "data"
+      },
+      {
+        "id": "consent",
+        "label": "Consent record",
+        "x": 560,
+        "y": 330,
+        "route": "architecture/flows/consent",
+        "kind": "data"
+      },
+      {
+        "id": "ref",
+        "label": "Referral / receipt",
+        "x": 960,
+        "y": 330,
+        "route": "architecture/flows/referral",
+        "kind": "data"
+      },
+      {
+        "id": "task",
+        "label": "Task / draft / review",
+        "x": 160,
+        "y": 565,
+        "route": "ai-agents/concepts/task-lifecycle",
+        "kind": "ai"
+      },
+      {
+        "id": "audit",
+        "label": "Audit event",
+        "x": 560,
+        "y": 565,
+        "route": "architecture/flows/audit",
+        "kind": "data"
+      },
+      {
+        "id": "rights",
+        "label": "Rights / lifecycle",
+        "x": 960,
+        "y": 565,
+        "route": "architecture/flows/data-rights",
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      {
+        "source": "account",
+        "target": "session",
+        "label": "authorized association",
+        "kind": "authority"
+      },
+      {
+        "source": "session",
+        "target": "assertion",
+        "label": "has observations",
+        "kind": "data"
+      },
+      {
+        "source": "session",
+        "target": "plan",
+        "label": "plan purpose",
+        "kind": "data"
+      },
+      {
+        "source": "session",
+        "target": "consent",
+        "label": "scope",
+        "kind": "data"
+      },
+      {
+        "source": "consent",
+        "target": "ref",
+        "label": "permitted fields",
+        "kind": "authority"
+      },
+      {
+        "source": "session",
+        "target": "task",
+        "label": "scoped preparation",
+        "kind": "ai"
+      },
+      {
+        "source": "ref",
+        "target": "audit",
+        "label": "observed outcome",
+        "kind": "data"
+      },
+      {
+        "source": "consent",
+        "target": "audit",
+        "label": "decision",
+        "kind": "data"
+      },
+      {
+        "source": "session",
+        "target": "rights",
+        "label": "lifecycle",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "task-state",
+    "title": "Bounded task state view",
+    "description": "Conceptual progression; the normative state-machine and function-specific rules remain in the source LLD.",
+    "type": "graph",
+    "width": 1100,
+    "height": 470,
+    "nodes": [
+      {
+        "id": "request",
+        "label": "Requested",
+        "x": 150,
+        "y": 100,
+        "route": "architecture/flows/ai-preparation",
+        "kind": "human"
+      },
+      {
+        "id": "admit",
+        "label": "Admitted",
+        "x": 410,
+        "y": 100,
+        "route": "ai-agents/concepts/task-lifecycle",
+        "kind": "control"
+      },
+      {
+        "id": "active",
+        "label": "Preparing",
+        "x": 680,
+        "y": 100,
+        "route": "architecture/subsystems/runtime",
+        "kind": "ai"
+      },
+      {
+        "id": "ready",
+        "label": "Draft ready",
+        "x": 940,
+        "y": 100,
+        "route": "ai-agents/concepts/proposals",
+        "kind": "ai"
+      },
+      {
+        "id": "no",
+        "label": "Unavailable / stale",
+        "x": 410,
+        "y": 335,
+        "route": "ai-agents/security/human-approval",
+        "kind": "fallback"
+      },
+      {
+        "id": "review",
+        "label": "Human disposition",
+        "x": 940,
+        "y": 335,
+        "route": "ai-agents/concepts/human-review",
+        "kind": "human"
+      }
+    ],
+    "edges": [
+      {
+        "source": "request",
+        "target": "admit",
+        "label": "current scope",
+        "kind": "authority"
+      },
+      {
+        "source": "admit",
+        "target": "active",
+        "label": "bounded task",
+        "kind": "ai"
+      },
+      {
+        "source": "active",
+        "target": "ready",
+        "label": "valid proposal",
+        "kind": "ai"
+      },
+      {
+        "source": "ready",
+        "target": "review",
+        "label": "review",
+        "kind": "authority"
+      },
+      {
+        "source": "active",
+        "target": "no",
+        "label": "unavailable",
+        "kind": "continuity"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "session-state",
+    "title": "Human support state view",
+    "description": "Conceptual states distinguish request, assignment and confirmed transition. Refer to the exact tracked state-machine specification for definitive transitions.",
+    "type": "graph",
+    "width": 1120,
+    "height": 490,
+    "nodes": [
+      {
+        "id": "active",
+        "label": "Active support",
+        "x": 140,
+        "y": 100,
+        "route": "architecture/flows/session",
+        "kind": "human"
+      },
+      {
+        "id": "request",
+        "label": "Human requested / queued",
+        "x": 420,
+        "y": 100,
+        "route": "architecture/flows/human-request",
+        "kind": "human"
+      },
+      {
+        "id": "assigned",
+        "label": "Worker assigned",
+        "x": 700,
+        "y": 100,
+        "route": "architecture/flows/handoff",
+        "kind": "human"
+      },
+      {
+        "id": "human",
+        "label": "Human controlled",
+        "x": 980,
+        "y": 100,
+        "route": "architecture/flows/handoff",
+        "kind": "human"
+      },
+      {
+        "id": "degraded",
+        "label": "Degraded / uncertain",
+        "x": 420,
+        "y": 355,
+        "route": "architecture/flows/degradation",
+        "kind": "fallback"
+      },
+      {
+        "id": "ended",
+        "label": "Explicitly ended",
+        "x": 980,
+        "y": 355,
+        "route": "engineering/low-level-design/state-machines",
+        "kind": "control"
+      }
+    ],
+    "edges": [
+      {
+        "source": "active",
+        "target": "request",
+        "label": "human request",
+        "kind": "service"
+      },
+      {
+        "source": "request",
+        "target": "assigned",
+        "label": "assignment",
+        "kind": "service"
+      },
+      {
+        "source": "assigned",
+        "target": "human",
+        "label": "accepted handoff",
+        "kind": "service"
+      },
+      {
+        "source": "assigned",
+        "target": "degraded",
+        "label": "uncertain",
+        "kind": "continuity"
+      },
+      {
+        "source": "human",
+        "target": "ended",
+        "label": "owned conclusion",
+        "kind": "service"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "flow-authentication",
+    "title": "Actor authentication",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Actor",
+      "Edge",
+      "Identity",
+      "Core"
+    ],
+    "steps": [
+      {
+        "from": "Actor",
+        "to": "Edge",
+        "label": "Start role-scoped sign-in"
+      },
+      {
+        "from": "Edge",
+        "to": "Identity",
+        "label": "Establish authentication evidence"
+      },
+      {
+        "from": "Identity",
+        "to": "Edge",
+        "label": "Return current account scope"
+      },
+      {
+        "from": "Edge",
+        "to": "Core",
+        "label": "Request authorized role view"
+      },
+      {
+        "from": "Core",
+        "to": "Actor",
+        "label": "Present scoped workspace"
+      }
+    ]
+  },
+  {
+    "id": "flow-session",
+    "title": "Session initiation",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Actor",
+      "Web",
+      "Core",
+      "Policy",
+      "Data"
+    ],
+    "steps": [
+      {
+        "from": "Actor",
+        "to": "Web",
+        "label": "Review disclosure and enter role context"
+      },
+      {
+        "from": "Web",
+        "to": "Core",
+        "label": "Request synthetic session"
+      },
+      {
+        "from": "Core",
+        "to": "Policy",
+        "label": "Evaluate admission scope"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Record accepted session and audit"
+      },
+      {
+        "from": "Data",
+        "to": "Core",
+        "label": "Return authoritative state"
+      },
+      {
+        "from": "Core",
+        "to": "Actor",
+        "label": "Present session"
+      }
+    ]
+  },
+  {
+    "id": "flow-intake",
+    "title": "Participant intake and assertions",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Participant",
+      "Web",
+      "Core",
+      "Data"
+    ],
+    "steps": [
+      {
+        "from": "Participant",
+        "to": "Web",
+        "label": "Provide attributed observations"
+      },
+      {
+        "from": "Web",
+        "to": "Core",
+        "label": "Submit scoped input"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Record accepted assertion"
+      },
+      {
+        "from": "Data",
+        "to": "Core",
+        "label": "Return authorized projection"
+      },
+      {
+        "from": "Core",
+        "to": "Participant",
+        "label": "Present state and correction options"
+      }
+    ]
+  },
+  {
+    "id": "flow-human-request",
+    "title": "Human support request",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Participant",
+      "Core",
+      "Data",
+      "Worker"
+    ],
+    "steps": [
+      {
+        "from": "Participant",
+        "to": "Core",
+        "label": "Request human support"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Record request and queue intent"
+      },
+      {
+        "from": "Core",
+        "to": "Worker",
+        "label": "Expose authorized queue context"
+      },
+      {
+        "from": "Worker",
+        "to": "Core",
+        "label": "Observe or act within scope"
+      },
+      {
+        "from": "Core",
+        "to": "Participant",
+        "label": "Present current status"
+      }
+    ]
+  },
+  {
+    "id": "flow-handoff",
+    "title": "Worker assignment and handoff",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Participant",
+      "Core",
+      "Worker",
+      "Data"
+    ],
+    "steps": [
+      {
+        "from": "Participant",
+        "to": "Core",
+        "label": "Request assistance"
+      },
+      {
+        "from": "Core",
+        "to": "Worker",
+        "label": "Provide assigned context"
+      },
+      {
+        "from": "Worker",
+        "to": "Core",
+        "label": "Record authorized acceptance"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Commit ownership transition and audit"
+      },
+      {
+        "from": "Core",
+        "to": "Participant",
+        "label": "Present confirmed handoff state"
+      }
+    ]
+  },
+  {
+    "id": "flow-service-discovery",
+    "title": "Service discovery",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Actor",
+      "Core",
+      "Data"
+    ],
+    "steps": [
+      {
+        "from": "Actor",
+        "to": "Core",
+        "label": "Request scoped service options"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Read approved directory version"
+      },
+      {
+        "from": "Data",
+        "to": "Core",
+        "label": "Return sourced records and freshness"
+      },
+      {
+        "from": "Core",
+        "to": "Actor",
+        "label": "Present options and uncertainty"
+      }
+    ]
+  },
+  {
+    "id": "flow-consent",
+    "title": "Consent and sharing authorization",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Participant",
+      "Core",
+      "Policy",
+      "Data"
+    ],
+    "steps": [
+      {
+        "from": "Participant",
+        "to": "Core",
+        "label": "Review recipient purpose and fields"
+      },
+      {
+        "from": "Participant",
+        "to": "Core",
+        "label": "Record scoped disposition"
+      },
+      {
+        "from": "Core",
+        "to": "Policy",
+        "label": "Evaluate current business scope"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Record consent state and audit"
+      },
+      {
+        "from": "Core",
+        "to": "Participant",
+        "label": "Present accepted scope"
+      }
+    ]
+  },
+  {
+    "id": "flow-referral",
+    "title": "Simulated referral and receipt",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Worker",
+      "Core",
+      "Participant",
+      "Policy",
+      "Data",
+      "Simulator",
+      "Actor"
+    ],
+    "steps": [
+      {
+        "from": "Worker",
+        "to": "Core",
+        "label": "Prepare fictional referral package"
+      },
+      {
+        "from": "Participant",
+        "to": "Core",
+        "label": "Review and authorize scope"
+      },
+      {
+        "from": "Core",
+        "to": "Policy",
+        "label": "Evaluate current scope"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Record accepted intent and audit"
+      },
+      {
+        "from": "Core",
+        "to": "Simulator",
+        "label": "Send permitted synthetic package"
+      },
+      {
+        "from": "Simulator",
+        "to": "Core",
+        "label": "Report receipt or status"
+      },
+      {
+        "from": "Core",
+        "to": "Actor",
+        "label": "Present observed outcome"
+      }
+    ]
+  },
+  {
+    "id": "flow-crisis-plan",
+    "title": "Crisis-plan sharing and correction",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Participant",
+      "Core",
+      "Data",
+      "Authorized recipient"
+    ],
+    "steps": [
+      {
+        "from": "Participant",
+        "to": "Core",
+        "label": "Review or update attributed plan"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Commit plan revision"
+      },
+      {
+        "from": "Participant",
+        "to": "Core",
+        "label": "Choose allowed field sharing"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Record current sharing state"
+      },
+      {
+        "from": "Core",
+        "to": "Authorized recipient",
+        "label": "Present scoped projection"
+      }
+    ]
+  },
+  {
+    "id": "flow-ai-preparation",
+    "title": "AI task preparation",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Worker",
+      "Core",
+      "Policy",
+      "Runtime"
+    ],
+    "steps": [
+      {
+        "from": "Worker",
+        "to": "Core",
+        "label": "Opt in to scoped preparation"
+      },
+      {
+        "from": "Core",
+        "to": "Policy",
+        "label": "Evaluate function and actor scope"
+      },
+      {
+        "from": "Core",
+        "to": "Runtime",
+        "label": "Admit task reference"
+      },
+      {
+        "from": "Runtime",
+        "to": "Core",
+        "label": "Request permitted observations"
+      },
+      {
+        "from": "Core",
+        "to": "Runtime",
+        "label": "Provide scoped context"
+      },
+      {
+        "from": "Runtime",
+        "to": "Core",
+        "label": "Return unsent proposal"
+      },
+      {
+        "from": "Core",
+        "to": "Worker",
+        "label": "Present draft for review"
+      }
+    ]
+  },
+  {
+    "id": "flow-knowledge",
+    "title": "Scoped knowledge retrieval",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Actor or runtime",
+      "Core",
+      "Knowledge authority"
+    ],
+    "steps": [
+      {
+        "from": "Actor or runtime",
+        "to": "Core",
+        "label": "Request scoped knowledge"
+      },
+      {
+        "from": "Core",
+        "to": "Knowledge authority",
+        "label": "Evaluate catalogue and scope"
+      },
+      {
+        "from": "Knowledge authority",
+        "to": "Core",
+        "label": "Return attributed permitted references"
+      },
+      {
+        "from": "Core",
+        "to": "Actor or runtime",
+        "label": "Present relevant context"
+      }
+    ]
+  },
+  {
+    "id": "flow-inference",
+    "title": "Bounded inference",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Runtime",
+      "Core",
+      "Inference",
+      "Host bridge",
+      "Local model"
+    ],
+    "steps": [
+      {
+        "from": "Runtime",
+        "to": "Core",
+        "label": "Request permitted assistance"
+      },
+      {
+        "from": "Core",
+        "to": "Inference",
+        "label": "Mediate scoped request"
+      },
+      {
+        "from": "Inference",
+        "to": "Host bridge",
+        "label": "Submit approved generation"
+      },
+      {
+        "from": "Host bridge",
+        "to": "Local model",
+        "label": "Generate bounded output"
+      },
+      {
+        "from": "Local model",
+        "to": "Inference",
+        "label": "Return provider result"
+      },
+      {
+        "from": "Inference",
+        "to": "Core",
+        "label": "Return validated proposal information"
+      },
+      {
+        "from": "Core",
+        "to": "Runtime",
+        "label": "Present permitted result"
+      }
+    ]
+  },
+  {
+    "id": "flow-human-review",
+    "title": "Human review of AI proposals",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Core",
+      "Worker",
+      "Data"
+    ],
+    "steps": [
+      {
+        "from": "Core",
+        "to": "Worker",
+        "label": "Present attributed unsent draft"
+      },
+      {
+        "from": "Worker",
+        "to": "Core",
+        "label": "Edit reject or accept proposal"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Record exact scoped review"
+      },
+      {
+        "from": "Worker",
+        "to": "Core",
+        "label": "Continue permitted service workflow"
+      },
+      {
+        "from": "Core",
+        "to": "Worker",
+        "label": "Present domain outcome"
+      }
+    ]
+  },
+  {
+    "id": "flow-audit",
+    "title": "Canonical audit",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Actor or service",
+      "Core",
+      "Policy",
+      "Data",
+      "Authorized reviewer"
+    ],
+    "steps": [
+      {
+        "from": "Actor or service",
+        "to": "Core",
+        "label": "Request named operation"
+      },
+      {
+        "from": "Core",
+        "to": "Policy",
+        "label": "Evaluate authoritative scope"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Commit accepted transition audit and work intent"
+      },
+      {
+        "from": "Data",
+        "to": "Core",
+        "label": "Return durable result"
+      },
+      {
+        "from": "Authorized reviewer",
+        "to": "Data",
+        "label": "Request scoped evidence"
+      }
+    ]
+  },
+  {
+    "id": "flow-follow-up",
+    "title": "Authorized follow-up",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Actor",
+      "Core",
+      "Data",
+      "Owned job",
+      "Simulator"
+    ],
+    "steps": [
+      {
+        "from": "Actor",
+        "to": "Core",
+        "label": "Record allowed follow-up scope"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Commit schedule intent"
+      },
+      {
+        "from": "Owned job",
+        "to": "Core",
+        "label": "Request scoped work"
+      },
+      {
+        "from": "Core",
+        "to": "Simulator",
+        "label": "Use authorized fictional channel"
+      },
+      {
+        "from": "Simulator",
+        "to": "Core",
+        "label": "Report observed outcome"
+      },
+      {
+        "from": "Core",
+        "to": "Actor",
+        "label": "Present current status"
+      }
+    ]
+  },
+  {
+    "id": "flow-data-rights",
+    "title": "Data rights and lifecycle",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Participant",
+      "Core",
+      "Policy",
+      "Data"
+    ],
+    "steps": [
+      {
+        "from": "Participant",
+        "to": "Core",
+        "label": "Request permitted data right"
+      },
+      {
+        "from": "Core",
+        "to": "Policy",
+        "label": "Evaluate current own-data scope"
+      },
+      {
+        "from": "Core",
+        "to": "Data",
+        "label": "Record rights request and status"
+      },
+      {
+        "from": "Data",
+        "to": "Core",
+        "label": "Return eligible result or exceptions"
+      },
+      {
+        "from": "Core",
+        "to": "Participant",
+        "label": "Present accountable disposition"
+      }
+    ]
+  },
+  {
+    "id": "flow-degradation",
+    "title": "Manual continuity and fallback",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Actor",
+      "Core",
+      "Minimal help",
+      "Static service"
+    ],
+    "steps": [
+      {
+        "from": "Actor",
+        "to": "Core",
+        "label": "Use authorized manual path"
+      },
+      {
+        "from": "Core",
+        "to": "Actor",
+        "label": "Present current availability"
+      },
+      {
+        "from": "Actor",
+        "to": "Minimal help",
+        "label": "Request narrow help where admitted"
+      },
+      {
+        "from": "Minimal help",
+        "to": "Actor",
+        "label": "Acknowledge scoped status"
+      },
+      {
+        "from": "Actor",
+        "to": "Static service",
+        "label": "Read reviewed information"
+      }
+    ]
+  },
+  {
+    "id": "flow-recovery",
+    "title": "Protected recovery and promotion",
+    "type": "sequence",
+    "description": "Conceptual interaction sequence; design scope and status are described on this page. The diagram does not grant permission or assert a deployed call path.",
+    "participants": [
+      "Operator",
+      "Recovery authority",
+      "Quarantined target",
+      "Current authority",
+      "Authorized reviewer",
+      "Target",
+      "Actor"
+    ],
+    "steps": [
+      {
+        "from": "Operator",
+        "to": "Recovery authority",
+        "label": "Initiate scoped restore"
+      },
+      {
+        "from": "Recovery authority",
+        "to": "Quarantined target",
+        "label": "Validate compatible snapshot"
+      },
+      {
+        "from": "Recovery authority",
+        "to": "Current authority",
+        "label": "Reconcile restrictions and lifecycle"
+      },
+      {
+        "from": "Authorized reviewer",
+        "to": "Recovery authority",
+        "label": "Review serving eligibility"
+      },
+      {
+        "from": "Recovery authority",
+        "to": "Target",
+        "label": "Promote approved generation"
+      },
+      {
+        "from": "Target",
+        "to": "Actor",
+        "label": "Resume permitted service"
+      }
+    ]
+  },
+  {
+    "id": "product-react",
+    "title": "React placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "React",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/react",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Actor web applications",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/actor-apps",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-typescript",
+    "title": "TypeScript placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "TypeScript",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/typescript",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Actor web and shared contracts",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/interfaces",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-python",
+    "title": "Python placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Python",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/python",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Python service workspace",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/modules",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-fastapi",
+    "title": "FastAPI placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "FastAPI",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/fastapi",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Typed service adapters",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/core",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-pydantic",
+    "title": "Pydantic placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Pydantic",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/pydantic",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Service and contract adapters",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/interfaces",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-postgresql",
+    "title": "PostgreSQL placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "PostgreSQL",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/postgresql",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Data and identity persistence",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/data",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-keycloak",
+    "title": "Keycloak placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Keycloak",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/keycloak",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Human identity service",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/edge-identity",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-oidc",
+    "title": "OpenID Connect placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "OpenID Connect",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/oidc",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Human identity / edge",
+        "x": 540,
+        "y": 120,
+        "route": "security/concepts/human-identity",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-spiffe",
+    "title": "SPIFFE placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "SPIFFE",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/spiffe",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Workload trust plane",
+        "x": 540,
+        "y": 120,
+        "route": "security/concepts/workload-identity",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-spire",
+    "title": "SPIRE placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "SPIRE",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/spire",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Workload trust plane",
+        "x": 540,
+        "y": 120,
+        "route": "security/concepts/workload-identity",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-mtls",
+    "title": "Mutual TLS placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Mutual TLS",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/mtls",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Protected service communication",
+        "x": 540,
+        "y": 120,
+        "route": "security/concepts/workload-identity",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-envoy",
+    "title": "Envoy placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Envoy",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/envoy",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Workload communication",
+        "x": 540,
+        "y": 120,
+        "route": "security/concepts/network-isolation",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-opa",
+    "title": "Open Policy Agent (OPA) placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Open Policy Agent (OPA)",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/opa",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Deterministic policy evaluation",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/policy-control",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-rego",
+    "title": "Rego placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Rego",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/rego",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Policy bundles",
+        "x": 540,
+        "y": 120,
+        "route": "governance/concepts/policy-decisions",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-langgraph",
+    "title": "LangGraph placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "LangGraph",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/langgraph",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Bounded runtime",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/runtime",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-lm-studio",
+    "title": "LM Studio placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "LM Studio",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/lm-studio",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Host local inference",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/inference",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-qwen",
+    "title": "Qwen placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Qwen",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/qwen",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Local model provider",
+        "x": 540,
+        "y": 120,
+        "route": "ai-agents/concepts/model",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-docker",
+    "title": "Docker placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Docker",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/docker",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Build and deployment",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/platform",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-kubernetes",
+    "title": "Kubernetes placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Kubernetes",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/kubernetes",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Private local orchestration",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/views/deployment",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-git",
+    "title": "Git placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Git",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/git",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Source versioning",
+        "x": 540,
+        "y": 120,
+        "route": "governance/concepts/artifact-governance",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-github",
+    "title": "GitHub placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "GitHub",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/github",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Repository collaboration",
+        "x": 540,
+        "y": 120,
+        "route": "governance/concepts/release-governance",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-github-actions",
+    "title": "GitHub Actions placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "GitHub Actions",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/github-actions",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "CI and artifact delivery",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/verification",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-playwright",
+    "title": "Playwright placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Playwright",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/playwright",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Browser test tooling",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/verification",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-uv",
+    "title": "uv placement",
+    "description": "Technology binding view: a product supports the stated concern; the arrow is a mapping, not a network or runtime dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "uv",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/uv",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Python build tooling",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/modules",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-nodejs",
+    "title": "Node.js placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Node.js",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/nodejs",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Frontend build toolchain",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/actor-apps",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-vite",
+    "title": "Vite placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Vite",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/vite",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Frontend build",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/actor-apps",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-pnpm",
+    "title": "pnpm placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "pnpm",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/pnpm",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Frontend dependency workspace",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/modules",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-psycopg",
+    "title": "Psycopg placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Psycopg",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/psycopg",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Data persistence adapter",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/data",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-uvicorn",
+    "title": "Uvicorn placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Uvicorn",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/uvicorn",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "ASGI service adapter",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/subsystems/static-info",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-openapi",
+    "title": "OpenAPI placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "OpenAPI",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/openapi",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Service interface specification",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/interfaces",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-json-schema",
+    "title": "JSON Schema placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "JSON Schema",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/json-schema",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Shared contract definitions",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/interfaces",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-pytest",
+    "title": "pytest placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "pytest",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/pytest",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Python verification",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/verification",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-vitest",
+    "title": "Vitest placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "Vitest",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/vitest",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Frontend verification",
+        "x": 540,
+        "y": 120,
+        "route": "engineering/low-level-design/verification",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "product-httpx",
+    "title": "HTTPX placement",
+    "description": "Technology binding view; the arrow maps a product to a responsibility, not a network dependency.",
+    "type": "graph",
+    "width": 720,
+    "height": 255,
+    "nodes": [
+      {
+        "id": "product",
+        "label": "HTTPX",
+        "x": 180,
+        "y": 120,
+        "route": "engineering/technologies/httpx",
+        "kind": "technology"
+      },
+      {
+        "id": "responsibility",
+        "label": "Service transport adapters",
+        "x": 540,
+        "y": 120,
+        "route": "architecture/views/integration",
+        "kind": "service"
+      }
+    ],
+    "edges": [
+      {
+        "source": "product",
+        "target": "responsibility",
+        "label": "supports",
+        "kind": "data"
+      }
+    ],
+    "groups": []
+  }
+]

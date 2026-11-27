@@ -1,0 +1,35 @@
+---
+title: "Crisis-plan sharing and correction"
+description: "Preserve attributable preferences and scope-specific plan sharing."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Preserve attributable preferences and scope-specific plan sharing.
+
+## Data and authority flow
+
+**Information and ownership.** Plan service owns plan purpose and field attribution; consent scope and current sharing remain independent of relationship.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-crisis-plan" />
+
+**Alternative outcomes.** Correction and revocation are separate ledgered actions; stale projections must not imply current permission.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-crisis-plan" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D7 — Integrated synthetic demo runbook](/care-link-docs/references/#source-d7).
+
+## Related technical reference
+
+- [Consent governance](/care-link-docs/governance/concepts/consent-governance/)
+- [Information and data architecture](/care-link-docs/architecture/views/data-architecture/)

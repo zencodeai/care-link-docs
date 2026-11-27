@@ -1,0 +1,32 @@
+---
+title: "Change classification"
+description: "Governed change records distinguish routine edits and authority-bearing changes."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Governed change records distinguish routine edits and authority-bearing changes.
+
+## Technical explanation
+
+The upstream model uses C0–C3 classifications; authority-sensitive concerns include consent, disclosure, triage and tool permissions. The demo local design specifies review and activation responsibilities.
+
+A change record describes the subject, rationale, applicable evidence and decision scope. A mechanically valid file does not prove substantive review.
+
+Later authorized decisions supersede earlier choices only within stated scope, preserving historical evidence.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+Documentation does not authorize weakening an invariant or changing the demo runtime.
+
+Project sources: [M1 — CARE-Link model README and source model](/care-link-docs/references/#source-m1); [M8 — Model governance working agreement](/care-link-docs/references/#source-m8); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D17 — Design decisions and implementation boundaries](/care-link-docs/references/#source-d17).
+
+## Related technical reference
+
+- [Artifact and knowledge governance](/care-link-docs/governance/concepts/artifact-governance/)
+- [Technical decisions and supersession](/care-link-docs/engineering/low-level-design/decisions/)

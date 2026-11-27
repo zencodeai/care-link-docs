@@ -1,0 +1,32 @@
+---
+title: "Versioned knowledge catalogue"
+description: "Knowledge resources provide provenance-bearing context separate from synthetic participant data."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Knowledge resources provide provenance-bearing context separate from synthetic participant data.
+
+## Technical explanation
+
+The selected corpus includes authored fictional administrative workflow material in EN/FR and scoped reference-only guidance. Source metadata records purpose, locale, population/exclusions and versions.
+
+Role and applicability filters constrain retrieval before relevance ranking. French paraphrases do not claim publisher translation or independent language review.
+
+Catalogue change/expiry affects eligibility; runtime does not automatically import external content.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+Reference retrieval is not diagnosis, treatment selection or independent clinical validation.
+
+Project sources: [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D52 — Actor assistance requirements](/care-link-docs/references/#source-d52).
+
+## Related technical reference
+
+- [Knowledge governance](/care-link-docs/governance/concepts/knowledge-governance/)
+- [Retrieval-augmented generation](/care-link-docs/ai-agents/concepts/rag/)

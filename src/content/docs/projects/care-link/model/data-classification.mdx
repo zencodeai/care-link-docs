@@ -1,0 +1,26 @@
+---
+title: "Information classification"
+description: "Model data classes describe what categories of information may exist, with purpose and lifecycle constraints."
+---
+**Model reference**
+
+Model data classes describe what categories of information may exist, with purpose and lifecycle constraints.
+
+## Technical explanation
+
+The data registry includes synthetic participant and carer information, sessions, plans, attributed assertions, directory records, referrals, consent and audit records.
+
+Classes distinguish sensitivity, purpose, lifecycle and prohibited information. A class definition is not a physical table; one logical class may have separately scoped projections or justified copies in an implementation.
+
+Demo design maps these concerns to current rights, data ownership, field projections and retirement/deletion semantics.
+
+## Boundary and evidence
+
+Model classification does not permit disclosure to a role or real-person data use. Physical storage and effective authorization require independent evidence.
+
+Project sources: [M1 — CARE-Link model README and source model](/care-link-docs/references/#source-m1); [M10 — Model data classes and scope](/care-link-docs/references/#source-m10); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21).
+
+## Related technical reference
+
+- [Information and data architecture](/care-link-docs/architecture/views/data-architecture/)
+- [Protected persistence and information custody](/care-link-docs/security/concepts/data-protection/)

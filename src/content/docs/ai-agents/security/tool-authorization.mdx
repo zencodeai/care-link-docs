@@ -1,0 +1,32 @@
+---
+title: "Tool authorization and broker mediation"
+description: "Tool access is a governed capability, not arbitrary model function execution."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Tool access is a governed capability, not arbitrary model function execution.
+
+## Technical explanation
+
+The runtime requests a permitted operation via the coordinator/broker, which evaluates the current task, role, purpose and applicable scope.
+
+The authoritative service supplies a bounded observation or explicit unavailable result. Only admitted typed operations are represented; no general data or external-system capability is granted.
+
+Business effects need the proper human and deterministic authority even when an agent suggests them.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai-trust" client:visible />
+
+## Boundary and evidence
+
+Describe control ownership rather than private tool endpoints or bypass methods.
+
+Project sources: [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25).
+
+## Related technical reference
+
+- [Bounded agent runtime](/care-link-docs/architecture/subsystems/runtime/)
+- [Decision and enforcement points](/care-link-docs/security/concepts/enforcement/)

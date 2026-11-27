@@ -1,0 +1,32 @@
+---
+title: Evidence and revisions
+description: Understand source provenance and the limits of verification.
+---
+## How to read status
+
+| Dimension | Meaning |
+|---|---|
+| Design | Specified, selected, superseded or unresolved |
+| Realization | Implemented, simulated, planned, absent or unknown |
+| Evidence | Model check, source/candidate test, environment test or not assessed |
+| Release | A separate authorized scope, never inferred from a test |
+
+A passed check is not a universal safety proof; a candidate qualification is not participant admission or clinical approval. Earlier records retain their narrower scopes. The G-10 integrated handoff supersedes stale historical status summaries only within its stated qualification.
+
+## Source ledger
+
+The technical reference uses stable source IDs. Titles and source revision provenance are published; the exact tracked paths are retained in the non-published source manifest for authorized source readers.
+
+import catalog from '../../../data/catalog.json';
+
+<div class="cl-note"><strong>Reviewed source snapshot:</strong> {catalog.baseline.reviewed}. Documentation version 0.1.0. Current operational status may differ; consult the authorized candidate's latest handoff.</div>
+<table><thead><tr><th>ID</th><th>Source</th><th>Project</th></tr></thead><tbody>{catalog.sources.map(s=><tr key={s.id} id={'source-'+s.id.toLowerCase()}><td>{s.id}</td><td>{s.title}</td><td>{s.project==='model'?'CARE-Link':'CARE-Link Demo'}</td></tr>)}</tbody></table>
+
+**Revision references**
+
+- CARE-Link: `7ede3b722a63fac860dd830ef5ea09aae135913e`
+- CARE-Link Demo: `a8521139e1f2eac02d69cef68d13c446eb810d92`
+
+Full source locations are recorded in the repository's non-published provenance manifest for authorized readers. No raw logs, credentials or untracked research are imported into the documentation build.
+
+[Glossary](glossary/) · [Project comparison](../discover/projects/)

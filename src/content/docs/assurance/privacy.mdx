@@ -1,0 +1,32 @@
+---
+title: "Privacy, data rights and consent"
+description: "Privacy requires purpose-specific access, attributable sharing and honest data lifecycle outcomes."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Privacy requires purpose-specific access, attributable sharing and honest data lifecycle outcomes.
+
+## Technical explanation
+
+Separate actual account metadata from synthetic person records. Domain projections enforce applicable ownership, assignment, purpose and fields.
+
+Consent is a current human decision, not inferred through relationship or AI output. Rights and lifecycle cover copies, exports, backup and retention dependencies.
+
+Export, deletion, holds, exceptions and observed completion have distinct dispositions. Avoid claiming that a logical deletion establishes physical erasure or legal compliance.
+
+## Visual reference
+
+<DiagramViewer diagramId="data" client:visible />
+
+## Boundary and evidence
+
+The demo uses fictional person-related information; this is not privacy or legal certification.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D26 — Audit, rights and analytics LLD](/care-link-docs/references/#source-d26); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21).
+
+## Related technical reference
+
+- [Consent governance](/care-link-docs/governance/concepts/consent-governance/)
+- [Data rights and lifecycle](/care-link-docs/architecture/flows/data-rights/)

@@ -1,0 +1,33 @@
+---
+title: "JSON Schema"
+description: "Declarative representation and validation of structured data."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Source design contract**
+
+Declarative representation and validation of structured data.
+
+## Selection, placement and operation
+
+The LLD maintains shared JSON Schema definitions consumed by cross-language contract adapters. Explicit shapes and named types identify inconsistent representations.
+
+Structural validation cannot establish current actor, consent or service authority. Canonical business semantics and state checks remain distinct.
+
+Provider output may use a narrower schema while trusted code validates canonical proposals.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-json-schema" client:visible />
+
+## Boundary and evidence
+
+Schema conformance is not clinical correctness or general permission.
+
+Project sources: [D65 — Shared JSON Schema definitions](/care-link-docs/references/#source-d65); [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19); [D56 — Cross-language contract implementation](/care-link-docs/references/#source-d56); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31).
+- [Official documentation](https://json-schema.org/learn/getting-started-step-by-step) — reviewed November 27, 2026; project pins determine the binding.
+
+## Related technical reference
+
+- [Interface contracts and operation catalogue](/care-link-docs/engineering/low-level-design/interfaces/)
+- [Technology bindings](/care-link-docs/engineering/)

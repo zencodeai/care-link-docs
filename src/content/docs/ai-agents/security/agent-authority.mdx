@@ -1,0 +1,32 @@
+---
+title: "Proposal versus action authority"
+description: "The agent may propose but may not decide consent, policy or committed service actions."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+The agent may propose but may not decide consent, policy or committed service actions.
+
+## Technical explanation
+
+Actor, workload, task and purpose are distinct. The coordinator admits scoped tasks; a runtime step cannot widen the scope of a human session.
+
+Generated text and retrieved content are not sources of identity or permission. Named service operations and data authority remain deterministic.
+
+Human disposition of a draft and execution of a domain command are separate attributable events.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+No autonomous emergency contact, general service dispatch or clinical judgement.
+
+Project sources: [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31).
+
+## Related technical reference
+
+- [Coordinator and tool brokerage](/care-link-docs/ai-agents/concepts/coordination/)
+- [Human authority and oversight](/care-link-docs/governance/concepts/human-authority/)

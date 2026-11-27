@@ -1,0 +1,33 @@
+---
+title: "Inference gateway"
+description: "The inference service mediates bounded generation against the selected local model."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+The inference service mediates bounded generation against the selected local model.
+
+## Responsibilities and integrations
+
+It binds a scoped request to its provider/model identity, context constraints and bounded work. The host bridge mediates local LM Studio rather than exposing it as an actor service.
+
+The model returns evidence selections under a compact schema in the qualified summary function. Trusted reconstruction creates the canonical proposal and validates its scope.
+
+Occupied compute and uncertain generation outcomes must be handled honestly; application timeout is not evidence that provider computation has stopped.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+Provider response has no service authority; a different artifact/template or function needs its own evidence.
+
+Project sources: [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D44 — Inference implementation overview](/care-link-docs/references/#source-d44); [D5 — Current inference model decision, 20 November](/care-link-docs/references/#source-d5); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10).
+
+## Related technical reference
+
+- [LM Studio](/care-link-docs/engineering/technologies/lm-studio/)
+- [Local inference integration](/care-link-docs/ai-agents/concepts/inference/)
+- [Structured output validation](/care-link-docs/ai-agents/security/output-validation/)

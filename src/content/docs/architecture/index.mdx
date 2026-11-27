@@ -1,0 +1,41 @@
+---
+title: System architecture
+description: Discover responsibilities, relationships and boundaries.
+---
+The high-level design separates actor interfaces, deterministic service coordination, governed data access and optional AI assistance. The logical relationships below are a **design view**, not a deployed network map or a claim that every relationship is enabled.
+
+import catalog from '../../../data/catalog.json';
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+<DiagramViewer diagramId="logical" choices={["logical","context","functional","data","deployment","trust","authority","ai","continuity","er","task-state","session-state"]} client:load />
+
+## Choose an architectural perspective
+
+| Reference | Technical questions |
+|---|---|
+| [Architecture views](views/) | Context, functional, software, integration, data, orchestration, deployment and operations. |
+| [Subsystem catalogue](subsystems/) | Responsibilities, implementation mapping and boundaries of each major subsystem. |
+| [Data-flow catalogue](flows/) | Detailed semantic sequences, information ownership, authority, failure paths and outcomes. |
+| [Security architecture](../security/) | Identity, trust, enforcement and information custody. |
+| [Technology products](../engineering/technologies/) | Concrete technology concerns, choices and evidence. |
+
+## Component reference
+
+This text alternative includes every component, even when interactive selection is unavailable.
+
+<table><thead><tr><th>Component</th><th>Responsibility</th></tr></thead><tbody>{catalog.components.map(c=><tr key={c.id}><td>{c.title}</td><td>{c.description}</td></tr>)}</tbody></table>
+
+## Architectural principles
+
+- Human roles and workload identities are distinct.
+- The core coordinates committed business effects; the model provides bounded proposals.
+- Data and audit boundaries preserve attributed facts and scoped decisions.
+- Simulated receivers represent fictional service outcomes.
+- Optional AI failure does not imply that a human-support path has completed.
+- The fallback is independent of optional inference.
+
+## Deployment and evidence
+
+Design maps services to a local workstation and containerized environment. The integrated candidate evidence includes protected deployed qualification; exact deployment and current serving authority are distinct. The documentation portal does not depend on this topology.
+
+[Technology map](../engineering/) · [Security model](../security/) · [Evidence](../references/)

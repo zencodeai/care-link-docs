@@ -1,0 +1,32 @@
+---
+title: "Service orchestration"
+description: "Core coordinates deterministic domain transitions and bounded jobs under current authority."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Core coordinates deterministic domain transitions and bounded jobs under current authority.
+
+## Technical explanation
+
+Each actor command has an owner and typed purpose; identity evidence is mapped to domain ownership/assignment and scoped decision context. The result reflects accepted state rather than only the UI request.
+
+Long-lived actions such as referrals, follow-up and AI preparation have distinct intent, work and outcome states. Background work re-enters domain authorization rather than inheriting unrestricted actor privileges.
+
+Human takeover and revocation change current authority; stale optional proposals must not be represented as active human decisions.
+
+## Visual reference
+
+<DiagramViewer diagramId="functional" client:visible />
+
+## Boundary and evidence
+
+A completed technical task or queued operation is not necessarily a confirmed service outcome.
+
+Project sources: [D13 — Service workflows high-level design](/care-link-docs/references/#source-d13); [D18 — Module and process LLD](/care-link-docs/references/#source-d18); [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11).
+
+## Related technical reference
+
+- [Worker assignment and handoff](/care-link-docs/architecture/flows/handoff/)
+- [AI task preparation](/care-link-docs/architecture/flows/ai-preparation/)

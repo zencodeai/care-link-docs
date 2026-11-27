@@ -1,0 +1,33 @@
+---
+title: "Envoy"
+description: "A service proxy that mediates network communication and observability."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Protected candidate evidence**
+
+A service proxy that mediates network communication and observability.
+
+## Selection, placement and operation
+
+The selected family uses standardized proxies with attested workload identity to constrain protected service communication. Envoy is a proxy rather than the owner of human authorization or business state.
+
+It participates in authenticated service communication and scoped traffic handling; application PEPs still constrain action, resource and fields.
+
+G-10 reports SPIRE/Envoy qualification observations; exact deployments and versions must be read from the reviewed candidate.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-envoy" client:visible />
+
+## Boundary and evidence
+
+A proxy or encrypted connection is not proof of correct policy enforcement for every business operation.
+
+Project sources: [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D49 — Protected Kubernetes workload trust composition](/care-link-docs/references/#source-d49); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+- [Official documentation](https://www.envoyproxy.io/docs/envoy/latest/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [SPIRE](/care-link-docs/engineering/technologies/spire/)
+- [Network and workload isolation](/care-link-docs/security/concepts/network-isolation/)

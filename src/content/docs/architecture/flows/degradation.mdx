@@ -1,0 +1,35 @@
+---
+title: "Manual continuity and fallback"
+description: "Separate optional AI outage, application degradation and independent fallback."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Separate optional AI outage, application degradation and independent fallback.
+
+## Data and authority flow
+
+**Information and ownership.** Manual service, private minimal help and static publication have different dependencies and authority.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-degradation" />
+
+**Alternative outcomes.** If required identity/control authority is unavailable, private help may be unavailable; static information is not a confirmed human service connection.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-degradation" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D2 — Demo architecture and context](/care-link-docs/references/#source-d2); [D16 — Reliability and operations design](/care-link-docs/references/#source-d16); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29); [D46 — Independent help implementation](/care-link-docs/references/#source-d46); [D47 — Static information implementation](/care-link-docs/references/#source-d47).
+
+## Related technical reference
+
+- [Reliability and continuity](/care-link-docs/assurance/continuity/)
+- [Independent minimal help](/care-link-docs/architecture/subsystems/minimal-help/)

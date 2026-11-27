@@ -1,0 +1,32 @@
+---
+title: "Module architecture and build boundaries"
+description: "Implementation packages map logical responsibilities to source-level ownership."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Implementation packages map logical responsibilities to source-level ownership.
+
+## Technical explanation
+
+The Python workspace lists services/core, identity, data, runtime, inference, simulators; host packages include help, static, recovery-control and inference-bridge. Shared packages include contracts, domain, workload-trust, policy-input and knowledge.
+
+The web workspace consumes TypeScript contracts; Python adapters consume typed shared rules. Deterministic domain libraries avoid direct UI or deployment ownership.
+
+Co-located core functions retain distinct domain responsibility; do not infer a separate running service from an LLD name.
+
+## Visual reference
+
+<DiagramViewer diagramId="logical" client:visible />
+
+## Boundary and evidence
+
+The existing LLD is authoritative for intended module boundaries; compare actual package and candidate evidence.
+
+Project sources: [D18 — Module and process LLD](/care-link-docs/references/#source-d18); [D37 — Python workspace and development tooling](/care-link-docs/references/#source-d37); [D39 — Actor web manifest](/care-link-docs/references/#source-d39); [D56 — Cross-language contract implementation](/care-link-docs/references/#source-d56); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50).
+
+## Related technical reference
+
+- [Software architecture](/care-link-docs/architecture/views/software/)
+- [Subsystem catalogue](/care-link-docs/architecture/subsystems/)

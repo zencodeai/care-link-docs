@@ -1,0 +1,35 @@
+---
+title: "Canonical audit"
+description: "Bind attributable authorized transitions and observations to evidence."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Bind attributable authorized transitions and observations to evidence.
+
+## Data and authority flow
+
+**Information and ownership.** Audit distinguishes actor, purpose, decision, version and outcome; content is minimized and evidence reads have independent scope.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-audit" />
+
+**Alternative outcomes.** No successful durable transition should be represented without required audit; absence of recorded receipt is not confirmation.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-audit" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D26 — Audit, rights and analytics LLD](/care-link-docs/references/#source-d26); [D3 — Security and governance design](/care-link-docs/references/#source-d3).
+
+## Related technical reference
+
+- [Audit and accountability](/care-link-docs/governance/concepts/audit-accountability/)
+- [Protected persistence and information custody](/care-link-docs/security/concepts/data-protection/)

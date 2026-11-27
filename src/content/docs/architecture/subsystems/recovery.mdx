@@ -1,0 +1,32 @@
+---
+title: "Recovery control"
+description: "Recovery control preserves current restriction and serving authority independently of a restored business snapshot."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+Recovery control preserves current restriction and serving authority independently of a restored business snapshot.
+
+## Responsibilities and integrations
+
+Recovery metadata and protected history live outside the restored store/cluster volume lifecycle. A restore target is initially quarantined and checked for integrity, compatibility and current authority.
+
+Current revocation, consent, deletion and hold decisions must survive restore. Human serving approval and controlled promotion are separate from backup verification.
+
+The design limits obsolete serving ownership and reconciles uncertain work rather than recreating historical effects.
+
+## Visual reference
+
+<DiagramViewer diagramId="continuity" client:visible />
+
+## Boundary and evidence
+
+Same-host risk persists. A valid old snapshot cannot certify present permissions or readiness.
+
+Project sources: [D48 — Recovery control implementation](/care-link-docs/references/#source-d48); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [Protected recovery and promotion](/care-link-docs/architecture/flows/recovery/)
+- [Backup, recovery and serving design](/care-link-docs/engineering/low-level-design/recovery/)

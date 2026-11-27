@@ -1,0 +1,32 @@
+---
+title: "Retrieval-augmented generation"
+description: "RAG combines retrieved source context with a model-mediated task."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+RAG combines retrieved source context with a model-mediated task.
+
+## Technical explanation
+
+Retrieval begins with current role/task scope and approved catalogue version. The local baseline uses lexical retrieval, not an evidenced semantic/vector store.
+
+Selected source information is provided as attributed context; generation returns bounded proposal information. The architecture retains separation between authored guidance, participant assertions and generated suggestions.
+
+Retrieval provenance makes review possible; it does not establish factual or clinical applicability by itself.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+Do not claim semantic embeddings, automated browsing, clinical correctness or general patient-facing generation.
+
+Project sources: [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D52 — Actor assistance requirements](/care-link-docs/references/#source-d52).
+
+## Related technical reference
+
+- [Scoped knowledge retrieval](/care-link-docs/architecture/flows/knowledge/)
+- [Knowledge integrity and disclosure](/care-link-docs/ai-agents/security/knowledge-security/)

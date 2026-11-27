@@ -1,0 +1,32 @@
+---
+title: "AI resource constraints and continuity"
+description: "Local inference is bounded by admitted task and measured compute conditions."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Local inference is bounded by admitted task and measured compute conditions.
+
+## Technical explanation
+
+The current decision defines scoped function/context/output limits and bounded work; provider capacity and timeout behavior must be measured rather than inferred from advertised capabilities.
+
+Task timeout, generation completion and actual resource occupancy are different observations. Optional work cannot be allowed to erase the manual-service path.
+
+G-06 isolated summary and G-10 integrated candidate observations have distinct model, workload and environment scope.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+Cold-start, whole-host availability and generalized throughput are not established by the documented qualification.
+
+Project sources: [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50); [D16 — Reliability and operations design](/care-link-docs/references/#source-d16).
+
+## Related technical reference
+
+- [Reliability and continuity](/care-link-docs/assurance/continuity/)
+- [Qwen](/care-link-docs/engineering/technologies/qwen/)

@@ -1,0 +1,39 @@
+---
+title: "Physical data model and entity relationships"
+description: "A data dictionary maps logical ownership into explicit persistence records and constraints."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import EngineeringRegistry from '@/components/reference/EngineeringRegistry.tsx';
+
+**Design reference • candidate evidence separate**
+
+A data dictionary maps logical ownership into explicit persistence records and constraints.
+
+## Technical explanation
+
+The physical storage dictionary and migration evidence describe identity, sessions, assertions, plans, consent, directory, workforce, task/review, referrals, rights/control and audit.
+
+Association semantics preserve author, subject and scope. Identity/account data is distinct from fictional personas; consent, referral intent and receipt are independent records.
+
+Data gateway separates projections from guarded mutations; lifecycle dependencies cover derived copies, holds, exports and backups.
+
+## Visual reference
+
+<DiagramViewer diagramId="er" client:visible />
+
+## Storage record inventory
+
+Browse 78 design records grouped by persistence boundary, including classification, field count, key-field count, relationship count and SQL type distribution. Exact column definitions, data values and runtime grants remain in the authoritative storage dictionary.
+
+<EngineeringRegistry kind="records" client:visible />
+
+## Boundary and evidence
+
+The visual ER reference is a reviewed conceptual slice; exact schema and revision-specific migrations are authoritative in source.
+
+Project sources: [D33 — Storage model](/care-link-docs/references/#source-d33); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D42 — Data implementation overview](/care-link-docs/references/#source-d42).
+
+## Related technical reference
+
+- [Information and data architecture](/care-link-docs/architecture/views/data-architecture/)
+- [PostgreSQL](/care-link-docs/engineering/technologies/postgresql/)

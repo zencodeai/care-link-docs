@@ -1,0 +1,32 @@
+---
+title: "Decision and enforcement points"
+description: "Decisions and effect enforcement have separate accountable owners."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Decisions and effect enforcement have separate accountable owners.
+
+## Technical explanation
+
+A policy decision point evaluates deterministic rules using trusted context. Policy enforcement points constrain the relevant operation or disclosure, including at controlled data boundaries.
+
+Domain services own state changes; the data boundary preserves guarded transactions, current scope and audit. Identity and network controls constrain who may reach a service before business evaluation.
+
+A permitted policy disposition is one input to an authorized effect, not an effect by itself.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+Uncertainty or unavailable required authority restricts the affected capability; no permission derived from a model.
+
+Project sources: [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D32 — Runtime control register](/care-link-docs/references/#source-d32); [D51 — Runtime controls requirements](/care-link-docs/references/#source-d51).
+
+## Related technical reference
+
+- [Deterministic policy decisions](/care-link-docs/governance/concepts/policy-decisions/)
+- [Policy and control responsibilities](/care-link-docs/architecture/subsystems/policy-control/)

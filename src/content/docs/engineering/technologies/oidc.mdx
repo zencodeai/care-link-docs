@@ -1,0 +1,33 @@
+---
+title: "OpenID Connect"
+description: "An identity protocol layered on OAuth-based authorization flows."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Selected protocol • identity boundary**
+
+An identity protocol layered on OAuth-based authorization flows.
+
+## Selection, placement and operation
+
+OIDC supplies authenticated end-user information to a relying party. CARE-Link identity/BFF adapters use scoped authentication evidence to create attributable role sessions.
+
+Identity evidence and current account status are distinct from application ownership or consent. Sensitive operations may require stronger current assurance.
+
+Identity verification and role separation have specific source/browser checks; deployment requires its own environment evidence.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-oidc" client:visible />
+
+## Boundary and evidence
+
+A token or login is not a worker assignment, field-sharing decision or application-wide permission.
+
+Project sources: [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D43 — Identity implementation overview](/care-link-docs/references/#source-d43); [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D3 — Security and governance design](/care-link-docs/references/#source-d3).
+- [Official documentation](https://openid.net/developers/how-connect-works/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Keycloak](/care-link-docs/engineering/technologies/keycloak/)
+- [Actor authentication](/care-link-docs/architecture/flows/authentication/)

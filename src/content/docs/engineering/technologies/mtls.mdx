@@ -1,0 +1,33 @@
+---
+title: "Mutual TLS"
+description: "Transport encryption with authentication of both participating peers."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Selected trust mechanism • deployed scope**
+
+Transport encryption with authentication of both participating peers.
+
+## Selection, placement and operation
+
+TLS protects communication in transit; mutual authentication additionally establishes workload peer identity. The selected workload-trust design applies it to protected service relationships.
+
+Service identity permits the receiving authority to evaluate the request under explicit workload and business scope. Network isolation and policy distinguish reachable from authorized actions.
+
+Actual protected connection evidence is environment-specific, and rotation and trust lifecycle remain operational responsibilities.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-mtls" client:visible />
+
+## Boundary and evidence
+
+Transport authentication does not by itself establish consent, object ownership or application permission.
+
+Project sources: [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D40 — Workload trust implementation overview](/care-link-docs/references/#source-d40); [D49 — Protected Kubernetes workload trust composition](/care-link-docs/references/#source-d49); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55).
+- [Official documentation](https://www.rfc-editor.org/rfc/rfc8446) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Workload identity and attestation](/care-link-docs/security/concepts/workload-identity/)
+- [Envoy](/care-link-docs/engineering/technologies/envoy/)

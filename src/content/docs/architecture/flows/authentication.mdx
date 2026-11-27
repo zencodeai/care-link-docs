@@ -1,0 +1,35 @@
+---
+title: "Actor authentication"
+description: "Establish attributed identity before business operations."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Establish attributed identity before business operations.
+
+## Data and authority flow
+
+**Information and ownership.** Account identity and assurance are distinct from fictional participant records; identity owns authentication truth, while domain authority owns the operation scope.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-authentication" />
+
+**Alternative outcomes.** Unavailable/expired identity or unauthorized role yields an explicit unavailable or restricted state; no role upgrade from a UI choice.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-authentication" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D43 — Identity implementation overview](/care-link-docs/references/#source-d43); [D57 — Role-specific web composition](/care-link-docs/references/#source-d57).
+
+## Related technical reference
+
+- [Human identity and sessions](/care-link-docs/security/concepts/human-identity/)
+- [Edge and identity services](/care-link-docs/architecture/subsystems/edge-identity/)

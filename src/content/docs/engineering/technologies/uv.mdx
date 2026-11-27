@@ -1,0 +1,33 @@
+---
+title: "uv"
+description: "A Python dependency and project management tool used for locked workspaces."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Source toolchain • locked Python workspace**
+
+A Python dependency and project management tool used for locked workspaces.
+
+## Selection, placement and operation
+
+The demonstration organizes Python services and shared packages into a workspace and locks dependencies with uv. This supports repeatable local development and avoids dependency drift.
+
+The locked environment is distinct from container images and deployment configuration. Verification uses the relevant package and candidate scope.
+
+Library version, Python runtime and dependency changes are reviewed together.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-uv" client:visible />
+
+## Boundary and evidence
+
+A locked install is reproducibility evidence, not proof of runtime behavior.
+
+Project sources: [D37 — Python workspace and development tooling](/care-link-docs/references/#source-d37); [D38 — Locked Python dependencies](/care-link-docs/references/#source-d38); [D9 — Scoped local development and demonstration instructions](/care-link-docs/references/#source-d9); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50).
+- [Official documentation](https://docs.astral.sh/uv/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Python](/care-link-docs/engineering/technologies/python/)
+- [Module architecture and build boundaries](/care-link-docs/engineering/low-level-design/modules/)

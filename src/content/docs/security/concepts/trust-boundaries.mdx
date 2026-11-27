@@ -1,0 +1,32 @@
+---
+title: "Trust boundaries"
+description: "A trust boundary marks a change in authority, identity or information custody, not just a network hop."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+A trust boundary marks a change in authority, identity or information custody, not just a network hop.
+
+## Technical explanation
+
+Human access, domain control, untrusted proposals, governed data and simulated external effects have distinct trust responsibilities. A connection arrow represents a deliberately scoped relationship, not universal permission.
+
+Workload identity and infrastructure separation reduce reachable capabilities; application and repository checks evaluate actor, object, purpose and fields.
+
+The host and private cluster share physical failure domains despite logical isolation.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+Architecture describes expected defensive properties; environment evidence must demonstrate actual isolation.
+
+Project sources: [D2 — Demo architecture and context](/care-link-docs/references/#source-d2); [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D49 — Protected Kubernetes workload trust composition](/care-link-docs/references/#source-d49); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55).
+
+## Related technical reference
+
+- [Deployment architecture](/care-link-docs/architecture/views/deployment/)
+- [Architectural planes and trust zones](/care-link-docs/projects/care-link/model/planes-zones/)

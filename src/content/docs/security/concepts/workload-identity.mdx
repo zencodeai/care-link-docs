@@ -1,0 +1,33 @@
+---
+title: "Workload identity and attestation"
+description: "Services have distinct identities separate from human roles."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Services have distinct identities separate from human roles.
+
+## Technical explanation
+
+SPIFFE defines workload identity concepts; SPIRE supplies attestation and identity issuance in the documented candidate family. The trust package and protected composition provide actual implementation context.
+
+Mutual authentication establishes service identity and transport integrity. Destination and application authorization still determine whether a particular request is permitted.
+
+Workload identity lifecycle and rotation are platform responsibilities; a service principal is not a delegated human decision.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+Design selection and deployed workload probes are separate evidence; ordinary trust cannot protect against every host compromise.
+
+Project sources: [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D40 — Workload trust implementation overview](/care-link-docs/references/#source-d40); [D49 — Protected Kubernetes workload trust composition](/care-link-docs/references/#source-d49); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [SPIRE](/care-link-docs/engineering/technologies/spire/)
+- [SPIFFE](/care-link-docs/engineering/technologies/spiffe/)
+- [Mutual TLS](/care-link-docs/engineering/technologies/mtls/)

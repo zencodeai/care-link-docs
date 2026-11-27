@@ -1,0 +1,32 @@
+---
+title: "Authority type system"
+description: "Authority types make the permitted sources of consequential decisions explicit."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Model reference**
+
+Authority types make the permitted sources of consequential decisions explicit.
+
+## Technical explanation
+
+Proposers produce suggestions; disposers evaluate a decision; enforcers constrain effects. Human authority records attributed decisions, sourced truth supplies governed facts, fallback preserves limited continuity, control governs system state and observers report evidence.
+
+An element’s consumes edges are checked against the authority graph. This is a design type system: a proposer does not become a decision authority by consuming a record, and monitoring output does not authorize execution.
+
+The demo instantiates the principle through scoped humans, deterministic domain and policy responsibilities, and bounded assistance.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+The model graph is not an actual connectivity diagram or proof of enforcement in a deployed environment.
+
+Project sources: [M1 — CARE-Link model README and source model](/care-link-docs/references/#source-m1); [M3 — Model registry and authority schema](/care-link-docs/references/#source-m3); [M6 — Generated architecture views](/care-link-docs/references/#source-m6); [D3 — Security and governance design](/care-link-docs/references/#source-d3).
+
+## Related technical reference
+
+- [Human authority and oversight](/care-link-docs/governance/concepts/human-authority/)
+- [System architecture](/care-link-docs/architecture/)

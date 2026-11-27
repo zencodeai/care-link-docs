@@ -1,0 +1,33 @@
+---
+title: "Actor web applications"
+description: "Role-oriented web applications present authorized workflows and scoped projections."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+Role-oriented web applications present authorized workflows and scoped projections.
+
+## Responsibilities and integrations
+
+Separate participant, worker, supervisor, receiver and assurance workspaces preserve actor-specific operations and labels. React components and typed contracts render business state returned by the owning service.
+
+EN/FR views and role-specific sign-in compositions are part of candidate browser evidence. Inputs are attributed; role selection alone does not confer access. UI controls expose pending, uncertain or unavailable states rather than assuming success.
+
+The web boundary owns presentation, not consent, identity truth or durable transitions. Manual work remains visible when optional assistance is unavailable.
+
+## Visual reference
+
+<DiagramViewer diagramId="logical" client:visible />
+
+## Boundary and evidence
+
+UI validation is useful but cannot establish server authorization. Browser checks are scoped to the candidate.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D22 — Actor UI and state LLD](/care-link-docs/references/#source-d22); [D57 — Role-specific web composition](/care-link-docs/references/#source-d57); [D39 — Actor web manifest](/care-link-docs/references/#source-d39); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [React](/care-link-docs/engineering/technologies/react/)
+- [Human identity and sessions](/care-link-docs/security/concepts/human-identity/)
+- [Participant intake and assertions](/care-link-docs/architecture/flows/intake/)

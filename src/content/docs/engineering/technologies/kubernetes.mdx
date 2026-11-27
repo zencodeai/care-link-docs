@@ -1,0 +1,34 @@
+---
+title: "Kubernetes"
+description: "A platform for scheduling and managing containerized workloads."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Private protected deployment evidence**
+
+A platform for scheduling and managing containerized workloads.
+
+## Selection, placement and operation
+
+The private local deployment design maps services to Kubernetes while keeping the host inference and independent help/static/recovery responsibilities distinct.
+
+Workload identity, controlled service communication, persistent storage and readiness are separate configuration and verification concerns. Namespace separation alone cannot establish authority.
+
+G-10 reports protected deployed candidate evidence; current environment and software pins require exact receipt review.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-kubernetes" client:visible />
+
+## Boundary and evidence
+
+Single-workstation placement retains shared host failure and administrative risks.
+
+Project sources: [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D28 — Deployment and configuration LLD](/care-link-docs/references/#source-d28); [D49 — Protected Kubernetes workload trust composition](/care-link-docs/references/#source-d49); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+- [Official documentation](https://kubernetes.io/docs/concepts/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Docker](/care-link-docs/engineering/technologies/docker/)
+- [Deployment architecture](/care-link-docs/architecture/views/deployment/)
+- [Reliability and continuity](/care-link-docs/assurance/continuity/)

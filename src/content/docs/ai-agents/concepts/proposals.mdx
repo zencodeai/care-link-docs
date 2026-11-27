@@ -1,0 +1,32 @@
+---
+title: "Structured proposals"
+description: "The output contract separates untrusted generation from a canonical unsent draft."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+The output contract separates untrusted generation from a canonical unsent draft.
+
+## Technical explanation
+
+The qualified worker-summary function asks the model for a compact evidence-selection response, then trusted code reconstructs the proposal with bound context/source information.
+
+Deterministic validators check the expected fields and selections before the draft is exposed. Draft review is tied to the exact attributable content.
+
+Model output never becomes a direct command; an authorized human may edit, reject or accept under the current domain scope.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+A schema-valid proposal is not a factual, clinical or authority guarantee.
+
+Project sources: [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10).
+
+## Related technical reference
+
+- [Structured output validation](/care-link-docs/ai-agents/security/output-validation/)
+- [Human review of AI proposals](/care-link-docs/architecture/flows/human-review/)

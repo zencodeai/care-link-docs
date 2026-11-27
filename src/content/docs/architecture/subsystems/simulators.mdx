@@ -1,0 +1,32 @@
+---
+title: "Simulated services and training"
+description: "Simulators represent fictional receiving-service behavior and isolated training observations."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+Simulators represent fictional receiving-service behavior and isolated training observations.
+
+## Responsibilities and integrations
+
+Receiving actors see only scoped referral packages and record receipt/status separately from sender intent. Fixture variants support exercising uncertain or partial outcomes without a live connector.
+
+Training has distinct custody and scenario artifacts; replay compares pinned deterministic observations rather than generating a new clinical judgement.
+
+The integrated handoff records training and replay routes, EN/FR browser checks and a synthetic candidate journey.
+
+## Visual reference
+
+<DiagramViewer diagramId="logical" client:visible />
+
+## Boundary and evidence
+
+Simulation is not evidence of partner availability, real emergency integration or a clinical outcome.
+
+Project sources: [D27 — Simulators and replay LLD](/care-link-docs/references/#source-d27); [D45 — Simulators implementation overview](/care-link-docs/references/#source-d45); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6); [D7 — Integrated synthetic demo runbook](/care-link-docs/references/#source-d7).
+
+## Related technical reference
+
+- [Simulated referral and receipt](/care-link-docs/architecture/flows/referral/)
+- [State-machine reference](/care-link-docs/engineering/low-level-design/state-machines/)

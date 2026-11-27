@@ -1,0 +1,35 @@
+---
+title: "Consent and sharing authorization"
+description: "Record purpose-specific human sharing choices before effect."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Record purpose-specific human sharing choices before effect.
+
+## Data and authority flow
+
+**Information and ownership.** Consent is an attributed grant/revocation linked to subject, purpose, recipient, fields and lifecycle; role access is a separate concern.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-consent" />
+
+**Alternative outcomes.** Declined, withdrawn or uncertain scope restricts the affected action; a generic role is not consent.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-consent" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1).
+
+## Related technical reference
+
+- [Consent governance](/care-link-docs/governance/concepts/consent-governance/)
+- [Authorization and access scope](/care-link-docs/security/concepts/authorization/)

@@ -1,0 +1,33 @@
+---
+title: "pnpm"
+description: "Package manager and workspace tooling for reproducible JavaScript dependencies."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Source toolchain • pnpm 10.20.0**
+
+Package manager and workspace tooling for reproducible JavaScript dependencies.
+
+## Selection, placement and operation
+
+The root manifest pins pnpm 10.20.0; the lock describes selected dependency versions and workspace references. Separate frontend and shared contracts use this workspace model.
+
+A frozen-lockfile install and typecheck verify dependency inputs before builds. Source and lock changes remain reviewable.
+
+The documentation portal has its own independent lock.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-pnpm" client:visible />
+
+## Boundary and evidence
+
+Dependency installation is not application qualification.
+
+Project sources: [D59 — Root web toolchain and dependency manifest](/care-link-docs/references/#source-d59); [D58 — Demo dependency and tool pins](/care-link-docs/references/#source-d58); [D39 — Actor web manifest](/care-link-docs/references/#source-d39); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50).
+- [Official documentation](https://pnpm.io/) — reviewed November 27, 2026; project pins determine the binding.
+
+## Related technical reference
+
+- [Node.js](/care-link-docs/engineering/technologies/nodejs/)
+- [Technology bindings](/care-link-docs/engineering/)

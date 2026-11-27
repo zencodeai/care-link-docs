@@ -1,0 +1,32 @@
+---
+title: "Network and workload isolation"
+description: "Defense-in-depth restricts service dependencies by design."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Defense-in-depth restricts service dependencies by design.
+
+## Technical explanation
+
+The platform differentiates actor ingress, identity, deterministic service functions, proposal runtime, persistence, inference and simulated services. Required routes are reviewed in the deployed candidate rather than assumed from names.
+
+The runtime relies on its broker for permitted requests; data custody and local model access are separate protected concerns. Network and workload controls complement action-level authorization.
+
+A namespace or container alone is not an independently administered or physical failure domain.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+Documentation is an explanatory boundary map, not private network configuration or an intrusion guide.
+
+Project sources: [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D28 — Deployment and configuration LLD](/care-link-docs/references/#source-d28); [D49 — Protected Kubernetes workload trust composition](/care-link-docs/references/#source-d49); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55).
+
+## Related technical reference
+
+- [Deployment architecture](/care-link-docs/architecture/views/deployment/)
+- [Envoy](/care-link-docs/engineering/technologies/envoy/)

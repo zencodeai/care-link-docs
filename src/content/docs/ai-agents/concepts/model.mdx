@@ -1,0 +1,32 @@
+---
+title: "Language model and selected Qwen artifact"
+description: "The selected local direction is Qwen3.8-27B, replacing earlier Gemma model choices."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+The selected local direction is Qwen3.8-27B, replacing earlier Gemma model choices.
+
+## Technical explanation
+
+Model name, immutable artifact, provider/API identity, tokenizer and prompt template are distinct. The recorded candidate uses an MLX 4-bit artifact and qualified summary profile.
+
+Quantization and local hosting address workstation resource characteristics; nominal context capability is not the admitted function context or measured workload capacity.
+
+Qualification binds the actual model/function and conditions observed; it does not transfer to another model or prompt.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+No general clinical or production readiness claim; selection does not itself authorize function serving.
+
+Project sources: [D5 — Current inference model decision, 20 November](/care-link-docs/references/#source-d5); [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10).
+
+## Related technical reference
+
+- [Qwen](/care-link-docs/engineering/technologies/qwen/)
+- [LM Studio](/care-link-docs/engineering/technologies/lm-studio/)

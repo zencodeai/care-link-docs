@@ -1,0 +1,33 @@
+---
+title: "Edge and identity services"
+description: "The edge mediates actor requests and identity supplies authenticated account evidence."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+The edge mediates actor requests and identity supplies authenticated account evidence.
+
+## Responsibilities and integrations
+
+The design distinguishes browser transport and identity ceremonies from business session ownership. The BFF presents role-specific application routes and server-mediated sessions.
+
+Identity handles accounts, authentication evidence, current status, reauthentication and revocation. A fictional persona is not inferred from a real account or relationship. Core interprets actor ownership and permitted operations.
+
+Cookie/session lifecycle and workload identity are independent of the demo data model. The identity boundary uses separate identity persistence rather than reading business records.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+Authentication does not grant participant or workforce authority; loss of current private authority restricts dependent operations.
+
+Project sources: [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D43 — Identity implementation overview](/care-link-docs/references/#source-d43); [D2 — Demo architecture and context](/care-link-docs/references/#source-d2); [D18 — Module and process LLD](/care-link-docs/references/#source-d18).
+
+## Related technical reference
+
+- [Human identity and sessions](/care-link-docs/security/concepts/human-identity/)
+- [Keycloak](/care-link-docs/engineering/technologies/keycloak/)
+- [Actor authentication](/care-link-docs/architecture/flows/authentication/)

@@ -1,0 +1,2605 @@
+[
+  {
+    "route": "projects/care-link/model/model-driven",
+    "group": "projects/care-link/model",
+    "title": "Model-driven architecture",
+    "summary": "The CARE-Link repository treats the model as the authority rather than an application deployment.",
+    "sources": [
+      "M1",
+      "M2",
+      "M5",
+      "M8"
+    ],
+    "related": [
+      "projects/care-link",
+      "projects/care-link-demo",
+      "architecture"
+    ],
+    "diagram": null,
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/requirements-elements",
+    "group": "projects/care-link/model",
+    "title": "Requirements and architectural elements",
+    "summary": "The system model makes requirements and architectural obligations navigable by stable IDs.",
+    "sources": [
+      "M1",
+      "M3",
+      "M5",
+      "D53"
+    ],
+    "related": [
+      "projects/care-link/model/invariants",
+      "references/traceability"
+    ],
+    "diagram": null,
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/authority",
+    "group": "projects/care-link/model",
+    "title": "Authority type system",
+    "summary": "Authority types make the permitted sources of consequential decisions explicit.",
+    "sources": [
+      "M1",
+      "M3",
+      "M6",
+      "D3"
+    ],
+    "related": [
+      "governance/concepts/human-authority",
+      "architecture"
+    ],
+    "diagram": "authority",
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/planes-zones",
+    "group": "projects/care-link/model",
+    "title": "Architectural planes and trust zones",
+    "summary": "Planes divide responsibilities; zones divide trust. They are orthogonal classifications.",
+    "sources": [
+      "M1",
+      "M3",
+      "M6",
+      "D2",
+      "D12"
+    ],
+    "related": [
+      "security/concepts/trust-boundaries",
+      "architecture/views/deployment"
+    ],
+    "diagram": "trust",
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/invariants",
+    "group": "projects/care-link/model",
+    "title": "Invariants and their verification",
+    "summary": "The model records 16 governed invariants as explicit system properties.",
+    "sources": [
+      "M1",
+      "M4",
+      "M8",
+      "M2"
+    ],
+    "related": [
+      "security",
+      "governance",
+      "references/traceability"
+    ],
+    "diagram": null,
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/policy-model",
+    "group": "projects/care-link/model",
+    "title": "Policy model",
+    "summary": "Policy nodes represent governed decision concerns, independently of a concrete evaluation engine.",
+    "sources": [
+      "M1",
+      "M9",
+      "M7",
+      "D25"
+    ],
+    "related": [
+      "governance/concepts/policy-decisions",
+      "engineering/technologies/opa"
+    ],
+    "diagram": null,
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/data-classification",
+    "group": "projects/care-link/model",
+    "title": "Information classification",
+    "summary": "Model data classes describe what categories of information may exist, with purpose and lifecycle constraints.",
+    "sources": [
+      "M1",
+      "M10",
+      "D11",
+      "D21"
+    ],
+    "related": [
+      "architecture/views/data-architecture",
+      "security/concepts/data-protection"
+    ],
+    "diagram": null,
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/bindings",
+    "group": "projects/care-link/model",
+    "title": "Technology binding model",
+    "summary": "The upstream model deliberately separates architecture from concrete product selections.",
+    "sources": [
+      "M1",
+      "M7",
+      "D17",
+      "D54"
+    ],
+    "related": [
+      "engineering",
+      "engineering/technologies/opa"
+    ],
+    "diagram": null,
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/validation",
+    "group": "projects/care-link/model",
+    "title": "Model validation",
+    "summary": "Model validation checks the structural integrity and declared authority graph of the governed representation.",
+    "sources": [
+      "M1",
+      "M2",
+      "M5"
+    ],
+    "related": [
+      "engineering/low-level-design/verification",
+      "references"
+    ],
+    "diagram": null,
+    "status": "Model reference"
+  },
+  {
+    "route": "projects/care-link/model/assurance",
+    "group": "projects/care-link/model",
+    "title": "Evidence layers and governance",
+    "summary": "The upstream model separates validation from assurance and retains open decisions.",
+    "sources": [
+      "M1",
+      "M2",
+      "M8"
+    ],
+    "related": [
+      "references",
+      "governance/concepts/release-governance"
+    ],
+    "diagram": null,
+    "status": "Model reference"
+  },
+  {
+    "route": "architecture/views/context",
+    "group": "architecture/views",
+    "title": "System context",
+    "summary": "The demo is a private synthetic actor-led service, not a deployed community service.",
+    "sources": [
+      "D2",
+      "D1",
+      "D13",
+      "D6"
+    ],
+    "related": [
+      "architecture",
+      "discover/projects"
+    ],
+    "diagram": "context",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/views/functional",
+    "group": "architecture/views",
+    "title": "Functional architecture",
+    "summary": "Functions describe what actors can accomplish without assigning implementation ownership to a UI.",
+    "sources": [
+      "D1",
+      "D13",
+      "D6",
+      "D7"
+    ],
+    "related": [
+      "features",
+      "use",
+      "architecture/flows"
+    ],
+    "diagram": "functional",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/views/software",
+    "group": "architecture/views",
+    "title": "Software architecture",
+    "summary": "The implementation separates domain orchestration from identity, persistence, AI and simulator concerns.",
+    "sources": [
+      "D18",
+      "D37",
+      "D39",
+      "D50"
+    ],
+    "related": [
+      "engineering/low-level-design/modules",
+      "architecture/subsystems"
+    ],
+    "diagram": "logical",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/views/integration",
+    "group": "architecture/views",
+    "title": "Integration architecture",
+    "summary": "Integration links are typed responsibilities, not a permission grant between arbitrary endpoints.",
+    "sources": [
+      "D15",
+      "D19",
+      "D2",
+      "D7"
+    ],
+    "related": [
+      "architecture/flows",
+      "engineering/low-level-design/interfaces"
+    ],
+    "diagram": "logical",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/views/data-architecture",
+    "group": "architecture/views",
+    "title": "Information and data architecture",
+    "summary": "The logical information model assigns each durable fact to an accountable domain owner.",
+    "sources": [
+      "D11",
+      "D21",
+      "D33",
+      "D26"
+    ],
+    "related": [
+      "engineering/low-level-design/data-model",
+      "architecture/flows/consent"
+    ],
+    "diagram": "data",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/views/orchestration",
+    "group": "architecture/views",
+    "title": "Service orchestration",
+    "summary": "Core coordinates deterministic domain transitions and bounded jobs under current authority.",
+    "sources": [
+      "D13",
+      "D18",
+      "D19",
+      "D11"
+    ],
+    "related": [
+      "architecture/flows/handoff",
+      "architecture/flows/ai-preparation"
+    ],
+    "diagram": "functional",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/views/deployment",
+    "group": "architecture/views",
+    "title": "Deployment architecture",
+    "summary": "The design targets a private local container environment with independently composed host responsibilities.",
+    "sources": [
+      "D12",
+      "D28",
+      "D29",
+      "D49",
+      "D55",
+      "D6"
+    ],
+    "related": [
+      "engineering/technologies/kubernetes",
+      "assurance/continuity"
+    ],
+    "diagram": "deployment",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/views/operations",
+    "group": "architecture/views",
+    "title": "Operational architecture",
+    "summary": "Operations preserve honest service continuity and scoped observability.",
+    "sources": [
+      "D16",
+      "D29",
+      "D46",
+      "D47",
+      "D48",
+      "D6"
+    ],
+    "related": [
+      "assurance/continuity",
+      "architecture/flows/recovery"
+    ],
+    "diagram": "continuity",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/subsystems/actor-apps",
+    "group": "architecture/subsystems",
+    "title": "Actor web applications",
+    "summary": "Role-oriented web applications present authorized workflows and scoped projections.",
+    "sources": [
+      "D1",
+      "D22",
+      "D57",
+      "D39",
+      "D6"
+    ],
+    "related": [
+      "engineering/technologies/react",
+      "security/concepts/human-identity",
+      "architecture/flows/intake"
+    ],
+    "diagram": "logical",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/edge-identity",
+    "group": "architecture/subsystems",
+    "title": "Edge and identity services",
+    "summary": "The edge mediates actor requests and identity supplies authenticated account evidence.",
+    "sources": [
+      "D20",
+      "D43",
+      "D2",
+      "D18"
+    ],
+    "related": [
+      "security/concepts/human-identity",
+      "engineering/technologies/keycloak",
+      "architecture/flows/authentication"
+    ],
+    "diagram": "trust",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/core",
+    "group": "architecture/subsystems",
+    "title": "Deterministic service core",
+    "summary": "Core owns deterministic domain meaning and coordinates admitted service actions.",
+    "sources": [
+      "D18",
+      "D41",
+      "D13",
+      "D19"
+    ],
+    "related": [
+      "architecture/views/orchestration",
+      "architecture/flows/handoff",
+      "governance/concepts/realtime"
+    ],
+    "diagram": "logical",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/data",
+    "group": "architecture/subsystems",
+    "title": "Data and audit gateway",
+    "summary": "Data supplies authoritative scoped business state and consistent durable transitions.",
+    "sources": [
+      "D11",
+      "D21",
+      "D42",
+      "D26"
+    ],
+    "related": [
+      "engineering/technologies/postgresql",
+      "architecture/views/data-architecture",
+      "architecture/flows/audit"
+    ],
+    "diagram": "data",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/policy-control",
+    "group": "architecture/subsystems",
+    "title": "Policy and control responsibilities",
+    "summary": "Deterministic policy decisions and governance state constrain actions before business effects.",
+    "sources": [
+      "D3",
+      "D25",
+      "D32",
+      "D51"
+    ],
+    "related": [
+      "governance/concepts/policy-decisions",
+      "engineering/technologies/opa",
+      "security/concepts/enforcement"
+    ],
+    "diagram": "authority",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/runtime",
+    "group": "architecture/subsystems",
+    "title": "Bounded agent runtime",
+    "summary": "The runtime prepares useful proposals within an admitted actor task.",
+    "sources": [
+      "D24",
+      "D31",
+      "D4",
+      "D10"
+    ],
+    "related": [
+      "ai-agents/concepts/task-lifecycle",
+      "ai-agents/security/agent-authority",
+      "engineering/technologies/langgraph"
+    ],
+    "diagram": "ai",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/inference",
+    "group": "architecture/subsystems",
+    "title": "Inference gateway",
+    "summary": "The inference service mediates bounded generation against the selected local model.",
+    "sources": [
+      "D24",
+      "D31",
+      "D44",
+      "D5",
+      "D10"
+    ],
+    "related": [
+      "engineering/technologies/lm-studio",
+      "ai-agents/concepts/inference",
+      "ai-agents/security/output-validation"
+    ],
+    "diagram": "ai",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/knowledge",
+    "group": "architecture/subsystems",
+    "title": "Knowledge catalogue and retrieval",
+    "summary": "Knowledge supplies versioned patient-independent source material to scoped assistance.",
+    "sources": [
+      "D4",
+      "D31",
+      "D52"
+    ],
+    "related": [
+      "ai-agents/concepts/knowledge",
+      "ai-agents/concepts/rag",
+      "governance/concepts/knowledge-governance"
+    ],
+    "diagram": "ai",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/simulators",
+    "group": "architecture/subsystems",
+    "title": "Simulated services and training",
+    "summary": "Simulators represent fictional receiving-service behavior and isolated training observations.",
+    "sources": [
+      "D27",
+      "D45",
+      "D6",
+      "D7"
+    ],
+    "related": [
+      "architecture/flows/referral",
+      "engineering/low-level-design/state-machines"
+    ],
+    "diagram": "logical",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/host-bridge",
+    "group": "architecture/subsystems",
+    "title": "Host inference bridge",
+    "summary": "A separate host adapter connects the inference service to the approved local provider.",
+    "sources": [
+      "D28",
+      "D24",
+      "D44",
+      "D5"
+    ],
+    "related": [
+      "architecture/views/deployment",
+      "engineering/technologies/lm-studio"
+    ],
+    "diagram": "deployment",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/minimal-help",
+    "group": "architecture/subsystems",
+    "title": "Independent minimal help",
+    "summary": "A separate host entry provides narrowly scoped assistance when the application path is unavailable.",
+    "sources": [
+      "D46",
+      "D2",
+      "D16",
+      "D29"
+    ],
+    "related": [
+      "assurance/continuity",
+      "architecture/flows/degradation"
+    ],
+    "diagram": "continuity",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/static-info",
+    "group": "architecture/subsystems",
+    "title": "Independent static information",
+    "summary": "The static service publishes reviewed information without depending on optional AI or business persistence.",
+    "sources": [
+      "D47",
+      "D2",
+      "D16",
+      "D29"
+    ],
+    "related": [
+      "assurance/continuity",
+      "architecture/flows/degradation"
+    ],
+    "diagram": "continuity",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/recovery",
+    "group": "architecture/subsystems",
+    "title": "Recovery control",
+    "summary": "Recovery control preserves current restriction and serving authority independently of a restored business snapshot.",
+    "sources": [
+      "D48",
+      "D29",
+      "D11",
+      "D6"
+    ],
+    "related": [
+      "architecture/flows/recovery",
+      "engineering/low-level-design/recovery"
+    ],
+    "diagram": "continuity",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/subsystems/jobs-telemetry",
+    "group": "architecture/subsystems",
+    "title": "Jobs and operational telemetry",
+    "summary": "Background work and observation have bounded, explicitly owned responsibilities.",
+    "sources": [
+      "D18",
+      "D16",
+      "D11",
+      "D29"
+    ],
+    "related": [
+      "architecture/views/operations",
+      "governance/concepts/audit-accountability"
+    ],
+    "diagram": "continuity",
+    "status": "Design and implementation mapping \u2022 scoped evidence"
+  },
+  {
+    "route": "architecture/flows/authentication",
+    "group": "architecture/flows",
+    "title": "Actor authentication",
+    "summary": "Establish attributed identity before business operations.",
+    "sources": [
+      "D1",
+      "D20",
+      "D43",
+      "D57"
+    ],
+    "related": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/edge-identity"
+    ],
+    "diagram": "flow-authentication",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/session",
+    "group": "architecture/flows",
+    "title": "Session initiation",
+    "summary": "Establish a synthetic participant session with attributable scope.",
+    "sources": [
+      "D1",
+      "D13",
+      "D22",
+      "D19"
+    ],
+    "related": [
+      "architecture/subsystems/core",
+      "architecture/views/orchestration"
+    ],
+    "diagram": "flow-session",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/intake",
+    "group": "architecture/flows",
+    "title": "Participant intake and assertions",
+    "summary": "Capture fictional participant information while retaining attribution and uncertainty.",
+    "sources": [
+      "D1",
+      "D13",
+      "D11",
+      "D22"
+    ],
+    "related": [
+      "features",
+      "architecture/views/data-architecture"
+    ],
+    "diagram": "flow-intake",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/human-request",
+    "group": "architecture/flows",
+    "title": "Human support request",
+    "summary": "A human request is distinct from optional assessment or AI assistance.",
+    "sources": [
+      "D1",
+      "D13",
+      "D16",
+      "D22"
+    ],
+    "related": [
+      "architecture/flows/handoff",
+      "assurance/continuity"
+    ],
+    "diagram": "flow-human-request",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/handoff",
+    "group": "architecture/flows",
+    "title": "Worker assignment and handoff",
+    "summary": "Transfer responsibility through an explicit authorized human acceptance.",
+    "sources": [
+      "D1",
+      "D13",
+      "D22",
+      "D11"
+    ],
+    "related": [
+      "architecture/flows/human-request",
+      "governance/concepts/human-authority"
+    ],
+    "diagram": "flow-handoff",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/service-discovery",
+    "group": "architecture/flows",
+    "title": "Service discovery",
+    "summary": "Present provenance-qualified service information, not inferred availability.",
+    "sources": [
+      "D13",
+      "D23",
+      "D11"
+    ],
+    "related": [
+      "architecture/subsystems/knowledge",
+      "architecture/flows/referral"
+    ],
+    "diagram": "flow-service-discovery",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/consent",
+    "group": "architecture/flows",
+    "title": "Consent and sharing authorization",
+    "summary": "Record purpose-specific human sharing choices before effect.",
+    "sources": [
+      "D11",
+      "D23",
+      "D25",
+      "D1"
+    ],
+    "related": [
+      "governance/concepts/consent-governance",
+      "security/concepts/authorization"
+    ],
+    "diagram": "flow-consent",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/referral",
+    "group": "architecture/flows",
+    "title": "Simulated referral and receipt",
+    "summary": "Keep referral authorization, intent and observed receipt separate.",
+    "sources": [
+      "D23",
+      "D11",
+      "D7",
+      "D6"
+    ],
+    "related": [
+      "architecture/flows/consent",
+      "architecture/subsystems/simulators"
+    ],
+    "diagram": "flow-referral",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/crisis-plan",
+    "group": "architecture/flows",
+    "title": "Crisis-plan sharing and correction",
+    "summary": "Preserve attributable preferences and scope-specific plan sharing.",
+    "sources": [
+      "D1",
+      "D23",
+      "D11",
+      "D7"
+    ],
+    "related": [
+      "governance/concepts/consent-governance",
+      "architecture/views/data-architecture"
+    ],
+    "diagram": "flow-crisis-plan",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/ai-preparation",
+    "group": "architecture/flows",
+    "title": "AI task preparation",
+    "summary": "Prepare a bounded worker proposal under an admitted human task.",
+    "sources": [
+      "D4",
+      "D24",
+      "D31",
+      "D10"
+    ],
+    "related": [
+      "ai-agents/concepts/task-lifecycle",
+      "architecture/flows/human-review"
+    ],
+    "diagram": "flow-ai-preparation",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/knowledge",
+    "group": "architecture/flows",
+    "title": "Scoped knowledge retrieval",
+    "summary": "Retrieve provenance-bearing reference context without granting clinical authority.",
+    "sources": [
+      "D4",
+      "D31",
+      "D52"
+    ],
+    "related": [
+      "ai-agents/concepts/knowledge",
+      "ai-agents/security/knowledge-security"
+    ],
+    "diagram": "flow-knowledge",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/inference",
+    "group": "architecture/flows",
+    "title": "Bounded inference",
+    "summary": "Mediate admitted local model assistance and validate the result.",
+    "sources": [
+      "D4",
+      "D5",
+      "D24",
+      "D31",
+      "D10"
+    ],
+    "related": [
+      "ai-agents/concepts/inference",
+      "engineering/technologies/lm-studio"
+    ],
+    "diagram": "flow-inference",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/human-review",
+    "group": "architecture/flows",
+    "title": "Human review of AI proposals",
+    "summary": "Human disposition stays distinct from generated content and committed domain effects.",
+    "sources": [
+      "D4",
+      "D24",
+      "D25",
+      "D10"
+    ],
+    "related": [
+      "ai-agents/concepts/human-review",
+      "governance/concepts/approvals"
+    ],
+    "diagram": "flow-human-review",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/audit",
+    "group": "architecture/flows",
+    "title": "Canonical audit",
+    "summary": "Bind attributable authorized transitions and observations to evidence.",
+    "sources": [
+      "D11",
+      "D21",
+      "D26",
+      "D3"
+    ],
+    "related": [
+      "governance/concepts/audit-accountability",
+      "security/concepts/data-protection"
+    ],
+    "diagram": "flow-audit",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/follow-up",
+    "group": "architecture/flows",
+    "title": "Authorized follow-up",
+    "summary": "Represent continuation as a distinct owned workflow.",
+    "sources": [
+      "D13",
+      "D11",
+      "D23",
+      "D1"
+    ],
+    "related": [
+      "architecture/views/orchestration",
+      "governance/concepts/consent-governance"
+    ],
+    "diagram": "flow-follow-up",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/data-rights",
+    "group": "architecture/flows",
+    "title": "Data rights and lifecycle",
+    "summary": "Track scoped correction, export and deletion as accountable dispositions.",
+    "sources": [
+      "D26",
+      "D11",
+      "D21",
+      "D7"
+    ],
+    "related": [
+      "assurance/privacy",
+      "engineering/low-level-design/data-model"
+    ],
+    "diagram": "flow-data-rights",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/degradation",
+    "group": "architecture/flows",
+    "title": "Manual continuity and fallback",
+    "summary": "Separate optional AI outage, application degradation and independent fallback.",
+    "sources": [
+      "D2",
+      "D16",
+      "D29",
+      "D46",
+      "D47"
+    ],
+    "related": [
+      "assurance/continuity",
+      "architecture/subsystems/minimal-help"
+    ],
+    "diagram": "flow-degradation",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "architecture/flows/recovery",
+    "group": "architecture/flows",
+    "title": "Protected recovery and promotion",
+    "summary": "Restore durable state without restoring obsolete authority.",
+    "sources": [
+      "D29",
+      "D48",
+      "D11",
+      "D6"
+    ],
+    "related": [
+      "engineering/low-level-design/recovery",
+      "architecture/subsystems/recovery"
+    ],
+    "diagram": "flow-recovery",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/trust-boundaries",
+    "group": "security/concepts",
+    "title": "Trust boundaries",
+    "summary": "A trust boundary marks a change in authority, identity or information custody, not just a network hop.",
+    "sources": [
+      "D2",
+      "D3",
+      "D12",
+      "D49",
+      "D55"
+    ],
+    "related": [
+      "architecture/views/deployment",
+      "projects/care-link/model/planes-zones"
+    ],
+    "diagram": "trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/human-identity",
+    "group": "security/concepts",
+    "title": "Human identity and sessions",
+    "summary": "Authentication establishes an attributable account, not every business entitlement.",
+    "sources": [
+      "D20",
+      "D43",
+      "D1",
+      "D3"
+    ],
+    "related": [
+      "engineering/technologies/keycloak",
+      "architecture/flows/authentication"
+    ],
+    "diagram": "trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/authorization",
+    "group": "security/concepts",
+    "title": "Authorization and access scope",
+    "summary": "Authorization binds identity to current resource, action, purpose and information scope.",
+    "sources": [
+      "D1",
+      "D3",
+      "D20",
+      "D25",
+      "D11"
+    ],
+    "related": [
+      "governance/concepts/consent-governance",
+      "architecture/flows/consent"
+    ],
+    "diagram": "trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/workload-identity",
+    "group": "security/concepts",
+    "title": "Workload identity and attestation",
+    "summary": "Services have distinct identities separate from human roles.",
+    "sources": [
+      "D20",
+      "D40",
+      "D49",
+      "D55",
+      "D6"
+    ],
+    "related": [
+      "engineering/technologies/spire",
+      "engineering/technologies/spiffe",
+      "engineering/technologies/mtls"
+    ],
+    "diagram": "trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/network-isolation",
+    "group": "security/concepts",
+    "title": "Network and workload isolation",
+    "summary": "Defense-in-depth restricts service dependencies by design.",
+    "sources": [
+      "D3",
+      "D12",
+      "D28",
+      "D49",
+      "D55"
+    ],
+    "related": [
+      "architecture/views/deployment",
+      "engineering/technologies/envoy"
+    ],
+    "diagram": "trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/enforcement",
+    "group": "security/concepts",
+    "title": "Decision and enforcement points",
+    "summary": "Decisions and effect enforcement have separate accountable owners.",
+    "sources": [
+      "D3",
+      "D25",
+      "D32",
+      "D51"
+    ],
+    "related": [
+      "governance/concepts/policy-decisions",
+      "architecture/subsystems/policy-control"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/data-protection",
+    "group": "security/concepts",
+    "title": "Protected persistence and information custody",
+    "summary": "Security concerns both data confidentiality and the integrity of authoritative state.",
+    "sources": [
+      "D11",
+      "D21",
+      "D26",
+      "D48"
+    ],
+    "related": [
+      "architecture/views/data-architecture",
+      "assurance/privacy",
+      "engineering/technologies/postgresql"
+    ],
+    "diagram": "data",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/key-custody",
+    "group": "security/concepts",
+    "title": "Secrets and key lifecycle",
+    "summary": "Credentials and encryption/signing material belong to scoped owners and controlled lifecycles.",
+    "sources": [
+      "D12",
+      "D20",
+      "D28",
+      "D29"
+    ],
+    "related": [
+      "security/concepts/workload-identity",
+      "governance/concepts/artifact-governance"
+    ],
+    "diagram": "trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/monitoring",
+    "group": "security/concepts",
+    "title": "Security monitoring and response",
+    "summary": "Security events support accountable response without granting new access.",
+    "sources": [
+      "D3",
+      "D25",
+      "D29",
+      "D51"
+    ],
+    "related": [
+      "architecture/subsystems/jobs-telemetry",
+      "governance/concepts/audit-accountability",
+      "assurance/evidence"
+    ],
+    "diagram": "trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "security/concepts/verification",
+    "group": "security/concepts",
+    "title": "Security assurance evidence",
+    "summary": "Security evidence must bind a control claim to a particular subject and environment.",
+    "sources": [
+      "D30",
+      "D32",
+      "D36",
+      "D50",
+      "D55"
+    ],
+    "related": [
+      "assurance/evidence",
+      "references/traceability"
+    ],
+    "diagram": "trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/human-authority",
+    "group": "governance/concepts",
+    "title": "Human authority and oversight",
+    "summary": "Human and deterministic service authority are distinct from AI proposals.",
+    "sources": [
+      "D1",
+      "D3",
+      "D4",
+      "D25"
+    ],
+    "related": [
+      "ai-agents/concepts/human-review",
+      "architecture/flows/human-review"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/realtime",
+    "group": "governance/concepts",
+    "title": "Realtime runtime governance",
+    "summary": "Governance applies while the service is operating, before consequential effects.",
+    "sources": [
+      "D3",
+      "D25",
+      "D11",
+      "D32"
+    ],
+    "related": [
+      "security/concepts/enforcement",
+      "architecture/flows/audit"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/policy-decisions",
+    "group": "governance/concepts",
+    "title": "Deterministic policy decisions",
+    "summary": "Policy evaluation provides a reasoned, versioned disposition from trusted context.",
+    "sources": [
+      "D25",
+      "D3",
+      "D51",
+      "M9"
+    ],
+    "related": [
+      "engineering/technologies/opa",
+      "security/concepts/enforcement"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/consent-governance",
+    "group": "governance/concepts",
+    "title": "Consent governance",
+    "summary": "Consent is an attributable, scope-specific human decision distinct from authentication.",
+    "sources": [
+      "D1",
+      "D23",
+      "D11",
+      "D25"
+    ],
+    "related": [
+      "architecture/flows/consent",
+      "architecture/flows/referral",
+      "assurance/privacy"
+    ],
+    "diagram": "data",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/approvals",
+    "group": "governance/concepts",
+    "title": "Scoped approvals and reviewer separation",
+    "summary": "Reviewers approve a specific subject and scope, not an unrestricted capability.",
+    "sources": [
+      "D3",
+      "D25",
+      "D17",
+      "D30"
+    ],
+    "related": [
+      "governance/concepts/release-governance",
+      "ai-agents/concepts/human-review"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/change-classification",
+    "group": "governance/concepts",
+    "title": "Change classification",
+    "summary": "Governed change records distinguish routine edits and authority-bearing changes.",
+    "sources": [
+      "M1",
+      "M8",
+      "D25",
+      "D17"
+    ],
+    "related": [
+      "governance/concepts/artifact-governance",
+      "engineering/low-level-design/decisions"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/artifact-governance",
+    "group": "governance/concepts",
+    "title": "Artifact and knowledge governance",
+    "summary": "Governed artifacts connect provenance, version and authorized use.",
+    "sources": [
+      "D12",
+      "D25",
+      "D31",
+      "D4"
+    ],
+    "related": [
+      "governance/concepts/release-governance",
+      "ai-agents/concepts/knowledge"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/release-governance",
+    "group": "governance/concepts",
+    "title": "Release qualification and activation",
+    "summary": "Release governance separates source verification, candidate qualification and serving authority.",
+    "sources": [
+      "D12",
+      "D17",
+      "D29",
+      "D50",
+      "D6"
+    ],
+    "related": [
+      "assurance/evidence",
+      "engineering/low-level-design/decisions"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/knowledge-governance",
+    "group": "governance/concepts",
+    "title": "Knowledge governance",
+    "summary": "Knowledge use depends on provenance, applicability and scope, not just relevance.",
+    "sources": [
+      "D4",
+      "D31",
+      "D52"
+    ],
+    "related": [
+      "ai-agents/concepts/knowledge",
+      "ai-agents/security/knowledge-security"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/audit-accountability",
+    "group": "governance/concepts",
+    "title": "Audit and accountability",
+    "summary": "Audit records the relationship between actor, decision, effect and observed outcome.",
+    "sources": [
+      "D11",
+      "D21",
+      "D26",
+      "D3"
+    ],
+    "related": [
+      "architecture/flows/audit",
+      "security/concepts/data-protection"
+    ],
+    "diagram": "data",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "governance/concepts/equity",
+    "group": "governance/concepts",
+    "title": "Equity, accessibility and evidence",
+    "summary": "The design treats dignity and equitable access as goals requiring their own human evidence.",
+    "sources": [
+      "D1",
+      "D26",
+      "D30",
+      "D6",
+      "D52"
+    ],
+    "related": [
+      "discover",
+      "assurance/evidence"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/generative-ai",
+    "group": "ai-agents/concepts",
+    "title": "Generative AI fundamentals",
+    "summary": "Generative models produce candidate outputs; they do not establish service facts or authority.",
+    "sources": [
+      "D14",
+      "D4",
+      "D52",
+      "D10"
+    ],
+    "related": [
+      "ai-agents/concepts/model",
+      "ai-agents/security/trust-model"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/actor-assistance",
+    "group": "ai-agents/concepts",
+    "title": "Role-scoped AI service model",
+    "summary": "Assistance is designed around the actor\u2019s task, rather than an unrestricted assistant.",
+    "sources": [
+      "D52",
+      "D4",
+      "D31",
+      "D10"
+    ],
+    "related": [
+      "architecture/flows/ai-preparation",
+      "features"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/model",
+    "group": "ai-agents/concepts",
+    "title": "Language model and selected Qwen artifact",
+    "summary": "The selected local direction is Qwen3.8-27B, replacing earlier Gemma model choices.",
+    "sources": [
+      "D5",
+      "D4",
+      "D10"
+    ],
+    "related": [
+      "engineering/technologies/qwen",
+      "engineering/technologies/lm-studio"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/task-lifecycle",
+    "group": "ai-agents/concepts",
+    "title": "Bounded task lifecycle",
+    "summary": "Task coordination separates admitted work, permitted observations, draft and human disposition.",
+    "sources": [
+      "D24",
+      "D31",
+      "D4"
+    ],
+    "related": [
+      "architecture/flows/ai-preparation",
+      "engineering/technologies/langgraph"
+    ],
+    "diagram": "task-state",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/coordination",
+    "group": "ai-agents/concepts",
+    "title": "Coordinator and tool brokerage",
+    "summary": "The broker is the mediated interface between the proposal runtime and authoritative services.",
+    "sources": [
+      "D14",
+      "D24",
+      "D31",
+      "D4"
+    ],
+    "related": [
+      "architecture/subsystems/runtime",
+      "ai-agents/security/tool-authorization"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/inference",
+    "group": "ai-agents/concepts",
+    "title": "Local inference integration",
+    "summary": "Inference mediates a bounded function request to the local model provider.",
+    "sources": [
+      "D5",
+      "D24",
+      "D31",
+      "D44",
+      "D10"
+    ],
+    "related": [
+      "architecture/flows/inference",
+      "engineering/technologies/lm-studio"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/context",
+    "group": "ai-agents/concepts",
+    "title": "Context assembly and attribution",
+    "summary": "Task context is selected from authorized, attributed source information.",
+    "sources": [
+      "D4",
+      "D31",
+      "D24"
+    ],
+    "related": [
+      "ai-agents/security/context-security",
+      "architecture/flows/knowledge"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/proposals",
+    "group": "ai-agents/concepts",
+    "title": "Structured proposals",
+    "summary": "The output contract separates untrusted generation from a canonical unsent draft.",
+    "sources": [
+      "D4",
+      "D31",
+      "D24",
+      "D10"
+    ],
+    "related": [
+      "ai-agents/security/output-validation",
+      "architecture/flows/human-review"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/knowledge",
+    "group": "ai-agents/concepts",
+    "title": "Versioned knowledge catalogue",
+    "summary": "Knowledge resources provide provenance-bearing context separate from synthetic participant data.",
+    "sources": [
+      "D4",
+      "D31",
+      "D52"
+    ],
+    "related": [
+      "governance/concepts/knowledge-governance",
+      "ai-agents/concepts/rag"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/rag",
+    "group": "ai-agents/concepts",
+    "title": "Retrieval-augmented generation",
+    "summary": "RAG combines retrieved source context with a model-mediated task.",
+    "sources": [
+      "D4",
+      "D31",
+      "D52"
+    ],
+    "related": [
+      "architecture/flows/knowledge",
+      "ai-agents/security/knowledge-security"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/human-review",
+    "group": "ai-agents/concepts",
+    "title": "Human-in-the-loop review",
+    "summary": "The worker owns the disposition of a specific editable draft.",
+    "sources": [
+      "D4",
+      "D24",
+      "D25",
+      "D10"
+    ],
+    "related": [
+      "architecture/flows/human-review",
+      "governance/concepts/human-authority"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/concepts/performance",
+    "group": "ai-agents/concepts",
+    "title": "AI resource constraints and continuity",
+    "summary": "Local inference is bounded by admitted task and measured compute conditions.",
+    "sources": [
+      "D24",
+      "D31",
+      "D10",
+      "D50",
+      "D16"
+    ],
+    "related": [
+      "assurance/continuity",
+      "engineering/technologies/qwen"
+    ],
+    "diagram": "ai",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/trust-model",
+    "group": "ai-agents/security",
+    "title": "AI trust and threat model",
+    "summary": "The AI boundary treats generated and retrieved material as untrusted inputs for consequential authority.",
+    "sources": [
+      "D3",
+      "D4",
+      "D24",
+      "D25",
+      "D51"
+    ],
+    "related": [
+      "security/concepts/trust-boundaries",
+      "ai-agents/security/agent-authority"
+    ],
+    "diagram": "ai-trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/agent-authority",
+    "group": "ai-agents/security",
+    "title": "Proposal versus action authority",
+    "summary": "The agent may propose but may not decide consent, policy or committed service actions.",
+    "sources": [
+      "D3",
+      "D4",
+      "D24",
+      "D31"
+    ],
+    "related": [
+      "ai-agents/concepts/coordination",
+      "governance/concepts/human-authority"
+    ],
+    "diagram": "authority",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/tool-authorization",
+    "group": "ai-agents/security",
+    "title": "Tool authorization and broker mediation",
+    "summary": "Tool access is a governed capability, not arbitrary model function execution.",
+    "sources": [
+      "D24",
+      "D31",
+      "D4",
+      "D25"
+    ],
+    "related": [
+      "architecture/subsystems/runtime",
+      "security/concepts/enforcement"
+    ],
+    "diagram": "ai-trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/context-security",
+    "group": "ai-agents/security",
+    "title": "Prompt and context security",
+    "summary": "Separate trusted instruction and authority context from untrusted input material.",
+    "sources": [
+      "D4",
+      "D31",
+      "D24",
+      "D51"
+    ],
+    "related": [
+      "ai-agents/concepts/context",
+      "ai-agents/security/output-validation"
+    ],
+    "diagram": "ai-trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/knowledge-security",
+    "group": "ai-agents/security",
+    "title": "Knowledge integrity and disclosure",
+    "summary": "Knowledge access is constrained by approved sources and current applicability.",
+    "sources": [
+      "D4",
+      "D31",
+      "D25"
+    ],
+    "related": [
+      "ai-agents/concepts/knowledge",
+      "governance/concepts/knowledge-governance"
+    ],
+    "diagram": "ai-trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/bounded-execution",
+    "group": "ai-agents/security",
+    "title": "Bounded task and resource governance",
+    "summary": "Execution limits are determined outside the model and survive workflow uncertainty.",
+    "sources": [
+      "D24",
+      "D31",
+      "D4",
+      "D16"
+    ],
+    "related": [
+      "ai-agents/concepts/task-lifecycle",
+      "ai-agents/concepts/performance"
+    ],
+    "diagram": "task-state",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/output-validation",
+    "group": "ai-agents/security",
+    "title": "Structured output validation",
+    "summary": "An accepted wire format is only one prerequisite for a safe proposal.",
+    "sources": [
+      "D4",
+      "D31",
+      "D10",
+      "D24"
+    ],
+    "related": [
+      "ai-agents/concepts/proposals",
+      "architecture/flows/inference"
+    ],
+    "diagram": "ai-trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/human-approval",
+    "group": "ai-agents/security",
+    "title": "Human approval and AI failure handling",
+    "summary": "An AI result is optional; service authority continues independently.",
+    "sources": [
+      "D4",
+      "D24",
+      "D25",
+      "D16",
+      "D10"
+    ],
+    "related": [
+      "ai-agents/concepts/human-review",
+      "assurance/continuity"
+    ],
+    "diagram": "ai-trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "ai-agents/security/evidence",
+    "group": "ai-agents/security",
+    "title": "AI security assurance evidence",
+    "summary": "AI assurance requires multiple evidence layers, not just a model test.",
+    "sources": [
+      "D10",
+      "D4",
+      "D30",
+      "D50",
+      "D6"
+    ],
+    "related": [
+      "assurance/evidence",
+      "references/traceability"
+    ],
+    "diagram": "ai-trust",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "assurance/privacy",
+    "group": "assurance",
+    "title": "Privacy, data rights and consent",
+    "summary": "Privacy requires purpose-specific access, attributable sharing and honest data lifecycle outcomes.",
+    "sources": [
+      "D11",
+      "D23",
+      "D26",
+      "D21"
+    ],
+    "related": [
+      "governance/concepts/consent-governance",
+      "architecture/flows/data-rights"
+    ],
+    "diagram": "data",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "assurance/continuity",
+    "group": "assurance",
+    "title": "Reliability and continuity",
+    "summary": "Continuity distinguishes optional feature outage, unavailable authority, main-service failure and whole-host loss.",
+    "sources": [
+      "D16",
+      "D29",
+      "D46",
+      "D47",
+      "D48",
+      "D6"
+    ],
+    "related": [
+      "architecture/flows/degradation",
+      "architecture/flows/recovery"
+    ],
+    "diagram": "continuity",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "assurance/evidence",
+    "group": "assurance",
+    "title": "Assurance evidence and coverage",
+    "summary": "Assurance connects a claim to its subject, source, control, candidate and observed result.",
+    "sources": [
+      "M2",
+      "D30",
+      "D36",
+      "D50",
+      "D55",
+      "D6"
+    ],
+    "related": [
+      "references",
+      "references/traceability",
+      "security/concepts/verification"
+    ],
+    "diagram": null,
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/technologies/react",
+    "group": "engineering/technologies",
+    "title": "React",
+    "summary": "A component-based UI library for building interactive web views.",
+    "sources": [
+      "D39",
+      "D57",
+      "D22",
+      "D6"
+    ],
+    "related": [
+      "architecture/subsystems/actor-apps",
+      "engineering/technologies/typescript"
+    ],
+    "diagram": "product-react",
+    "status": "Source binding \u2022 React 19.2.0"
+  },
+  {
+    "route": "engineering/technologies/typescript",
+    "group": "engineering/technologies",
+    "title": "TypeScript",
+    "summary": "A typed extension of JavaScript used for frontend and shared contract development.",
+    "sources": [
+      "D39",
+      "D56",
+      "D58",
+      "D19",
+      "D59"
+    ],
+    "related": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces"
+    ],
+    "diagram": "product-typescript",
+    "status": "Source binding \u2022 TypeScript 5.9.3"
+  },
+  {
+    "route": "engineering/technologies/python",
+    "group": "engineering/technologies",
+    "title": "Python",
+    "summary": "The principal backend implementation language for deterministic services and adapters.",
+    "sources": [
+      "D37",
+      "D38",
+      "D18",
+      "D50"
+    ],
+    "related": [
+      "architecture/subsystems/core",
+      "engineering/technologies/fastapi"
+    ],
+    "diagram": "product-python",
+    "status": "Source binding \u2022 Python 3.14 series"
+  },
+  {
+    "route": "engineering/technologies/fastapi",
+    "group": "engineering/technologies",
+    "title": "FastAPI",
+    "summary": "An ASGI-oriented Python framework for typed HTTP services.",
+    "sources": [
+      "D18",
+      "D19",
+      "D38",
+      "D41"
+    ],
+    "related": [
+      "engineering/low-level-design/interfaces",
+      "architecture/subsystems/core"
+    ],
+    "diagram": "product-fastapi",
+    "status": "Source binding \u2022 FastAPI 0.162.2"
+  },
+  {
+    "route": "engineering/technologies/pydantic",
+    "group": "engineering/technologies",
+    "title": "Pydantic",
+    "summary": "A Python library for typed data validation and serialization.",
+    "sources": [
+      "D19",
+      "D38",
+      "D56",
+      "D31"
+    ],
+    "related": [
+      "engineering/low-level-design/interfaces",
+      "ai-agents/security/output-validation"
+    ],
+    "diagram": "product-pydantic",
+    "status": "Source binding \u2022 Pydantic 2.14.3"
+  },
+  {
+    "route": "engineering/technologies/postgresql",
+    "group": "engineering/technologies",
+    "title": "PostgreSQL",
+    "summary": "A relational database providing transactional durable storage.",
+    "sources": [
+      "D11",
+      "D21",
+      "D42",
+      "D7",
+      "D6"
+    ],
+    "related": [
+      "architecture/subsystems/data",
+      "engineering/low-level-design/data-model"
+    ],
+    "diagram": "product-postgresql",
+    "status": "Selected / integrated fixture evidence"
+  },
+  {
+    "route": "engineering/technologies/keycloak",
+    "group": "engineering/technologies",
+    "title": "Keycloak",
+    "summary": "An identity and access management product supporting standards-based authentication.",
+    "sources": [
+      "D12",
+      "D20",
+      "D43",
+      "D54"
+    ],
+    "related": [
+      "security/concepts/human-identity",
+      "engineering/technologies/oidc"
+    ],
+    "diagram": "product-keycloak",
+    "status": "Selected identity provider \u2022 scoped composition"
+  },
+  {
+    "route": "engineering/technologies/oidc",
+    "group": "engineering/technologies",
+    "title": "OpenID Connect",
+    "summary": "An identity protocol layered on OAuth-based authorization flows.",
+    "sources": [
+      "D20",
+      "D43",
+      "D1",
+      "D3"
+    ],
+    "related": [
+      "engineering/technologies/keycloak",
+      "architecture/flows/authentication"
+    ],
+    "diagram": "product-oidc",
+    "status": "Selected protocol \u2022 identity boundary"
+  },
+  {
+    "route": "engineering/technologies/spiffe",
+    "group": "engineering/technologies",
+    "title": "SPIFFE",
+    "summary": "A standard for representing authenticated workload identities.",
+    "sources": [
+      "D20",
+      "D40",
+      "D49",
+      "D55"
+    ],
+    "related": [
+      "engineering/technologies/spire",
+      "security/concepts/workload-identity"
+    ],
+    "diagram": "product-spiffe",
+    "status": "Selected workload identity standard"
+  },
+  {
+    "route": "engineering/technologies/spire",
+    "group": "engineering/technologies",
+    "title": "SPIRE",
+    "summary": "A SPIFFE implementation for workload attestation and identity issuance.",
+    "sources": [
+      "D20",
+      "D40",
+      "D49",
+      "D55",
+      "D6"
+    ],
+    "related": [
+      "engineering/technologies/spiffe",
+      "engineering/technologies/mtls"
+    ],
+    "diagram": "product-spire",
+    "status": "Protected candidate evidence"
+  },
+  {
+    "route": "engineering/technologies/mtls",
+    "group": "engineering/technologies",
+    "title": "Mutual TLS",
+    "summary": "Transport encryption with authentication of both participating peers.",
+    "sources": [
+      "D20",
+      "D40",
+      "D49",
+      "D55"
+    ],
+    "related": [
+      "security/concepts/workload-identity",
+      "engineering/technologies/envoy"
+    ],
+    "diagram": "product-mtls",
+    "status": "Selected trust mechanism \u2022 deployed scope"
+  },
+  {
+    "route": "engineering/technologies/envoy",
+    "group": "engineering/technologies",
+    "title": "Envoy",
+    "summary": "A service proxy that mediates network communication and observability.",
+    "sources": [
+      "D12",
+      "D20",
+      "D49",
+      "D55",
+      "D6"
+    ],
+    "related": [
+      "engineering/technologies/spire",
+      "security/concepts/network-isolation"
+    ],
+    "diagram": "product-envoy",
+    "status": "Protected candidate evidence"
+  },
+  {
+    "route": "engineering/technologies/opa",
+    "group": "engineering/technologies",
+    "title": "Open Policy Agent (OPA)",
+    "summary": "A general-purpose deterministic policy evaluation engine.",
+    "sources": [
+      "M7",
+      "D25",
+      "D51",
+      "D7",
+      "D54"
+    ],
+    "related": [
+      "engineering/technologies/rego",
+      "governance/concepts/policy-decisions"
+    ],
+    "diagram": "product-opa",
+    "status": "Selected / integrated fixture evidence"
+  },
+  {
+    "route": "engineering/technologies/rego",
+    "group": "engineering/technologies",
+    "title": "Rego",
+    "summary": "The declarative language used to express OPA policy decisions.",
+    "sources": [
+      "D25",
+      "D51",
+      "D7",
+      "D3"
+    ],
+    "related": [
+      "engineering/technologies/opa",
+      "governance/concepts/realtime"
+    ],
+    "diagram": "product-rego",
+    "status": "Selected deterministic policy language"
+  },
+  {
+    "route": "engineering/technologies/langgraph",
+    "group": "engineering/technologies",
+    "title": "LangGraph",
+    "summary": "A workflow orchestration library for graph-based, stateful progression.",
+    "sources": [
+      "D4",
+      "D31",
+      "D24",
+      "D38",
+      "D10"
+    ],
+    "related": [
+      "ai-agents/concepts/task-lifecycle",
+      "architecture/subsystems/runtime"
+    ],
+    "diagram": "product-langgraph",
+    "status": "Source binding \u2022 LangGraph 1.2.24"
+  },
+  {
+    "route": "engineering/technologies/lm-studio",
+    "group": "engineering/technologies",
+    "title": "LM Studio",
+    "summary": "A local model hosting application with an inference interface.",
+    "sources": [
+      "D5",
+      "D4",
+      "D44",
+      "D10"
+    ],
+    "related": [
+      "engineering/technologies/qwen",
+      "architecture/subsystems/host-bridge"
+    ],
+    "diagram": "product-lm-studio",
+    "status": "Point-in-time observation \u2022 0.4.28+2"
+  },
+  {
+    "route": "engineering/technologies/qwen",
+    "group": "engineering/technologies",
+    "title": "Qwen",
+    "summary": "The Qwen family of language models; the selected demo direction is Qwen3.8-27B.",
+    "sources": [
+      "D5",
+      "D4",
+      "D10",
+      "D31"
+    ],
+    "related": [
+      "ai-agents/concepts/model",
+      "engineering/technologies/lm-studio"
+    ],
+    "diagram": "product-qwen",
+    "status": "Selected Qwen3.8-27B \u2022 scoped qualification"
+  },
+  {
+    "route": "engineering/technologies/docker",
+    "group": "engineering/technologies",
+    "title": "Docker",
+    "summary": "Container image tooling used to package reproducible application workloads.",
+    "sources": [
+      "D12",
+      "D28",
+      "D50",
+      "D55"
+    ],
+    "related": [
+      "engineering/technologies/kubernetes",
+      "architecture/views/deployment"
+    ],
+    "diagram": "product-docker",
+    "status": "Selected container build approach"
+  },
+  {
+    "route": "engineering/technologies/kubernetes",
+    "group": "engineering/technologies",
+    "title": "Kubernetes",
+    "summary": "A platform for scheduling and managing containerized workloads.",
+    "sources": [
+      "D12",
+      "D28",
+      "D49",
+      "D55",
+      "D6"
+    ],
+    "related": [
+      "engineering/technologies/docker",
+      "architecture/views/deployment",
+      "assurance/continuity"
+    ],
+    "diagram": "product-kubernetes",
+    "status": "Private protected deployment evidence"
+  },
+  {
+    "route": "engineering/technologies/git",
+    "group": "engineering/technologies",
+    "title": "Git",
+    "summary": "Distributed version control for recording reviewed source revisions.",
+    "sources": [
+      "M1",
+      "M8",
+      "D50",
+      "D12"
+    ],
+    "related": [
+      "engineering/technologies/github",
+      "governance/concepts/artifact-governance"
+    ],
+    "diagram": "product-git",
+    "status": "Development and provenance"
+  },
+  {
+    "route": "engineering/technologies/github",
+    "group": "engineering/technologies",
+    "title": "GitHub",
+    "summary": "Repository hosting and change-review collaboration.",
+    "sources": [
+      "D12",
+      "D17",
+      "D50",
+      "M1"
+    ],
+    "related": [
+      "engineering/technologies/git",
+      "engineering/technologies/github-actions"
+    ],
+    "diagram": "product-github",
+    "status": "Development and review platform"
+  },
+  {
+    "route": "engineering/technologies/github-actions",
+    "group": "engineering/technologies",
+    "title": "GitHub Actions",
+    "summary": "Workflow automation for repeatable build and verification tasks.",
+    "sources": [
+      "D12",
+      "D50",
+      "M1"
+    ],
+    "related": [
+      "engineering/technologies/github",
+      "engineering/low-level-design/verification"
+    ],
+    "diagram": "product-github-actions",
+    "status": "Development and verification"
+  },
+  {
+    "route": "engineering/technologies/playwright",
+    "group": "engineering/technologies",
+    "title": "Playwright",
+    "summary": "Browser automation for repeatable UI and interaction verification.",
+    "sources": [
+      "D6",
+      "D30",
+      "D50",
+      "D58",
+      "D59"
+    ],
+    "related": [
+      "engineering/low-level-design/verification",
+      "architecture/subsystems/actor-apps"
+    ],
+    "diagram": "product-playwright",
+    "status": "Source toolchain \u2022 Playwright 1.65.0"
+  },
+  {
+    "route": "engineering/technologies/uv",
+    "group": "engineering/technologies",
+    "title": "uv",
+    "summary": "A Python dependency and project management tool used for locked workspaces.",
+    "sources": [
+      "D37",
+      "D38",
+      "D9",
+      "D50"
+    ],
+    "related": [
+      "engineering/technologies/python",
+      "engineering/low-level-design/modules"
+    ],
+    "diagram": "product-uv",
+    "status": "Source toolchain \u2022 locked Python workspace"
+  },
+  {
+    "route": "engineering/low-level-design/modules",
+    "group": "engineering/low-level-design",
+    "title": "Module architecture and build boundaries",
+    "summary": "Implementation packages map logical responsibilities to source-level ownership.",
+    "sources": [
+      "D18",
+      "D37",
+      "D39",
+      "D56",
+      "D50"
+    ],
+    "related": [
+      "architecture/views/software",
+      "architecture/subsystems"
+    ],
+    "diagram": "logical",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/interfaces",
+    "group": "engineering/low-level-design",
+    "title": "Interface contracts and operation catalogue",
+    "summary": "Contracts define what information and responsibility cross a component boundary.",
+    "sources": [
+      "D19",
+      "D34",
+      "D56",
+      "D30"
+    ],
+    "related": [
+      "architecture/views/integration",
+      "engineering/technologies/fastapi"
+    ],
+    "diagram": null,
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/events",
+    "group": "engineering/low-level-design",
+    "title": "Events and reliable work intent",
+    "summary": "Event semantics distinguish accepted local transitions from downstream observations.",
+    "sources": [
+      "D11",
+      "D15",
+      "D19",
+      "D21"
+    ],
+    "related": [
+      "architecture/flows/referral",
+      "engineering/low-level-design/transactions"
+    ],
+    "diagram": "data",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/state-machines",
+    "group": "engineering/low-level-design",
+    "title": "State-machine reference",
+    "summary": "Explicit state transitions make pending, final, unavailable and uncertain outcomes visible.",
+    "sources": [
+      "D35",
+      "D22",
+      "D23",
+      "D24",
+      "D29"
+    ],
+    "related": [
+      "architecture/flows/handoff",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "diagram": "session-state",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/data-model",
+    "group": "engineering/low-level-design",
+    "title": "Physical data model and entity relationships",
+    "summary": "A data dictionary maps logical ownership into explicit persistence records and constraints.",
+    "sources": [
+      "D33",
+      "D21",
+      "D11",
+      "D42"
+    ],
+    "related": [
+      "architecture/views/data-architecture",
+      "engineering/technologies/postgresql"
+    ],
+    "diagram": "er",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/transactions",
+    "group": "engineering/low-level-design",
+    "title": "Consistency and transactions",
+    "summary": "Transaction design connects state change, audit, work intent and current authority.",
+    "sources": [
+      "D21",
+      "D11",
+      "D23",
+      "D30"
+    ],
+    "related": [
+      "architecture/flows/audit",
+      "engineering/low-level-design/events"
+    ],
+    "diagram": "data",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/errors",
+    "group": "engineering/low-level-design",
+    "title": "Error and uncertainty model",
+    "summary": "Errors are typed outcomes with different authority and service consequences.",
+    "sources": [
+      "D19",
+      "D22",
+      "D23",
+      "D29"
+    ],
+    "related": [
+      "architecture/flows/referral",
+      "engineering/low-level-design/interfaces"
+    ],
+    "diagram": null,
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/configuration",
+    "group": "engineering/low-level-design",
+    "title": "Typed configuration and release bindings",
+    "summary": "Configuration defines compatible artifact identities, scope and operational behavior.",
+    "sources": [
+      "D28",
+      "D12",
+      "D17",
+      "D5",
+      "D50"
+    ],
+    "related": [
+      "governance/concepts/artifact-governance",
+      "engineering/low-level-design/decisions"
+    ],
+    "diagram": "deployment",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/platform",
+    "group": "engineering/low-level-design",
+    "title": "Platform engineering",
+    "summary": "Deployment engineering maps container and host responsibilities to scoped operations.",
+    "sources": [
+      "D28",
+      "D12",
+      "D49",
+      "D55",
+      "D6"
+    ],
+    "related": [
+      "architecture/views/deployment",
+      "engineering/technologies/kubernetes"
+    ],
+    "diagram": "deployment",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/recovery",
+    "group": "engineering/low-level-design",
+    "title": "Backup, recovery and serving design",
+    "summary": "Restore involves data compatibility and preservation of current governing state.",
+    "sources": [
+      "D29",
+      "D48",
+      "D11",
+      "D30",
+      "D6"
+    ],
+    "related": [
+      "architecture/flows/recovery",
+      "assurance/continuity"
+    ],
+    "diagram": "continuity",
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/verification",
+    "group": "engineering/low-level-design",
+    "title": "Verification and traceability design",
+    "summary": "Evidence is structured by design, implementation, environment and human review.",
+    "sources": [
+      "D30",
+      "D36",
+      "D50",
+      "D6",
+      "M2"
+    ],
+    "related": [
+      "references/traceability",
+      "assurance/evidence"
+    ],
+    "diagram": null,
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/low-level-design/decisions",
+    "group": "engineering/low-level-design",
+    "title": "Technical decisions and supersession",
+    "summary": "A documented decision binds rationale, alternatives, scope and remaining evidence.",
+    "sources": [
+      "D17",
+      "D54",
+      "D5",
+      "D4",
+      "D50"
+    ],
+    "related": [
+      "projects/care-link/model/bindings",
+      "governance/concepts/change-classification"
+    ],
+    "diagram": null,
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "references/traceability",
+    "group": "references",
+    "title": "Requirements and technical traceability",
+    "summary": "Trace from requirements to mechanisms, flows, technologies, controls and evidence.",
+    "sources": [
+      "M1",
+      "M5",
+      "M4",
+      "D36",
+      "D30",
+      "D53",
+      "D50"
+    ],
+    "related": [
+      "references",
+      "assurance/evidence",
+      "projects/care-link/model/requirements-elements"
+    ],
+    "diagram": null,
+    "status": "Design reference \u2022 candidate evidence separate"
+  },
+  {
+    "route": "engineering/technologies/nodejs",
+    "group": "engineering/technologies",
+    "title": "Node.js",
+    "summary": "JavaScript runtime for the frontend build and verification workspace.",
+    "sources": [
+      "D59",
+      "D60",
+      "D39",
+      "D50"
+    ],
+    "related": [
+      "engineering/technologies/vite",
+      "engineering"
+    ],
+    "diagram": "product-nodejs",
+    "status": "Source toolchain \u2022 Node 22.14.0"
+  },
+  {
+    "route": "engineering/technologies/vite",
+    "group": "engineering/technologies",
+    "title": "Vite",
+    "summary": "Development server and production bundler for the actor frontend.",
+    "sources": [
+      "D39",
+      "D57",
+      "D58",
+      "D50"
+    ],
+    "related": [
+      "engineering/technologies/react",
+      "engineering"
+    ],
+    "diagram": "product-vite",
+    "status": "Source binding \u2022 Vite 7.3.7"
+  },
+  {
+    "route": "engineering/technologies/pnpm",
+    "group": "engineering/technologies",
+    "title": "pnpm",
+    "summary": "Package manager and workspace tooling for reproducible JavaScript dependencies.",
+    "sources": [
+      "D59",
+      "D58",
+      "D39",
+      "D50"
+    ],
+    "related": [
+      "engineering/technologies/nodejs",
+      "engineering"
+    ],
+    "diagram": "product-pnpm",
+    "status": "Source toolchain \u2022 pnpm 10.20.0"
+  },
+  {
+    "route": "engineering/technologies/psycopg",
+    "group": "engineering/technologies",
+    "title": "Psycopg",
+    "summary": "Python adapter for PostgreSQL communication and transactions.",
+    "sources": [
+      "D62",
+      "D38",
+      "D21",
+      "D7"
+    ],
+    "related": [
+      "engineering/technologies/postgresql",
+      "engineering"
+    ],
+    "diagram": "product-psycopg",
+    "status": "Source binding \u2022 Psycopg 3.2.12"
+  },
+  {
+    "route": "engineering/technologies/uvicorn",
+    "group": "engineering/technologies",
+    "title": "Uvicorn",
+    "summary": "ASGI server for Python web application adapters.",
+    "sources": [
+      "D63",
+      "D38",
+      "D20",
+      "D28"
+    ],
+    "related": [
+      "engineering/technologies/fastapi",
+      "engineering"
+    ],
+    "diagram": "product-uvicorn",
+    "status": "Source binding \u2022 Uvicorn 0.38.0"
+  },
+  {
+    "route": "engineering/technologies/openapi",
+    "group": "engineering/technologies",
+    "title": "OpenAPI",
+    "summary": "Structured description of service operation contracts.",
+    "sources": [
+      "D64",
+      "D19",
+      "D34",
+      "D30"
+    ],
+    "related": [
+      "engineering/low-level-design/interfaces",
+      "engineering"
+    ],
+    "diagram": "product-openapi",
+    "status": "Source design contract"
+  },
+  {
+    "route": "engineering/technologies/json-schema",
+    "group": "engineering/technologies",
+    "title": "JSON Schema",
+    "summary": "Declarative representation and validation of structured data.",
+    "sources": [
+      "D65",
+      "D19",
+      "D56",
+      "D31"
+    ],
+    "related": [
+      "engineering/low-level-design/interfaces",
+      "engineering"
+    ],
+    "diagram": "product-json-schema",
+    "status": "Source design contract"
+  },
+  {
+    "route": "engineering/technologies/pytest",
+    "group": "engineering/technologies",
+    "title": "pytest",
+    "summary": "Python test framework for deterministic and component verification.",
+    "sources": [
+      "D37",
+      "D30",
+      "D50"
+    ],
+    "related": [
+      "engineering/low-level-design/verification",
+      "engineering"
+    ],
+    "diagram": "product-pytest",
+    "status": "Source toolchain \u2022 pytest 9.2.0"
+  },
+  {
+    "route": "engineering/technologies/vitest",
+    "group": "engineering/technologies",
+    "title": "Vitest",
+    "summary": "Test runner for frontend and TypeScript verification.",
+    "sources": [
+      "D59",
+      "D39",
+      "D30",
+      "D50"
+    ],
+    "related": [
+      "engineering/technologies/playwright",
+      "engineering"
+    ],
+    "diagram": "product-vitest",
+    "status": "Source toolchain \u2022 Vitest 5.1.0"
+  },
+  {
+    "route": "engineering/technologies/httpx",
+    "group": "engineering/technologies",
+    "title": "HTTPX",
+    "summary": "Python client for service and provider-facing HTTP communication.",
+    "sources": [
+      "D38",
+      "D37",
+      "D15",
+      "D19"
+    ],
+    "related": [
+      "architecture/views/integration",
+      "engineering"
+    ],
+    "diagram": "product-httpx",
+    "status": "Source binding \u2022 HTTPX 0.28.1"
+  }
+]

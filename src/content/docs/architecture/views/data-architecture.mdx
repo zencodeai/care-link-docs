@@ -1,0 +1,32 @@
+---
+title: "Information and data architecture"
+description: "The logical information model assigns each durable fact to an accountable domain owner."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+The logical information model assigns each durable fact to an accountable domain owner.
+
+## Technical explanation
+
+Identity records represent account authentication separately from fictional personas. Session and assertion records carry attributed observations and state. Plan and consent records preserve subject, purpose and sharing scope.
+
+The directory owns provenance-qualified service facts. Workforce owns assignment, coordinator owns task/draft/review, referral service owns approved package/attempt/receipt and governance owns effective release decisions.
+
+Data maintains scoped projections and consistency across accepted transition, audit and reliable work intent. Storage lifecycle tracks purpose copies, backups, holds and rights dispositions independently of initial creation.
+
+## Visual reference
+
+<DiagramViewer diagramId="data" client:visible />
+
+## Boundary and evidence
+
+Logical ownership is not a table layout or broad database access grant. Retention and recovery must preserve current restrictions.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D33 — Storage model](/care-link-docs/references/#source-d33); [D26 — Audit, rights and analytics LLD](/care-link-docs/references/#source-d26).
+
+## Related technical reference
+
+- [Physical data model and entity relationships](/care-link-docs/engineering/low-level-design/data-model/)
+- [Consent and sharing authorization](/care-link-docs/architecture/flows/consent/)

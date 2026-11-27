@@ -1,0 +1,33 @@
+---
+title: "Knowledge catalogue and retrieval"
+description: "Knowledge supplies versioned patient-independent source material to scoped assistance."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+Knowledge supplies versioned patient-independent source material to scoped assistance.
+
+## Responsibilities and integrations
+
+The reviewed catalogue separates fictional administrative guidance and attributed reference-only material. Source provenance, version, applicability, locale and role are recorded.
+
+Scope filtering precedes retrieval; the local lexical baseline is not a vector or semantic-search claim. Patient assertions remain attributed separately from reference guidance.
+
+Source changes/expiry affect pending use; retrieval yields context, not clinical or service authority.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+No automatic browsing, uncontrolled document ingestion, or inferred clinical applicability.
+
+Project sources: [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D52 — Actor assistance requirements](/care-link-docs/references/#source-d52).
+
+## Related technical reference
+
+- [Versioned knowledge catalogue](/care-link-docs/ai-agents/concepts/knowledge/)
+- [Retrieval-augmented generation](/care-link-docs/ai-agents/concepts/rag/)
+- [Knowledge governance](/care-link-docs/governance/concepts/knowledge-governance/)

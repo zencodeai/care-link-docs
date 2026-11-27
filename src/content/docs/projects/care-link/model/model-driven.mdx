@@ -1,0 +1,27 @@
+---
+title: "Model-driven architecture"
+description: "The CARE-Link repository treats the model as the authority rather than an application deployment."
+---
+**Model reference**
+
+The CARE-Link repository treats the model as the authority rather than an application deployment.
+
+## Technical explanation
+
+Upstream FRS, SAD and HLD define the problem and architectural constraints. The model represents requirements, elements, policies, data and contracts in governed JSON registries. A generated diagram or fixture cannot override these records.
+
+The generator produces coverage and traceability views; the model gate detects inconsistencies, unresolved dispositions and generated drift. The demo uses this work as a source, not as a generated executable realization.
+
+Model changes and product-runtime changes are separate: a controlled model decision establishes intended properties while a component test addresses an implementation at a specific revision.
+
+## Boundary and evidence
+
+The release ceiling in the reviewed upstream model is demo-model-only. Passing registry or predicate checks does not establish a live clinical service.
+
+Project sources: [M1 — CARE-Link model README and source model](/care-link-docs/references/#source-m1); [M2 — CARE-Link assurance and evidence distinctions](/care-link-docs/references/#source-m2); [M5 — Model requirement coverage report](/care-link-docs/references/#source-m5); [M8 — Model governance working agreement](/care-link-docs/references/#source-m8).
+
+## Related technical reference
+
+- [CARE-Link model](/care-link-docs/projects/care-link/)
+- [CARE-Link Demo](/care-link-docs/projects/care-link-demo/)
+- [System architecture](/care-link-docs/architecture/)

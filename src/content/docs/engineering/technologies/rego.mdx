@@ -1,0 +1,33 @@
+---
+title: "Rego"
+description: "The declarative language used to express OPA policy decisions."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Selected deterministic policy language**
+
+The declarative language used to express OPA policy decisions.
+
+## Selection, placement and operation
+
+Rego evaluates structured inputs against versioned rules. The demo uses policy-input types and authoritative context to keep rules detached from arbitrary actor or model claims of permission.
+
+Rules represent scoped decisions; domain and persistence enforcement owns the resulting action. Version and review metadata are essential for audit and release governance.
+
+Policy unit and integrated checks cover declared synthetic concerns, not all possible real-world clinical or legal conditions.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-rego" client:visible />
+
+## Boundary and evidence
+
+No clinical policy validity follows from a syntactically valid Rego rule.
+
+Project sources: [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D51 — Runtime controls requirements](/care-link-docs/references/#source-d51); [D7 — Integrated synthetic demo runbook](/care-link-docs/references/#source-d7); [D3 — Security and governance design](/care-link-docs/references/#source-d3).
+- [Official documentation](https://www.openpolicyagent.org/docs/policy-language) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Open Policy Agent (OPA)](/care-link-docs/engineering/technologies/opa/)
+- [Realtime runtime governance](/care-link-docs/governance/concepts/realtime/)

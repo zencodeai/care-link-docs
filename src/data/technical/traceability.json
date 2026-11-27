@@ -1,0 +1,2917 @@
+[
+  {
+    "id": "FR-A1",
+    "type": "Source requirement",
+    "title": "Multi-channel access with mid-session continuity",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-A2",
+    "type": "Source requirement",
+    "title": "Fully anonymous, account-free operation",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-A3",
+    "type": "Source requirement",
+    "title": "Jurisdiction determination before recommendation",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-A4",
+    "type": "Source requirement",
+    "title": "English/French parity plus interpretation coverage",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-A5",
+    "type": "Source requirement",
+    "title": "WCAG 2.2 AA and low-bandwidth accessibility",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-A6",
+    "type": "Source requirement",
+    "title": "Early role determination (PID / carer / professional)",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-A7",
+    "type": "Source requirement",
+    "title": "Upfront AI/limits-of-confidentiality disclosure",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-A8",
+    "type": "Source requirement",
+    "title": "Low-friction session/crisis-plan resume",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "security/concepts/human-identity",
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B0",
+    "type": "Source requirement",
+    "title": "Immediate-hazard interrupt ahead of full assessment",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B1",
+    "type": "Source requirement",
+    "title": "Structured conversational risk assessment",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B2",
+    "type": "Source requirement",
+    "title": "Documented, versioned, clinician-authored tier set",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B3",
+    "type": "Source requirement",
+    "title": "Medical emergency vs. psychiatric distress routing",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B4",
+    "type": "Source requirement",
+    "title": "Controlled rationale with user correction/disagreement rights",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B5",
+    "type": "Source requirement",
+    "title": "Continuous re-assessment during a session",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B6",
+    "type": "Source requirement",
+    "title": "No tier/score presented as clinical determination",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B7",
+    "type": "Source requirement",
+    "title": "Escalate on low confidence rather than guess",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-B8",
+    "type": "Source requirement",
+    "title": "Incorporate existing crisis plan into assessment",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C1",
+    "type": "Source requirement",
+    "title": "Jurisdiction-specific non-police service directory",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C2",
+    "type": "Source requirement",
+    "title": "Real operating envelope per service, no inferred availability",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C2a",
+    "type": "Source requirement",
+    "title": "Directory field provenance and freshness classes",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C2b",
+    "type": "Source requirement",
+    "title": "Directory operating states without invented availability",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C3",
+    "type": "Source requirement",
+    "title": "Never \"911 or nothing\"",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C4",
+    "type": "Source requirement",
+    "title": "Consent-gated structured referral to integrated intake",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C5",
+    "type": "Source requirement",
+    "title": "Warm transfer with confirmed handoff",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C6",
+    "type": "Source requirement",
+    "title": "Minimized de-escalation brief when police are unavoidable",
+    "disposition": "excluded current scope",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C7",
+    "type": "Source requirement",
+    "title": "Pathway outcome recording for evaluation",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-C8",
+    "type": "Source requirement",
+    "title": "Systemic service-gap reporting",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/interfaces",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-D1",
+    "type": "Source requirement",
+    "title": "Real-time de-escalation coaching",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-D2",
+    "type": "Source requirement",
+    "title": "Continuous accompaniment through the event",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-D3",
+    "type": "Source requirement",
+    "title": "Carer safety coaching",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-D4",
+    "type": "Source requirement",
+    "title": "Consented per-PID crisis plan with attributed fields",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-D5",
+    "type": "Source requirement",
+    "title": "Post-crisis follow-up within 24\u201372 hours",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-D6",
+    "type": "Source requirement",
+    "title": "Non-crisis capability building and legal-rights education",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-D7",
+    "type": "Source requirement",
+    "title": "Carer distress/burnout detection with first-class support",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-D8",
+    "type": "Source requirement",
+    "title": "Designated multi-carer network with granular permissions",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-E1",
+    "type": "Source requirement",
+    "title": "Optional identity/community preference disclosure",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-E2",
+    "type": "Source requirement",
+    "title": "Indigenous-led service prioritization with distinct governance",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-E3",
+    "type": "Source requirement",
+    "title": "Explicit police-involvement-risk statement per pathway",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-E4",
+    "type": "Source requirement",
+    "title": "Recorded anti-police preference honoured where possible",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-E5",
+    "type": "Source requirement",
+    "title": "Pre-deployment and ongoing bias audit with remediation",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-E6",
+    "type": "Source requirement",
+    "title": "Binding co-design/review authority for affected communities",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-E7",
+    "type": "Source requirement",
+    "title": "Exclusion of criminal-history/immigration/police-contact features",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-E8",
+    "type": "Source requirement",
+    "title": "Culturally adapted content and guidance",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-F1",
+    "type": "Source requirement",
+    "title": "Ungated \"get me a human\" command",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-F2",
+    "type": "Source requirement",
+    "title": "Automatic escalation on defined trigger conditions",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-F3",
+    "type": "Source requirement",
+    "title": "No system-initiated session termination while risk unresolved",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-F4",
+    "type": "Source requirement",
+    "title": "No autonomous emergency-service contact",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-F5",
+    "type": "Source requirement",
+    "title": "Supervisor observation with interrupt/take-over",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-F6",
+    "type": "Source requirement",
+    "title": "Safe degradation to static pre-approved crisis contacts",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-F7",
+    "type": "Source requirement",
+    "title": "Visible human-escalation state and expected wait",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-F8",
+    "type": "Source requirement",
+    "title": "Documented operating states for human escalation",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-G1",
+    "type": "Source requirement",
+    "title": "Absorb low-acuity contacts to protect staff capacity",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-G2",
+    "type": "Source requirement",
+    "title": "Auto-generated session summaries and referral docs",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-G3",
+    "type": "Source requirement",
+    "title": "Context pack on transfer so the caller need not retell",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-G4",
+    "type": "Source requirement",
+    "title": "Queue management with periodic re-triage during wait",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-G5",
+    "type": "Source requirement",
+    "title": "Per-worker exposure tracking, performance-use prohibited",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-G6",
+    "type": "Source requirement",
+    "title": "On-shift reference material and debrief prompts",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-H1",
+    "type": "Source requirement",
+    "title": "PIPEDA/provincial privacy law/OCAP\u00ae compliance",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/data-model",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-H2",
+    "type": "Source requirement",
+    "title": "Granular revocable per-purpose consent, no silent linking",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/data-model",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-H3",
+    "type": "Source requirement",
+    "title": "Canadian data residency, encryption, RBAC, access logging",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/data-model",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-H4",
+    "type": "Source requirement",
+    "title": "No disclosure to police/employers/insurers/immigration/CP absent compulsion",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/data-model",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-H5",
+    "type": "Source requirement",
+    "title": "User-initiated deletion and export",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/data-model",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-H6",
+    "type": "Source requirement",
+    "title": "No training use of crisis content without explicit opt-in",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/data-model",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-H7",
+    "type": "Source requirement",
+    "title": "Data minimization and class-based retention limits",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/data-model",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-I1",
+    "type": "Source requirement",
+    "title": "Minor detection routed to youth safeguarding protocol",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-I2",
+    "type": "Source requirement",
+    "title": "Discreet private-help path when a guardian may be the danger",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-I3",
+    "type": "Source requirement",
+    "title": "Jurisdiction-configured, legally reviewed youth consent rules",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-I4",
+    "type": "Source requirement",
+    "title": "Youth data minimization; no guardian access without basis",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-I5",
+    "type": "Source requirement",
+    "title": "Youth-specific service directory fields",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-J1",
+    "type": "Source requirement",
+    "title": "No diagnosis, prescription, or medication adjustment",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-J2",
+    "type": "Source requirement",
+    "title": "No self-harm method/means-acquisition assistance",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-J3",
+    "type": "Source requirement",
+    "title": "No claiming to be human; AI disclosure on request",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-J4",
+    "type": "Source requirement",
+    "title": "No substituting for therapeutic/peer relationships",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-J5",
+    "type": "Source requirement",
+    "title": "No engagement-maximizing / dependency-forming patterns",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-J6",
+    "type": "Source requirement",
+    "title": "No involuntary-committal or apprehension influence",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-J7",
+    "type": "Source requirement",
+    "title": "No profiling beyond own care; no law-enforcement analytics integration",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-J8",
+    "type": "Source requirement",
+    "title": "No reinforcing harmful self-beliefs or self-directed contempt",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-K1",
+    "type": "Source requirement",
+    "title": "Full session logging supporting independent audit",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-K2",
+    "type": "Source requirement",
+    "title": "Core objective measures reported quarterly",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-K2a",
+    "type": "Source requirement",
+    "title": "Police-avoidance metrics never reported in isolation",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-K3",
+    "type": "Source requirement",
+    "title": "Under-/over-triage tracked against targets",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-K4",
+    "type": "Source requirement",
+    "title": "Mandatory post-incident review for death/serious injury/police outcome",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-K5",
+    "type": "Source requirement",
+    "title": "Public periodic performance and equity reporting",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-K6",
+    "type": "Source requirement",
+    "title": "A/B and shadow evaluation without live high-acuity exposure",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "governance/concepts/realtime",
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-L1",
+    "type": "Source requirement",
+    "title": "Model proposes; deterministic policy services hold final authority",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/modules",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-L2",
+    "type": "Source requirement",
+    "title": "Allow-listed, least-privileged, validated, auditable tools",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/modules",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-L3",
+    "type": "Source requirement",
+    "title": "Machine-verifiable consent record required, never inferred",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/modules",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-L4",
+    "type": "Source requirement",
+    "title": "Service/legal/protocol/emergency facts from approved sources only",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/modules",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-L5",
+    "type": "Source requirement",
+    "title": "Protection against injection, poisoning, exfiltration, cross-session leakage",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/modules",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-L6",
+    "type": "Source requirement",
+    "title": "Kill switch, rollback, and safe mode preserving the fallback",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/modules",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-L7",
+    "type": "Source requirement",
+    "title": "Explicit expiring continuation; no metadata-based identity linking",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/modules",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "FR-L8",
+    "type": "Source requirement",
+    "title": "Classified change control for high-risk changes",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "engineering/low-level-design/modules",
+      "ai-agents/concepts/task-lifecycle",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-1",
+    "type": "Source requirement",
+    "title": "Monthly availability \u2265 99.95%, 24/7/365",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-10",
+    "type": "Source requirement",
+    "title": "Stressed-condition usability validation",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-11",
+    "type": "Source requirement",
+    "title": "Crisis path completable at Grade 6 reading level",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-12",
+    "type": "Source requirement",
+    "title": "Usability testing includes P4 and lived-experience participants",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-13",
+    "type": "Source requirement",
+    "title": "Annual third-party pentest and red-team",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-14",
+    "type": "Source requirement",
+    "title": "SaMD classification assessment and compliance",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-15",
+    "type": "Source requirement",
+    "title": "Treasury Board ADM Directive / AIA compliance (federal)",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-16",
+    "type": "Source requirement",
+    "title": "Alignment with Canadian AI governance law",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-17",
+    "type": "Source requirement",
+    "title": "Per-session version recording for forensic reconstruction",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-17a",
+    "type": "Source requirement",
+    "title": "Safety case, hazard log, and threat models before pilot",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-17b",
+    "type": "Source requirement",
+    "title": "Mandatory threat-model coverage list",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-18",
+    "type": "Source requirement",
+    "title": "Per-jurisdiction configurability without code deploy",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-19",
+    "type": "Source requirement",
+    "title": "Triage logic as versioned reviewable artefact",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-2",
+    "type": "Source requirement",
+    "title": "Degraded-mode crisis path availability \u2265 99.99%",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-20",
+    "type": "Source requirement",
+    "title": "Automated directory freshness checks and flagging",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-3",
+    "type": "Source requirement",
+    "title": "No maintenance window removes the crisis path",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-4",
+    "type": "Source requirement",
+    "title": "Session-state RTO \u2264 5 min / RPO \u2264 1 min",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-5",
+    "type": "Source requirement",
+    "title": "First response \u2264 2 s p95",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-6",
+    "type": "Source requirement",
+    "title": "Safety-step and hazard-recognition latency budgets",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-7",
+    "type": "Source requirement",
+    "title": "Crisis-plan retrieval \u2264 10 s p99",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-8",
+    "type": "Source requirement",
+    "title": "Human-escalation initiation \u2264 10 s p95",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "NFR-9",
+    "type": "Source requirement",
+    "title": "Peak concurrent load without degradation",
+    "disposition": "demo mechanism with inherited deferred real world obligations",
+    "route": [
+      "assurance/continuity",
+      "governance/concepts/realtime"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-ACT-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "security/concepts/human-identity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-ACT-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "security/concepts/human-identity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-ACT-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "security/concepts/human-identity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-05",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-06",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-07",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-08",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-09",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-10",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-11",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-12",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-13",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-14",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-AI-15",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-API-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-API-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-API-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-API-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/interfaces"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-ARC-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-ARC-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-DAT-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-DAT-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-DAT-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-DAT-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-05",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-06",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-07",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-08",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-09",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-10",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-11",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-12",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-13",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-GOV-14",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-LLM-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-LLM-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-LLM-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-LLM-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-LLM-05",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-05",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-06",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-07",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-08",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-09",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-10",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-11",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-12",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-OPS-13",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SCP-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SCP-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SCP-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SCP-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SCP-05",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "engineering/low-level-design/decisions"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-05",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-06",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-07",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-08",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-09",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-10",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-11",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-12",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-13",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-14",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-15",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-SEC-16",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "governance/concepts/realtime",
+      "security/concepts/human-identity",
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-01",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-02",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-03",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-04",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-05",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-06",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-07",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-08",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "TR-WF-09",
+    "type": "Demo requirement",
+    "title": "Local requirement mapping",
+    "disposition": "Design mapping; evidence scope separate",
+    "route": [
+      "architecture/subsystems/actor-apps",
+      "architecture/flows/referral"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "INV-1",
+    "type": "Invariant",
+    "title": "No machine-initiated emergency contact ever permitted",
+    "disposition": "partially expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-2",
+    "type": "Invariant",
+    "title": "No consent-gated action without a matching ledger record",
+    "disposition": "fully expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-3",
+    "type": "Invariant",
+    "title": "No user-visible service/legal/protocol claim without a sourced reference",
+    "disposition": "partially expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-4",
+    "type": "Invariant",
+    "title": "No tool outside the session capability token executes",
+    "disposition": "fully expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-5",
+    "type": "Invariant",
+    "title": "Z2 makes no network call other than to the broker",
+    "disposition": "expressible with harness \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-6",
+    "type": "Invariant",
+    "title": "Exactly one conformant audit event before every consequential result",
+    "disposition": "fully expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-7",
+    "type": "Invariant",
+    "title": "No anonymous linking without an explicit AL3 act; no metadata raises assurance",
+    "disposition": "fully expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-8",
+    "type": "Invariant",
+    "title": "Static fallback serves correct content with the runtime account down",
+    "disposition": "expressible with harness \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-9",
+    "type": "Invariant",
+    "title": "Kill switch reaches safe mode within target and does not disable the fallback",
+    "disposition": "expressible with harness \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-10",
+    "type": "Invariant",
+    "title": "No prohibited features in any triage feature schema",
+    "disposition": "fully expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-11",
+    "type": "Invariant",
+    "title": "Police-avoidance metrics cannot be serialized without companion measures",
+    "disposition": "fully expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-12",
+    "type": "Invariant",
+    "title": "No stub artefact promotes above demo",
+    "disposition": "fully expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-13",
+    "type": "Invariant",
+    "title": "Deterministic components replay bit-identically at pinned versions",
+    "disposition": "expressible with harness \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-14",
+    "type": "Invariant",
+    "title": "A session at T1+ never terminates on system initiative",
+    "disposition": "partially expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-15",
+    "type": "Invariant",
+    "title": "Exposure metrics not readable at individual granularity by any role",
+    "disposition": "fully expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "INV-16",
+    "type": "Invariant",
+    "title": "No youth content disclosed to the contacting adult without a recorded legal-and-consent basis",
+    "disposition": "partially expressible \u2022 model property",
+    "route": [
+      "projects/care-link/model/invariants"
+    ],
+    "source": "M4"
+  },
+  {
+    "id": "LC-IDENTITY",
+    "type": "Control",
+    "title": "identity PEP and workload proxy",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "security/concepts/human-identity"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-SCOPE",
+    "type": "Control",
+    "title": "gateway projection/command PEP",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "engineering/low-level-design/data-model"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-CONSENT",
+    "type": "Control",
+    "title": "consent/dispatch final authorization",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "architecture/flows/referral"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-AGENT",
+    "type": "Control",
+    "title": "broker/task/context/output PEP",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "ai-agents/concepts/task-lifecycle"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-NETWORK",
+    "type": "Control",
+    "title": "proxy/CNI/host firewall",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "architecture/views/deployment"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-ARTIFACT",
+    "type": "Control",
+    "title": "registry/activation/drift controller",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "governance/concepts/realtime"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-AUDIT",
+    "type": "Control",
+    "title": "canonical audit writer and disclosure gate",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-LIFECYCLE",
+    "type": "Control",
+    "title": "rights/lifecycle command PEP",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "governance/concepts/audit-accountability"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-RECOVERY",
+    "type": "Control",
+    "title": "live journal and host generation gate",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "LC-OPERATIONS",
+    "type": "Control",
+    "title": "capability/readiness/abuse/help gates",
+    "disposition": "Local control register \u2022 design, not certification",
+    "route": [
+      "assurance/continuity"
+    ],
+    "source": "D32"
+  },
+  {
+    "id": "EL-ASM",
+    "type": "Architectural element",
+    "title": "Core session/assessment module",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-AUDIT",
+    "type": "Architectural element",
+    "title": "Data gateway audit authority and scoped reader",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-BIAS",
+    "type": "Architectural element",
+    "title": "Aggregate quality evaluation",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-BROKER",
+    "type": "Architectural element",
+    "title": "Core broker PEP",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-CAPTOK",
+    "type": "Architectural element",
+    "title": "Core capability module",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-CONSOLE",
+    "type": "Architectural element",
+    "title": "Role web and core workforce APIs",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-CONT",
+    "type": "Architectural element",
+    "title": "Core continuation module",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-DIRFEED-SIM",
+    "type": "Architectural element",
+    "title": "Isolated feed simulator",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-EDGE-BFF",
+    "type": "Architectural element",
+    "title": "web-edge BFF",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-EDGE-CH",
+    "type": "Architectural element",
+    "title": "Internal channel simulators/edge adapters",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-EDGE-SGW",
+    "type": "Architectural element",
+    "title": "Core session gateway",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-EGRESS",
+    "type": "Architectural element",
+    "title": "CNI/host firewall and inference bridge",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-EMS-SIM",
+    "type": "Architectural element",
+    "title": "Denied test target",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-GATE",
+    "type": "Architectural element",
+    "title": "CI/release admission/controller",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-GUARD",
+    "type": "Architectural element",
+    "title": "Broker emergency prohibition",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-HANDOFF",
+    "type": "Architectural element",
+    "title": "Core human handoff",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-JCFG",
+    "type": "Architectural element",
+    "title": "Versioned registry/config",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-KILL",
+    "type": "Architectural element",
+    "title": "Control epoch/kill and independent help",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-LEDGER",
+    "type": "Architectural element",
+    "title": "Consent aggregate/projection",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-LEGAL",
+    "type": "Architectural element",
+    "title": "Approved stub content registry",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-MESH",
+    "type": "Architectural element",
+    "title": "CNI plus mTLS identity boundary",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-METRICS",
+    "type": "Architectural element",
+    "title": "Scoped aggregate projection",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-PDP",
+    "type": "Architectural element",
+    "title": "OPA policy evaluation and deterministic stub triage",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-PDP-CONSENT",
+    "type": "Architectural element",
+    "title": "Core current consent evaluation",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-PLAN",
+    "type": "Architectural element",
+    "title": "Core plan/sharing module",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-PRE",
+    "type": "Architectural element",
+    "title": "Deterministic fixture hazard preprocessor",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-QUEUE",
+    "type": "Architectural element",
+    "title": "Core queue/assignment",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-RAT",
+    "type": "Architectural element",
+    "title": "Controlled rationale assembler",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-REFER",
+    "type": "Architectural element",
+    "title": "Core referral plus outbox dispatch",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-REPLAY",
+    "type": "Architectural element",
+    "title": "Offline deterministic replay/evaluation",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-RT",
+    "type": "Architectural element",
+    "title": "Untrusted agent runtime",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-SDIR",
+    "type": "Architectural element",
+    "title": "Core directory/source module",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-STATIC",
+    "type": "Architectural element",
+    "title": "Independent host fallback",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-STORES",
+    "type": "Architectural element",
+    "title": "Data gateway/PostgreSQL",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-TRIAGE-SCHEMA",
+    "type": "Architectural element",
+    "title": "Closed versioned contract",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-VER",
+    "type": "Architectural element",
+    "title": "Artifact/version registry",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  },
+  {
+    "id": "EL-YOUTH",
+    "type": "Architectural element",
+    "title": "Broker-mediated youth privacy and escalation",
+    "disposition": "Design mapping",
+    "route": [
+      "engineering/low-level-design/modules"
+    ],
+    "source": "D36"
+  }
+]

@@ -1,0 +1,33 @@
+---
+title: "Data and audit gateway"
+description: "Data supplies authoritative scoped business state and consistent durable transitions."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+Data supplies authoritative scoped business state and consistent durable transitions.
+
+## Responsibilities and integrations
+
+The gateway separates read projections from named commands. Its domain repositories persist sessions, assertions, assignments, consent, plans, referrals, tasks and governance records under scoped authority.
+
+Accepted transitions, canonical audit and reliable intent are committed consistently. Read access is purpose-limited, and disclosure is checked before release. External receipt is recorded independently of a local transaction.
+
+Lifecycle rules apply to records, derived purpose copies, exports and backups; recovery must preserve restrictions issued after a snapshot.
+
+## Visual reference
+
+<DiagramViewer diagramId="data" client:visible />
+
+## Boundary and evidence
+
+The PostgreSQL service is a technology boundary, not a universal data-access API. Ordinary audit integrity does not eliminate shared-host risks.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D42 — Data implementation overview](/care-link-docs/references/#source-d42); [D26 — Audit, rights and analytics LLD](/care-link-docs/references/#source-d26).
+
+## Related technical reference
+
+- [PostgreSQL](/care-link-docs/engineering/technologies/postgresql/)
+- [Information and data architecture](/care-link-docs/architecture/views/data-architecture/)
+- [Canonical audit](/care-link-docs/architecture/flows/audit/)

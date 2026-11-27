@@ -1,0 +1,33 @@
+---
+title: "LM Studio"
+description: "A local model hosting application with an inference interface."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Point-in-time observation • 0.4.28+2**
+
+A local model hosting application with an inference interface.
+
+## Selection, placement and operation
+
+Local hosting was selected to keep inference on the Ottawa workstation rather than depend on a remote model service. The singular approved integration uses an inference gateway and host bridge.
+
+Provider identity, loaded artifact, tokenizer and prompt template are version-bound. The gateway tracks admitted function and availability; hosting a model does not make all functions usable.
+
+The November 20 assessment observed LM Studio 0.4.28+2; subsequent qualification is a scoped recorded observation, not current service health.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-lm-studio" client:visible />
+
+## Boundary and evidence
+
+No direct agent-to-provider authority or automatic remote fallback.
+
+Project sources: [D5 — Current inference model decision, 20 November](/care-link-docs/references/#source-d5); [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D44 — Inference implementation overview](/care-link-docs/references/#source-d44); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10).
+- [Official documentation](https://lmstudio.ai/docs) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Qwen](/care-link-docs/engineering/technologies/qwen/)
+- [Host inference bridge](/care-link-docs/architecture/subsystems/host-bridge/)

@@ -1,0 +1,33 @@
+---
+title: "PostgreSQL"
+description: "A relational database providing transactional durable storage."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Selected / integrated fixture evidence**
+
+A relational database providing transactional durable storage.
+
+## Selection, placement and operation
+
+Selected for the initial consistent persistence boundary. Data owns business/control/audit records and explicitly scoped read/write responsibilities; identity and synthetic service storage have separate custody.
+
+Within a local accepted operation, the business transition, canonical audit and reliable work intent can commit together. External delivery must be reconciled separately.
+
+Integrated evidence includes real PostgreSQL and deterministic policy-backed synthetic journeys. Database versions and exact environment are candidate-scoped.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-postgresql" client:visible />
+
+## Boundary and evidence
+
+A shared instance and host do not imply independent availability or immutable protection against privileged compromise.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D42 — Data implementation overview](/care-link-docs/references/#source-d42); [D7 — Integrated synthetic demo runbook](/care-link-docs/references/#source-d7); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+- [Official documentation](https://www.postgresql.org/docs/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Data and audit gateway](/care-link-docs/architecture/subsystems/data/)
+- [Physical data model and entity relationships](/care-link-docs/engineering/low-level-design/data-model/)

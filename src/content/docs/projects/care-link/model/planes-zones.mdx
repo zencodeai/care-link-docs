@@ -1,0 +1,32 @@
+---
+title: "Architectural planes and trust zones"
+description: "Planes divide responsibilities; zones divide trust. They are orthogonal classifications."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Model reference**
+
+Planes divide responsibilities; zones divide trust. They are orthogonal classifications.
+
+## Technical explanation
+
+The architecture plane identifies the purpose of an element—service, control, persistence, observation or supporting concern. A zone identifies the trust context in which the element operates; different authority roles can share a plane.
+
+Enforcement strength prioritizes absence of a capability and independent infrastructure boundaries over application assertions and prompts. Architectural graph checks test declared relationships, not actual platform policy.
+
+The generated model views visualize these classifications; the demo’s deployment view is an independent mapping.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+Logical zone labels cannot establish authentication, workload isolation or an independent failure domain by themselves.
+
+Project sources: [M1 — CARE-Link model README and source model](/care-link-docs/references/#source-m1); [M3 — Model registry and authority schema](/care-link-docs/references/#source-m3); [M6 — Generated architecture views](/care-link-docs/references/#source-m6); [D2 — Demo architecture and context](/care-link-docs/references/#source-d2); [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12).
+
+## Related technical reference
+
+- [Trust boundaries](/care-link-docs/security/concepts/trust-boundaries/)
+- [Deployment architecture](/care-link-docs/architecture/views/deployment/)

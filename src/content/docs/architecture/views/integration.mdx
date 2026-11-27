@@ -1,0 +1,32 @@
+---
+title: "Integration architecture"
+description: "Integration links are typed responsibilities, not a permission grant between arbitrary endpoints."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Integration links are typed responsibilities, not a permission grant between arbitrary endpoints.
+
+## Technical explanation
+
+Actor applications submit typed commands and receive scoped views. Core mediates domain actions, evaluates decisions, uses Data for persistence and coordinates simulated service effects.
+
+Runtime requests are mediated by the coordinator/broker. Inference produces a bounded result, while data and policy authorities remain separate. A receiving role records an explicit outcome.
+
+Events distinguish intent, attempted effect, acknowledgement and observed result. An ambiguous external outcome remains unknown until reconciliation rather than assumed success or blindly retried.
+
+## Visual reference
+
+<DiagramViewer diagramId="logical" client:visible />
+
+## Boundary and evidence
+
+No arbitrary live service connectors or emergency dispatch. Actual protected topology is not inferred from an integration line.
+
+Project sources: [D15 — Interface and integration design](/care-link-docs/references/#source-d15); [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19); [D2 — Demo architecture and context](/care-link-docs/references/#source-d2); [D7 — Integrated synthetic demo runbook](/care-link-docs/references/#source-d7).
+
+## Related technical reference
+
+- [Data-flow catalogue](/care-link-docs/architecture/flows/)
+- [Interface contracts and operation catalogue](/care-link-docs/engineering/low-level-design/interfaces/)

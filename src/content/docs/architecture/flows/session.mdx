@@ -1,0 +1,35 @@
+---
+title: "Session initiation"
+description: "Establish a synthetic participant session with attributable scope."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Establish a synthetic participant session with attributable scope.
+
+## Data and authority flow
+
+**Information and ownership.** Session identity includes current role and fictional scope, separate from account identity. Unknown context remains unknown.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-session" />
+
+**Alternative outcomes.** A preview, declined disclosure or unavailable authority does not establish an admitted session.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-session" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D13 — Service workflows high-level design](/care-link-docs/references/#source-d13); [D22 — Actor UI and state LLD](/care-link-docs/references/#source-d22); [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19).
+
+## Related technical reference
+
+- [Deterministic service core](/care-link-docs/architecture/subsystems/core/)
+- [Service orchestration](/care-link-docs/architecture/views/orchestration/)

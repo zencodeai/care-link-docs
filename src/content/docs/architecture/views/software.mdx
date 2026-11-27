@@ -1,0 +1,32 @@
+---
+title: "Software architecture"
+description: "The implementation separates domain orchestration from identity, persistence, AI and simulator concerns."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+The implementation separates domain orchestration from identity, persistence, AI and simulator concerns.
+
+## Technical explanation
+
+The tracked Python workspace includes core, identity, data, runtime, inference and simulator services; host packages include help, static, inference bridge and recovery control. The web frontend uses shared TypeScript contracts.
+
+Shared domain and policy-input packages provide deterministic types and context construction. Workload-trust and knowledge packages provide targeted cross-cutting functions rather than broad service authority.
+
+Core may co-locate compatible domain responsibilities without merging distinct data or runtime identities. Design labels are mapped to actual packages and candidate deployment records.
+
+## Visual reference
+
+<DiagramViewer diagramId="logical" client:visible />
+
+## Boundary and evidence
+
+A workspace member is not automatically a separately deployed service. Exact candidate artifacts and execution evidence establish deployment.
+
+Project sources: [D18 — Module and process LLD](/care-link-docs/references/#source-d18); [D37 — Python workspace and development tooling](/care-link-docs/references/#source-d37); [D39 — Actor web manifest](/care-link-docs/references/#source-d39); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50).
+
+## Related technical reference
+
+- [Module architecture and build boundaries](/care-link-docs/engineering/low-level-design/modules/)
+- [Subsystem catalogue](/care-link-docs/architecture/subsystems/)

@@ -1,0 +1,33 @@
+---
+title: "Uvicorn"
+description: "ASGI server for Python web application adapters."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Source binding • Uvicorn 0.38.0**
+
+ASGI server for Python web application adapters.
+
+## Selection, placement and operation
+
+Uvicorn 0.38.0 is declared by host static and workload-trust compositions. It supplies transport for ASGI applications, not business authorization.
+
+FastAPI and trusted service adapters own operation semantics and input validation; workload and identity controls define the approved access boundary.
+
+Service readiness and failure behavior depend on the actual composition.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-uvicorn" client:visible />
+
+## Boundary and evidence
+
+A running server does not establish that every function is authorized.
+
+Project sources: [D63 — Host static service dependencies](/care-link-docs/references/#source-d63); [D38 — Locked Python dependencies](/care-link-docs/references/#source-d38); [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D28 — Deployment and configuration LLD](/care-link-docs/references/#source-d28).
+- [Official documentation](https://www.uvicorn.org/) — reviewed November 27, 2026; project pins determine the binding.
+
+## Related technical reference
+
+- [FastAPI](/care-link-docs/engineering/technologies/fastapi/)
+- [Technology bindings](/care-link-docs/engineering/)

@@ -1,0 +1,32 @@
+---
+title: "Knowledge governance"
+description: "Knowledge use depends on provenance, applicability and scope, not just relevance."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Knowledge use depends on provenance, applicability and scope, not just relevance.
+
+## Technical explanation
+
+The catalogue records source identity, version, locale, role, freshness and applicability. Fictional workflow material and reference-only clinical material have distinct scope and purpose.
+
+A reviewed curator produces a new catalogue version; the runtime does not automatically import web content. Scoped retrieval cannot establish treatment applicability.
+
+Pending proposals retain source identity and must reflect current catalogue eligibility.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+Byte-integrity verification is not clinical review, translation review or authority to deliver clinical advice.
+
+Project sources: [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D52 — Actor assistance requirements](/care-link-docs/references/#source-d52).
+
+## Related technical reference
+
+- [Versioned knowledge catalogue](/care-link-docs/ai-agents/concepts/knowledge/)
+- [Knowledge integrity and disclosure](/care-link-docs/ai-agents/security/knowledge-security/)

@@ -1,0 +1,32 @@
+---
+title: "Host inference bridge"
+description: "A separate host adapter connects the inference service to the approved local provider."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+A separate host adapter connects the inference service to the approved local provider.
+
+## Responsibilities and integrations
+
+The bridge owns provider-facing mediation and fixed scope, separate from actor and runtime authority. It resolves the local hosting boundary without making a general host interface available to agents.
+
+The design keeps model identity, provider compatibility and workload availability observable. A model process being loaded does not establish function admission.
+
+The bridge and inference service partnership is a local deployment concern distinct from domain work.
+
+## Visual reference
+
+<DiagramViewer diagramId="deployment" client:visible />
+
+## Boundary and evidence
+
+There is no remote provider fallback or general host administration capability in the service design.
+
+Project sources: [D28 — Deployment and configuration LLD](/care-link-docs/references/#source-d28); [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D44 — Inference implementation overview](/care-link-docs/references/#source-d44); [D5 — Current inference model decision, 20 November](/care-link-docs/references/#source-d5).
+
+## Related technical reference
+
+- [Deployment architecture](/care-link-docs/architecture/views/deployment/)
+- [LM Studio](/care-link-docs/engineering/technologies/lm-studio/)

@@ -1,0 +1,35 @@
+---
+title: "Participant intake and assertions"
+description: "Capture fictional participant information while retaining attribution and uncertainty."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Capture fictional participant information while retaining attribution and uncertainty.
+
+## Data and authority flow
+
+**Information and ownership.** Information assertions identify author, subject, source and uncertainty; carer reports do not overwrite participant truth.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-intake" />
+
+**Alternative outcomes.** Correction is an attributed action. Disagreement or missing fields are preserved rather than silently completed by the model.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-intake" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D13 — Service workflows high-level design](/care-link-docs/references/#source-d13); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D22 — Actor UI and state LLD](/care-link-docs/references/#source-d22).
+
+## Related technical reference
+
+- [Roles and features](/care-link-docs/features/)
+- [Information and data architecture](/care-link-docs/architecture/views/data-architecture/)

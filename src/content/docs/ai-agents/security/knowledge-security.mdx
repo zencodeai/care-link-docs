@@ -1,0 +1,32 @@
+---
+title: "Knowledge integrity and disclosure"
+description: "Knowledge access is constrained by approved sources and current applicability."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Knowledge access is constrained by approved sources and current applicability.
+
+## Technical explanation
+
+Catalogue provenance and version identify reviewed source bytes and scope; role, locale and applicability are checked before ranking. Patient records and reference-only guidance retain separate attribution.
+
+Source changes, absence or expiry constrain pending use. Do not infer authority or clinical truth from a retrieved passage.
+
+Disclosure uses the current authorized scope; reference material cannot request new privileges or recipients.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai-trust" client:visible />
+
+## Boundary and evidence
+
+Verification of catalogue integrity does not establish clinical accuracy.
+
+Project sources: [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25).
+
+## Related technical reference
+
+- [Versioned knowledge catalogue](/care-link-docs/ai-agents/concepts/knowledge/)
+- [Knowledge governance](/care-link-docs/governance/concepts/knowledge-governance/)

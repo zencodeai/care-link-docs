@@ -1,0 +1,35 @@
+---
+title: "Service discovery"
+description: "Present provenance-qualified service information, not inferred availability."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Present provenance-qualified service information, not inferred availability.
+
+## Data and authority flow
+
+**Information and ownership.** Directory owns source-qualified fictional service facts. Actor chooses; a model proposal is not sourced truth.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-service-discovery" />
+
+**Alternative outcomes.** Missing or stale information is marked unknown/unavailable, not fabricated as an option.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-service-discovery" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D13 — Service workflows high-level design](/care-link-docs/references/#source-d13); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11).
+
+## Related technical reference
+
+- [Knowledge catalogue and retrieval](/care-link-docs/architecture/subsystems/knowledge/)
+- [Simulated referral and receipt](/care-link-docs/architecture/flows/referral/)

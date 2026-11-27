@@ -1,0 +1,32 @@
+---
+title: "Consistency and transactions"
+description: "Transaction design connects state change, audit, work intent and current authority."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Transaction design connects state change, audit, work intent and current authority.
+
+## Technical explanation
+
+Accepted local changes and required audit commit consistently within the persistence boundary. Protected reads and effects use current scope and ownership.
+
+Concurrent updates must preserve one accepted domain outcome, including explicit stale or conflict results; asynchronous external effects cannot be included in an ordinary local DB transaction.
+
+Stable operation identity supports reconciliation without assuming delivery exactly once. Revocation after an already observed disclosure has a different effect from revocation before authorization.
+
+## Visual reference
+
+<DiagramViewer diagramId="data" client:visible />
+
+## Boundary and evidence
+
+Detailed implementation algorithms and sensitive operations remain in authorized source; conceptual descriptions are not runtime test recipes.
+
+Project sources: [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D30 — Verification and traceability LLD](/care-link-docs/references/#source-d30).
+
+## Related technical reference
+
+- [Canonical audit](/care-link-docs/architecture/flows/audit/)
+- [Events and reliable work intent](/care-link-docs/engineering/low-level-design/events/)

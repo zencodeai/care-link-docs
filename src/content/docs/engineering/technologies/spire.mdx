@@ -1,0 +1,33 @@
+---
+title: "SPIRE"
+description: "A SPIFFE implementation for workload attestation and identity issuance."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Protected candidate evidence**
+
+A SPIFFE implementation for workload attestation and identity issuance.
+
+## Selection, placement and operation
+
+SPIRE supports the selected standardized workload trust family. Attestation and identity lifecycle allow service identity to be issued and renewed under known platform authority.
+
+The protected composition links workload identity to service communication, not application authorization. The trust package and infrastructure evidence identify where this mechanism is used.
+
+G-10 reports protected deployed SPIRE/Envoy observations; actual image/version and current health are tied to that candidate rather than a universal installation.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-spire" client:visible />
+
+## Boundary and evidence
+
+Attestation does not make application-level behavior trustworthy or resolve same-host compromise.
+
+Project sources: [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D40 — Workload trust implementation overview](/care-link-docs/references/#source-d40); [D49 — Protected Kubernetes workload trust composition](/care-link-docs/references/#source-d49); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+- [Official documentation](https://spiffe.io/docs/latest/spire-about/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [SPIFFE](/care-link-docs/engineering/technologies/spiffe/)
+- [Mutual TLS](/care-link-docs/engineering/technologies/mtls/)

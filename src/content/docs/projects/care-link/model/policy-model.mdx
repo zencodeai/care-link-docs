@@ -1,0 +1,26 @@
+---
+title: "Policy model"
+description: "Policy nodes represent governed decision concerns, independently of a concrete evaluation engine."
+---
+**Model reference**
+
+Policy nodes represent governed decision concerns, independently of a concrete evaluation engine.
+
+## Technical explanation
+
+The reviewed model includes triage, escalation, consent, disclosure and tool-authorization policy nodes. Their contents are explicitly stubbed where substantive domain authority is unresolved.
+
+Policy and invariant cross-references define the decision concern and participating constraints. An implementation binds a deterministic policy engine while preserving the scope and authority semantics.
+
+The demo has its own concrete local policy and synthetic non-clinical rules; it does not satisfy a real clinical policy merely by choosing an engine.
+
+## Boundary and evidence
+
+A policy node is not clinical approval, a human consent record or a deployment authorization.
+
+Project sources: [M1 — CARE-Link model README and source model](/care-link-docs/references/#source-m1); [M9 — Model policy definitions](/care-link-docs/references/#source-m9); [M7 — Model bindings and policy concern](/care-link-docs/references/#source-m7); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25).
+
+## Related technical reference
+
+- [Deterministic policy decisions](/care-link-docs/governance/concepts/policy-decisions/)
+- [Open Policy Agent (OPA)](/care-link-docs/engineering/technologies/opa/)

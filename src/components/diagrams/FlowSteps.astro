@@ -1,0 +1,13 @@
+---
+import diagrams from '@/data/technical/diagrams.json';
+interface Props { diagramId: string }
+const { diagramId } = Astro.props;
+const diagram = diagrams.find(d => d.id === diagramId && d.type === 'sequence');
+const steps = diagram?.steps ?? [];
+---
+<table tabindex="0" aria-label="Interaction steps">
+  <thead><tr><th scope="col">Step</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Information or action</th></tr></thead>
+  <tbody>
+    {steps.map((step, index) => <tr><td>{index + 1}</td><td>{step.from}</td><td>{step.to}</td><td>{step.label}</td></tr>)}
+  </tbody>
+</table>

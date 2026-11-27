@@ -1,0 +1,32 @@
+---
+title: "Artifact and knowledge governance"
+description: "Governed artifacts connect provenance, version and authorized use."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Governed artifacts connect provenance, version and authorized use.
+
+## Technical explanation
+
+Application, policy, contract, schema, model/prompt, directory and content artifacts have identity/version relationships. Signing or a digest identifies bytes, not permission or correctness.
+
+A selected source catalogue version defines reference scope, retention/freshness and review; changes remain separate from live content generation.
+
+The authorized artifact and compatible runtime must be verified together; old evidence is not proof for changed content.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+Source integrity does not establish clinical applicability or independent review.
+
+Project sources: [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4).
+
+## Related technical reference
+
+- [Release qualification and activation](/care-link-docs/governance/concepts/release-governance/)
+- [Versioned knowledge catalogue](/care-link-docs/ai-agents/concepts/knowledge/)

@@ -1,0 +1,32 @@
+---
+title: "Scoped approvals and reviewer separation"
+description: "Reviewers approve a specific subject and scope, not an unrestricted capability."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Reviewers approve a specific subject and scope, not an unrestricted capability.
+
+## Technical explanation
+
+Human review, recipient choice and technical policy disposition are separate facts. Review records bind a particular proposal or artifact and the applicable role.
+
+Development change classes identify the type of review and evidence appropriate to a change. Multiple accounts held by one person do not create independent review.
+
+Changes to the reviewed subject or current authority must remain visible rather than transferring an old approval to a new context.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+No self-approval or inferred independent sign-off. Candidate qualification does not imply release admission.
+
+Project sources: [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D17 — Design decisions and implementation boundaries](/care-link-docs/references/#source-d17); [D30 — Verification and traceability LLD](/care-link-docs/references/#source-d30).
+
+## Related technical reference
+
+- [Release qualification and activation](/care-link-docs/governance/concepts/release-governance/)
+- [Human-in-the-loop review](/care-link-docs/ai-agents/concepts/human-review/)

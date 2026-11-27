@@ -1,0 +1,33 @@
+---
+title: "Docker"
+description: "Container image tooling used to package reproducible application workloads."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Selected container build approach**
+
+Container image tooling used to package reproducible application workloads.
+
+## Selection, placement and operation
+
+The demo selects Docker-built images as deployable artifacts. Image identity binds a build to contents; service composition and configuration determine how the workload operates.
+
+Separate process identities, workload trust and access boundaries are still required; a container is not by itself an independent security or availability domain.
+
+Candidate handoffs record image and environment evidence rather than treating a Dockerfile as proof of deployment.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-docker" client:visible />
+
+## Boundary and evidence
+
+No production availability or host compromise assurance from an image build.
+
+Project sources: [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D28 — Deployment and configuration LLD](/care-link-docs/references/#source-d28); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55).
+- [Official documentation](https://docs.docker.com/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Kubernetes](/care-link-docs/engineering/technologies/kubernetes/)
+- [Deployment architecture](/care-link-docs/architecture/views/deployment/)

@@ -1,0 +1,32 @@
+---
+title: "Events and reliable work intent"
+description: "Event semantics distinguish accepted local transitions from downstream observations."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Event semantics distinguish accepted local transitions from downstream observations.
+
+## Technical explanation
+
+A local domain transition can commit durable work intent and canonical audit consistently. Subsequent attempts, acknowledgements and recipient observations have distinct records.
+
+Duplicate logical work must reconcile under the operation’s owning service. An uncertain send is not equivalent to a rejected request or confirmed receipt.
+
+Readers should distinguish authoritative state changes, notifications and observational telemetry; asynchronous notification is not current authority.
+
+## Visual reference
+
+<DiagramViewer diagramId="data" client:visible />
+
+## Boundary and evidence
+
+No end-to-end exactly-once delivery claim.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D15 — Interface and integration design](/care-link-docs/references/#source-d15); [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21).
+
+## Related technical reference
+
+- [Simulated referral and receipt](/care-link-docs/architecture/flows/referral/)
+- [Consistency and transactions](/care-link-docs/engineering/low-level-design/transactions/)

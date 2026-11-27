@@ -1,0 +1,1073 @@
+{
+  "baseline": {
+    "model": "7ede3b722a63fac860dd830ef5ea09aae135913e",
+    "demo": "a8521139e1f2eac02d69cef68d13c446eb810d92",
+    "reviewed": "2026-11-27"
+  },
+  "sources": [
+    {
+      "id": "M1",
+      "title": "CARE-Link model README and source model",
+      "project": "model"
+    },
+    {
+      "id": "M2",
+      "title": "CARE-Link assurance and evidence distinctions",
+      "project": "model"
+    },
+    {
+      "id": "D1",
+      "title": "Actors, permissions and workflows",
+      "project": "demo"
+    },
+    {
+      "id": "D2",
+      "title": "Demo architecture and context",
+      "project": "demo"
+    },
+    {
+      "id": "D3",
+      "title": "Security and governance design",
+      "project": "demo"
+    },
+    {
+      "id": "D4",
+      "title": "Agentic workflows and knowledge decision, 20 November",
+      "project": "demo"
+    },
+    {
+      "id": "D5",
+      "title": "Current inference model decision, 20 November",
+      "project": "demo"
+    },
+    {
+      "id": "D6",
+      "title": "Integrated synthetic candidate handoff",
+      "project": "demo"
+    },
+    {
+      "id": "D7",
+      "title": "Integrated synthetic demo runbook",
+      "project": "demo"
+    },
+    {
+      "id": "D8",
+      "title": "Low-level design index",
+      "project": "demo"
+    },
+    {
+      "id": "D9",
+      "title": "Scoped local development and demonstration instructions",
+      "project": "demo"
+    },
+    {
+      "id": "D10",
+      "title": "Bounded AI qualification",
+      "project": "demo"
+    },
+    {
+      "id": "D11",
+      "title": "Data and audit architecture",
+      "project": "demo"
+    },
+    {
+      "id": "D12",
+      "title": "Deployment and delivery architecture",
+      "project": "demo"
+    },
+    {
+      "id": "M3",
+      "title": "Model registry and authority schema",
+      "project": "model"
+    },
+    {
+      "id": "M4",
+      "title": "Governed invariant inventory",
+      "project": "model"
+    },
+    {
+      "id": "M5",
+      "title": "Model requirement coverage report",
+      "project": "model"
+    },
+    {
+      "id": "M6",
+      "title": "Generated architecture views",
+      "project": "model"
+    },
+    {
+      "id": "M7",
+      "title": "Model bindings and policy concern",
+      "project": "model"
+    },
+    {
+      "id": "M8",
+      "title": "Model governance working agreement",
+      "project": "model"
+    },
+    {
+      "id": "M9",
+      "title": "Model policy definitions",
+      "project": "model"
+    },
+    {
+      "id": "M10",
+      "title": "Model data classes and scope",
+      "project": "model"
+    },
+    {
+      "id": "D13",
+      "title": "Service workflows high-level design",
+      "project": "demo"
+    },
+    {
+      "id": "D14",
+      "title": "AI high-level design",
+      "project": "demo"
+    },
+    {
+      "id": "D15",
+      "title": "Interface and integration design",
+      "project": "demo"
+    },
+    {
+      "id": "D16",
+      "title": "Reliability and operations design",
+      "project": "demo"
+    },
+    {
+      "id": "D17",
+      "title": "Design decisions and implementation boundaries",
+      "project": "demo"
+    },
+    {
+      "id": "D18",
+      "title": "Module and process LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D19",
+      "title": "Contract and protocol LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D20",
+      "title": "Identity and workload trust LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D21",
+      "title": "Physical data and transactions LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D22",
+      "title": "Actor UI and state LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D23",
+      "title": "Consent, directory and referral LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D24",
+      "title": "Bounded agent runtime LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D25",
+      "title": "Runtime security and governance LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D26",
+      "title": "Audit, rights and analytics LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D27",
+      "title": "Simulators and replay LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D28",
+      "title": "Deployment and configuration LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D29",
+      "title": "Continuity and operations LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D30",
+      "title": "Verification and traceability LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D31",
+      "title": "Current agent and scoped knowledge LLD",
+      "project": "demo"
+    },
+    {
+      "id": "D32",
+      "title": "Runtime control register",
+      "project": "demo"
+    },
+    {
+      "id": "D33",
+      "title": "Storage model",
+      "project": "demo"
+    },
+    {
+      "id": "D34",
+      "title": "Contract operation ownership",
+      "project": "demo"
+    },
+    {
+      "id": "D35",
+      "title": "State-machine definitions",
+      "project": "demo"
+    },
+    {
+      "id": "D36",
+      "title": "Design traceability matrix",
+      "project": "demo"
+    },
+    {
+      "id": "D37",
+      "title": "Python workspace and development tooling",
+      "project": "demo"
+    },
+    {
+      "id": "D38",
+      "title": "Locked Python dependencies",
+      "project": "demo"
+    },
+    {
+      "id": "D39",
+      "title": "Actor web manifest",
+      "project": "demo"
+    },
+    {
+      "id": "D40",
+      "title": "Workload trust implementation overview",
+      "project": "demo"
+    },
+    {
+      "id": "D41",
+      "title": "Core implementation overview",
+      "project": "demo"
+    },
+    {
+      "id": "D42",
+      "title": "Data implementation overview",
+      "project": "demo"
+    },
+    {
+      "id": "D43",
+      "title": "Identity implementation overview",
+      "project": "demo"
+    },
+    {
+      "id": "D44",
+      "title": "Inference implementation overview",
+      "project": "demo"
+    },
+    {
+      "id": "D45",
+      "title": "Simulators implementation overview",
+      "project": "demo"
+    },
+    {
+      "id": "D46",
+      "title": "Independent help implementation",
+      "project": "demo"
+    },
+    {
+      "id": "D47",
+      "title": "Static information implementation",
+      "project": "demo"
+    },
+    {
+      "id": "D48",
+      "title": "Recovery control implementation",
+      "project": "demo"
+    },
+    {
+      "id": "D49",
+      "title": "Protected Kubernetes workload trust composition",
+      "project": "demo"
+    },
+    {
+      "id": "D50",
+      "title": "Final integrated qualification and closure",
+      "project": "demo"
+    },
+    {
+      "id": "D51",
+      "title": "Runtime controls requirements",
+      "project": "demo"
+    },
+    {
+      "id": "D52",
+      "title": "Actor assistance requirements",
+      "project": "demo"
+    },
+    {
+      "id": "D53",
+      "title": "Source requirements and scope dispositions",
+      "project": "demo"
+    },
+    {
+      "id": "D54",
+      "title": "Local design decisions",
+      "project": "demo"
+    },
+    {
+      "id": "D55",
+      "title": "Deployment qualification handoff",
+      "project": "demo"
+    },
+    {
+      "id": "D56",
+      "title": "Cross-language contract implementation",
+      "project": "demo"
+    },
+    {
+      "id": "D57",
+      "title": "Role-specific web composition",
+      "project": "demo"
+    },
+    {
+      "id": "D58",
+      "title": "Demo dependency and tool pins",
+      "project": "demo"
+    },
+    {
+      "id": "D59",
+      "title": "Root web toolchain and dependency manifest",
+      "project": "demo"
+    },
+    {
+      "id": "D60",
+      "title": "Pinned Node developer runtime",
+      "project": "demo"
+    },
+    {
+      "id": "D61",
+      "title": "Pinned Python developer runtime",
+      "project": "demo"
+    },
+    {
+      "id": "D62",
+      "title": "Data service dependency manifest",
+      "project": "demo"
+    },
+    {
+      "id": "D63",
+      "title": "Host static service dependencies",
+      "project": "demo"
+    },
+    {
+      "id": "D64",
+      "title": "Core OpenAPI design contract",
+      "project": "demo"
+    },
+    {
+      "id": "D65",
+      "title": "Shared JSON Schema definitions",
+      "project": "demo"
+    }
+  ],
+  "roles": [
+    {
+      "id": "pid",
+      "title": "Person in distress (PID)",
+      "group": "Participant",
+      "description": "Own intake, preferences, plan and correction; choose what is shared.",
+      "boundary": "Own synthetic record; carer observations stay attributed."
+    },
+    {
+      "id": "carer",
+      "title": "Carer",
+      "group": "Participant",
+      "description": "Contribute attributed observations and seek support or service options.",
+      "boundary": "Relationship alone does not grant private PID information or consent authority."
+    },
+    {
+      "id": "professional",
+      "title": "Professional participant",
+      "group": "Participant",
+      "description": "Provide professional observations in a participant journey.",
+      "boundary": "Participant scope is not workforce authority."
+    },
+    {
+      "id": "worker",
+      "title": "Crisis worker role-player",
+      "group": "Workforce",
+      "description": "Review assigned context, conduct a human conversation, edit drafts and accept handoffs.",
+      "boundary": "Assigned sessions; human actor approves consequential actions."
+    },
+    {
+      "id": "supervisor",
+      "title": "Supervisor",
+      "group": "Workforce",
+      "description": "Manage queues and authorized observation, interruption or takeover.",
+      "boundary": "Explicit supervision scopes; aggregate rather than individual exposure reporting."
+    },
+    {
+      "id": "receiver",
+      "title": "MCRT / navigator role-player",
+      "group": "Simulated service",
+      "description": "Receive scoped simulated referral packages and record receipts or partial acceptance.",
+      "boundary": "Only consented fields for own simulated service."
+    },
+    {
+      "id": "operator",
+      "title": "Operator / SRE",
+      "group": "Assurance",
+      "description": "Monitor health, propose operating changes and request rollback.",
+      "boundary": "No standing access to business records and no self-approval."
+    },
+    {
+      "id": "governance",
+      "title": "Governance reviewer",
+      "group": "Assurance",
+      "description": "Review scoped changes and evidence; record decisions.",
+      "boundary": "Separate review responsibilities; no default conversation access."
+    },
+    {
+      "id": "auditor",
+      "title": "Auditor / equity analyst",
+      "group": "Assurance",
+      "description": "Review scoped audit or aggregates and export evidence.",
+      "boundary": "Read-only, time-bounded access; no business writes."
+    },
+    {
+      "id": "security",
+      "title": "Security reviewer",
+      "group": "Assurance",
+      "description": "Review security events and containment evidence.",
+      "boundary": "Separate security scope; no default conversation browsing."
+    },
+    {
+      "id": "runtime",
+      "title": "Runtime / agent",
+      "group": "Workload",
+      "description": "Prepare bounded, role-scoped proposals.",
+      "boundary": "Workload identity only; cannot impersonate humans or approve effects."
+    },
+    {
+      "id": "platform",
+      "title": "Platform / CI deployer",
+      "group": "Workload",
+      "description": "Build and deploy reviewed artifacts; report service health.",
+      "boundary": "Separate workload authority; no standing business-store access."
+    },
+    {
+      "id": "trainer",
+      "title": "Trainer role-player",
+      "group": "Simulated service",
+      "description": "Run isolated fictional scenarios and inspect authorized training captures.",
+      "boundary": "Training custody is separate from operational service data."
+    }
+  ],
+  "features": [
+    {
+      "id": "intake",
+      "title": "Intake and human support",
+      "roles": [
+        "pid",
+        "carer",
+        "professional",
+        "worker",
+        "supervisor"
+      ],
+      "description": "Role-specific entry, attributed observations and handoff to human support.",
+      "design": "Specified",
+      "realization": "Candidate scope varies",
+      "evidence": "Integrated and predecessor checks; exact admission separate",
+      "sources": [
+        "D1",
+        "D6"
+      ],
+      "workflow": "handoff"
+    },
+    {
+      "id": "referral",
+      "title": "Consent and simulated referral",
+      "roles": [
+        "pid",
+        "carer",
+        "worker",
+        "receiver"
+      ],
+      "description": "Review selected information, authorize a scoped package and record receiver outcome.",
+      "design": "Specified",
+      "realization": "Synthetic implementation",
+      "evidence": "Integrated candidate journey",
+      "sources": [
+        "D1",
+        "D6",
+        "D7"
+      ],
+      "workflow": "referral"
+    },
+    {
+      "id": "plan",
+      "title": "Plans, sharing and rights",
+      "roles": [
+        "pid",
+        "carer",
+        "worker"
+      ],
+      "description": "Attributed plan fields, sharing and revocation; scoped rights and follow-up.",
+      "design": "Specified",
+      "realization": "Synthetic implementation",
+      "evidence": "Integrated scoped plan and rights checks",
+      "sources": [
+        "D1",
+        "D7"
+      ],
+      "workflow": "plan"
+    },
+    {
+      "id": "ai",
+      "title": "AI-assisted worker summary",
+      "roles": [
+        "worker",
+        "runtime"
+      ],
+      "description": "Opt-in bounded preparation and review of an unsent draft.",
+      "design": "Current scoped decision",
+      "realization": "Narrow synthetic function",
+      "evidence": "Isolated summary qualification; serving scope separate",
+      "sources": [
+        "D4",
+        "D5",
+        "D10"
+      ],
+      "workflow": "summary"
+    },
+    {
+      "id": "review",
+      "title": "Governance and audit",
+      "roles": [
+        "supervisor",
+        "operator",
+        "governance",
+        "auditor",
+        "security",
+        "platform"
+      ],
+      "description": "Separate policy, change, monitoring and audit responsibilities.",
+      "design": "Specified",
+      "realization": "Candidate scope varies",
+      "evidence": "Predecessor and integrated evidence, not blanket approval",
+      "sources": [
+        "D3",
+        "D6",
+        "D11"
+      ],
+      "workflow": "review"
+    },
+    {
+      "id": "training",
+      "title": "Training and replay",
+      "roles": [
+        "trainer",
+        "governance"
+      ],
+      "description": "Isolated fictional artifacts, scenario runs and pinned replay evidence.",
+      "design": "Specified",
+      "realization": "Synthetic implementation",
+      "evidence": "Integrated training source and browser tests",
+      "sources": [
+        "D6",
+        "D7"
+      ],
+      "workflow": "training"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "handoff",
+      "title": "Human request and handoff",
+      "roles": [
+        "pid",
+        "carer",
+        "professional",
+        "worker",
+        "supervisor"
+      ],
+      "sources": [
+        "D1",
+        "D6"
+      ],
+      "steps": [
+        {
+          "actor": "Participant",
+          "action": "Open an authorized synthetic role session and review disclosure.",
+          "expected": "Role and demo limits are clear."
+        },
+        {
+          "actor": "Participant",
+          "action": "Request human support.",
+          "expected": "Human path is distinct from optional AI assistance."
+        },
+        {
+          "actor": "Worker",
+          "action": "Inspect assigned context and accept the handoff if authorized.",
+          "expected": "Ownership is attributed to the human; an incomplete handoff does not imply resolution."
+        }
+      ]
+    },
+    {
+      "id": "referral",
+      "title": "Consented simulated referral",
+      "roles": [
+        "pid",
+        "worker",
+        "receiver"
+      ],
+      "sources": [
+        "D1",
+        "D7"
+      ],
+      "steps": [
+        {
+          "actor": "Participant / worker",
+          "action": "Review the proposed simulated service and scoped information.",
+          "expected": "Recipient, purpose and selected fields are visible."
+        },
+        {
+          "actor": "Authorized human",
+          "action": "Confirm consent and eligible action.",
+          "expected": "Only permitted data and purpose are used."
+        },
+        {
+          "actor": "Receiver",
+          "action": "Inspect the authorized package and record its outcome.",
+          "expected": "Receipt and partial acceptance are separate; uncertain delivery is not confirmation."
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Scoped plan sharing",
+      "roles": [
+        "pid",
+        "carer"
+      ],
+      "sources": [
+        "D1",
+        "D7"
+      ],
+      "steps": [
+        {
+          "actor": "PID",
+          "action": "Review attributed synthetic plan fields.",
+          "expected": "Author and sharing scope are visible."
+        },
+        {
+          "actor": "PID",
+          "action": "Share an allowed field with the designated fictional recipient.",
+          "expected": "Only scoped fields become available."
+        },
+        {
+          "actor": "PID",
+          "action": "Revoke the share.",
+          "expected": "Subsequent authorized access reflects revocation."
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "Opt-in worker preparation",
+      "roles": [
+        "worker",
+        "runtime"
+      ],
+      "sources": [
+        "D4",
+        "D10"
+      ],
+      "steps": [
+        {
+          "actor": "Worker",
+          "action": "Open a current assigned synthetic session and opt into preparation if enabled.",
+          "expected": "The action remains session- and function-scoped."
+        },
+        {
+          "actor": "Runtime",
+          "action": "Prepare a bounded proposal using permitted context and sources.",
+          "expected": "A labeled unsent draft or explicit unavailable state; no committed action."
+        },
+        {
+          "actor": "Worker",
+          "action": "Review, edit or reject the draft and continue manually if needed.",
+          "expected": "Human decision remains distinct from model output."
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Review and accountability",
+      "roles": [
+        "operator",
+        "governance",
+        "auditor",
+        "security",
+        "supervisor"
+      ],
+      "sources": [
+        "D3",
+        "D11"
+      ],
+      "steps": [
+        {
+          "actor": "Authorized reviewer",
+          "action": "Inspect the relevant scoped evidence.",
+          "expected": "Source, purpose and authority are visible."
+        },
+        {
+          "actor": "Reviewer",
+          "action": "Record permitted review disposition.",
+          "expected": "Attribution and scope are retained; no implicit approval of other functions."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Isolated training scenario",
+      "roles": [
+        "trainer"
+      ],
+      "sources": [
+        "D6",
+        "D7"
+      ],
+      "steps": [
+        {
+          "actor": "Trainer",
+          "action": "Open the authorized isolated training workspace.",
+          "expected": "Fictional scenario and separate training scope are clear."
+        },
+        {
+          "actor": "Trainer",
+          "action": "Run the approved fixture and observe its result.",
+          "expected": "Terminal state and evidence reference are visible."
+        },
+        {
+          "actor": "Trainer",
+          "action": "Inspect a permitted replay report if configured.",
+          "expected": "Replay outcome is distinct from operational workflow evidence."
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "actors",
+      "title": "Actor interfaces",
+      "description": "Separate human role workflows and identities; useful manual service.",
+      "connections": [
+        "identity",
+        "core"
+      ],
+      "technology": "React / TypeScript",
+      "sources": [
+        "D1",
+        "D2"
+      ]
+    },
+    {
+      "id": "identity",
+      "title": "Identity and access",
+      "description": "Authenticated human sessions and scoped workload trust.",
+      "connections": [
+        "core"
+      ],
+      "technology": "OIDC / Keycloak, workload identity",
+      "sources": [
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "id": "core",
+      "title": "Deterministic service core",
+      "description": "Owns admitted operations, coordination and human-authority transitions.",
+      "connections": [
+        "data",
+        "runtime",
+        "policy",
+        "inference",
+        "simulators"
+      ],
+      "technology": "Python / FastAPI",
+      "sources": [
+        "D2",
+        "D8"
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "Policy enforcement",
+      "description": "Evaluate scoped deterministic decisions rather than assigning authority to a prompt.",
+      "connections": [
+        "core",
+        "data"
+      ],
+      "technology": "OPA / Rego",
+      "sources": [
+        "D3",
+        "D6"
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Persistence and audit",
+      "description": "Durable business facts, consent and audit under scoped access.",
+      "connections": [],
+      "technology": "PostgreSQL",
+      "sources": [
+        "D11",
+        "D7"
+      ]
+    },
+    {
+      "id": "runtime",
+      "title": "Bounded agent runtime",
+      "description": "Prepares proposals; delegates permitted model work, not consequential decisions.",
+      "connections": [
+        "core"
+      ],
+      "technology": "LangGraph / Python",
+      "sources": [
+        "D4",
+        "D10"
+      ]
+    },
+    {
+      "id": "inference",
+      "title": "Local inference",
+      "description": "Local model integration and bounded proposal generation; no authority to grant access.",
+      "connections": [],
+      "technology": "LM Studio / Qwen3.8-27B",
+      "sources": [
+        "D4",
+        "D5"
+      ]
+    },
+    {
+      "id": "simulators",
+      "title": "Simulated services",
+      "description": "Fictional receiving services and training fixtures; isolated evidence.",
+      "connections": [
+        "core"
+      ],
+      "technology": "Python services",
+      "sources": [
+        "D6",
+        "D7"
+      ]
+    },
+    {
+      "id": "fallback",
+      "title": "Independent fallback",
+      "description": "Minimal static information path kept separate from optional AI assistance.",
+      "connections": [],
+      "technology": "Independent static service",
+      "sources": [
+        "D2",
+        "D9"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "role-boundary",
+      "revision": "1",
+      "title": "Role and scope orientation",
+      "feature": "intake",
+      "candidate": "Authorized synthetic demo or developer role preview",
+      "prerequisites": "Use a supplied fictional account or preview. If a private role is unavailable, mark blocked; preview is not access.",
+      "sources": [
+        "D1",
+        "D9"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "action": "Open the supplied demo or role preview.",
+          "expected": "Demo status and role are visible."
+        },
+        {
+          "id": "s2",
+          "action": "Inspect role-specific options.",
+          "expected": "Visible options match the documented scope; a preview does not confer permissions."
+        },
+        {
+          "id": "s3",
+          "action": "Identify the manual human-support path where available.",
+          "expected": "Optional AI is not required to request human support."
+        }
+      ],
+      "cleanup": "End the synthetic session or close the preview."
+    },
+    {
+      "id": "referral-observation",
+      "revision": "1",
+      "title": "Observe a simulated referral",
+      "feature": "referral",
+      "candidate": "Authorized integrated synthetic referral fixture",
+      "prerequisites": "Separate fictional participant/worker/receiver accounts and a permitted simulated service. Do not use real recipients.",
+      "sources": [
+        "D1",
+        "D7"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "action": "Review referral preview with the authorized role.",
+          "expected": "Scope and recipient are visible."
+        },
+        {
+          "id": "s2",
+          "action": "Complete the supplied consented fixture.",
+          "expected": "Only the approved synthetic package is sent to the simulator."
+        },
+        {
+          "id": "s3",
+          "action": "Observe receiving-role outcome.",
+          "expected": "Receipt status and partial acceptance are distinguished."
+        }
+      ],
+      "cleanup": "Use the fixture owner's documented reset procedure."
+    },
+    {
+      "id": "ai-review",
+      "revision": "1",
+      "title": "AI proposal and manual continuity",
+      "feature": "ai",
+      "candidate": "Authorized scoped worker summary candidate",
+      "prerequisites": "Fictional assigned-worker session; enabled and authorized summary function, or mark blocked.",
+      "sources": [
+        "D4",
+        "D10"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "action": "Review assigned context and opt into preparation.",
+          "expected": "Optional action is scoped to the current session."
+        },
+        {
+          "id": "s2",
+          "action": "Inspect the proposal or unavailable message.",
+          "expected": "Draft is not a committed referral or decision."
+        },
+        {
+          "id": "s3",
+          "action": "Review or decline and proceed with manual work.",
+          "expected": "Human-owned service remains available."
+        }
+      ],
+      "cleanup": "Discard the synthetic draft and end the test session."
+    },
+    {
+      "id": "training",
+      "revision": "1",
+      "title": "Training and replay orientation",
+      "feature": "training",
+      "candidate": "Authorized isolated training fixture",
+      "prerequisites": "Approved trainer role and fictional fixture; no operational data.",
+      "sources": [
+        "D6",
+        "D7"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "action": "Open training workspace and select approved fixture.",
+          "expected": "Training context is explicit."
+        },
+        {
+          "id": "s2",
+          "action": "Observe scenario terminal state.",
+          "expected": "Recording or result identifies the fixture."
+        },
+        {
+          "id": "s3",
+          "action": "Review permitted replay evidence if available.",
+          "expected": "Replay result is scoped; it does not establish clinical readiness."
+        }
+      ],
+      "cleanup": "Follow training fixture cleanup; do not affect operational records."
+    },
+    {
+      "id": "plan-observation",
+      "revision": "1",
+      "title": "Observe scoped plan sharing",
+      "feature": "plan",
+      "candidate": "Authorized synthetic plan fixture",
+      "prerequisites": "Separate fictional participant identities and a supplied plan-sharing fixture.",
+      "sources": [
+        "D1",
+        "D7"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "action": "Review the attributed synthetic plan.",
+          "expected": "Field authorship and sharing scope are visible."
+        },
+        {
+          "id": "s2",
+          "action": "Observe the authorized share using the supplied fixture.",
+          "expected": "Only the intended fictional recipient receives the selected scope."
+        },
+        {
+          "id": "s3",
+          "action": "Observe the fixture\u2019s revocation outcome.",
+          "expected": "The subsequent view reflects the current sharing scope."
+        }
+      ],
+      "cleanup": "Follow the supplied synthetic fixture reset procedure."
+    },
+    {
+      "id": "review-observation",
+      "revision": "1",
+      "title": "Observe governance attribution",
+      "feature": "review",
+      "candidate": "Authorized synthetic governance review fixture",
+      "prerequisites": "A distinct review account and a fictional scoped evidence record.",
+      "sources": [
+        "D3",
+        "D6",
+        "D11"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "action": "Open the scoped review record.",
+          "expected": "The decision purpose and evidence are visible."
+        },
+        {
+          "id": "s2",
+          "action": "Inspect the supplied review outcome.",
+          "expected": "Decision scope and actor attribution are retained."
+        },
+        {
+          "id": "s3",
+          "action": "Compare the review with the release status.",
+          "expected": "A scoped review does not itself activate unrelated functionality."
+        }
+      ],
+      "cleanup": "Close the review; retain only non-sensitive observations."
+    }
+  ]
+}

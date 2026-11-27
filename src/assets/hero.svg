@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" fill="none" role="img" aria-label="Connected participants, human support and system controls">
+ <rect x="12" y="12" width="396" height="296" rx="30" fill="#0b5360"/>
+ <path d="M210 53v212M79 158h262" stroke="#63c9c8" stroke-opacity=".32" stroke-width="2" stroke-dasharray="4 8"/>
+ <circle cx="210" cy="158" r="78" stroke="#78d9d4" stroke-opacity=".4" stroke-width="2"/>
+ <circle cx="210" cy="158" r="48" fill="#087e87"/>
+ <path d="M188 158h13l7-18 9 36 7-18h9" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke="#c9fbf6" stroke-width="2.5"><rect x="37" y="123" width="84" height="70" rx="14" fill="#166977"/><circle cx="79" cy="145" r="9"/><path d="M63 176c1-20 31-20 32 0"/><rect x="299" y="123" width="84" height="70" rx="14" fill="#166977"/><path d="M324 157l12 11 21-25"/><rect x="168" y="31" width="84" height="56" rx="12" fill="#166977"/><path d="M188 59h44M198 49v20M222 49v20"/><rect x="168" y="229" width="84" height="56" rx="12" fill="#166977"/><path d="M197 246h26v21h-26zM202 246v-4a8 8 0 0116 0v4"/></g>
+ <g stroke="#93eee4" stroke-width="3" stroke-linecap="round"><path d="M121 158h40M259 158h40M210 87v23M210 206v23"/></g>
+</svg>

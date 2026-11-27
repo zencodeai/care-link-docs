@@ -1,0 +1,32 @@
+---
+title: "Role-scoped AI service model"
+description: "Assistance is designed around the actor’s task, rather than an unrestricted assistant."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Assistance is designed around the actor’s task, rather than an unrestricted assistant.
+
+## Technical explanation
+
+Participant and caregiver concepts emphasize expressing needs and navigating information; workers prepare summaries and compare sourced options. Human service actors retain decisions and approvals.
+
+Current task-generating scope is the opt-in worker summary, whereas role-scoped knowledge lookup supports the broader permitted roles. The source decision explicitly excludes generalized autonomous referral or clinical generation.
+
+An optional draft can be rejected without stopping manual service.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+The actor-assistance design is broader than current realized and qualified functions.
+
+Project sources: [D52 — Actor assistance requirements](/care-link-docs/references/#source-d52); [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10).
+
+## Related technical reference
+
+- [AI task preparation](/care-link-docs/architecture/flows/ai-preparation/)
+- [Roles and features](/care-link-docs/features/)

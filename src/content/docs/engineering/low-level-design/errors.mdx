@@ -1,0 +1,26 @@
+---
+title: "Error and uncertainty model"
+description: "Errors are typed outcomes with different authority and service consequences."
+---
+**Design reference • candidate evidence separate**
+
+Errors are typed outcomes with different authority and service consequences.
+
+## Technical explanation
+
+Malformed input differs from unavailable authority, denied scope, stale revision, unavailable dependency and uncertain external observation. An accepted command is distinct from its eventual observed effect.
+
+UI status should not convert transport loss into resolution. A timed-out request can leave an unknown service observation or resource state.
+
+Human review, reconciliation and manual continuity preserve meaningful distinctions rather than fabricating a successful completion.
+
+## Boundary and evidence
+
+Exact error contracts are versioned in the LLD; no workaround for denied operations is implied.
+
+Project sources: [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19); [D22 — Actor UI and state LLD](/care-link-docs/references/#source-d22); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29).
+
+## Related technical reference
+
+- [Simulated referral and receipt](/care-link-docs/architecture/flows/referral/)
+- [Interface contracts and operation catalogue](/care-link-docs/engineering/low-level-design/interfaces/)

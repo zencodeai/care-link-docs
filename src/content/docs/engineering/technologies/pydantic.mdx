@@ -1,0 +1,33 @@
+---
+title: "Pydantic"
+description: "A Python library for typed data validation and serialization."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Source binding • Pydantic 2.14.3**
+
+A Python library for typed data validation and serialization.
+
+## Selection, placement and operation
+
+Typed domain and adapter models help ensure the representation of incoming and outgoing data is explicit. Runtime validation complements generated schema and TypeScript bindings.
+
+Schema validity is a structural property; current actor, resource and purpose still need deterministic authoritative evaluation. A validated proposal is not authorization.
+
+The reviewed Python lock pins Pydantic 2.14.3. Cross-language contract and source tests establish the scope of observed behavior.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-pydantic" client:visible />
+
+## Boundary and evidence
+
+Type coercion, validation and serialization must not be confused with trusted business meaning.
+
+Project sources: [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19); [D38 — Locked Python dependencies](/care-link-docs/references/#source-d38); [D56 — Cross-language contract implementation](/care-link-docs/references/#source-d56); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31).
+- [Official documentation](https://docs.pydantic.dev/latest/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Interface contracts and operation catalogue](/care-link-docs/engineering/low-level-design/interfaces/)
+- [Structured output validation](/care-link-docs/ai-agents/security/output-validation/)

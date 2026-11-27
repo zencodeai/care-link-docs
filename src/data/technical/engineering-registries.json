@@ -1,0 +1,4064 @@
+{
+  "operations": [
+    {
+      "id": "login_start",
+      "owner": "identity",
+      "producer": "edge",
+      "consumer": "identity",
+      "request": "LoginStart",
+      "response": "LoginIntent",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "login_callback",
+      "owner": "identity",
+      "producer": "edge",
+      "consumer": "identity",
+      "request": "LoginCallback",
+      "response": "BrowserSession",
+      "kind": "Query",
+      "purpose": "support"
+    },
+    {
+      "id": "browser_session",
+      "owner": "identity",
+      "producer": "edge",
+      "consumer": "identity",
+      "request": null,
+      "response": "BrowserSession",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "logout",
+      "owner": "identity",
+      "producer": "edge",
+      "consumer": "identity",
+      "request": "Empty",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "stepup_start",
+      "owner": "identity",
+      "producer": "edge",
+      "consumer": "identity",
+      "request": "StepUpStart",
+      "response": "Ceremony",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "stepup_confirm",
+      "owner": "identity",
+      "producer": "edge",
+      "consumer": "identity",
+      "request": "CeremonyConfirm",
+      "response": "Ceremony",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "continuation_rotate",
+      "owner": "continuation",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ContinuationRotate",
+      "response": "ContinuationIssued",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "continuation_recover",
+      "owner": "continuation",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ContinuationRecover",
+      "response": "ContinuationIssued",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "operation_status",
+      "owner": "durable",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "OperationStatus",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_create",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "SessionCreate",
+      "response": "SessionView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_read",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "SessionView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_disclosure",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "DisclosureAck",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_turns",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "TurnSubmit",
+      "response": "AssessmentView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_assertions",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "AssertionCreate",
+      "response": "AssertionView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_choices",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ChoiceCommand",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_human_request",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "HumanRequest",
+      "response": "QueueView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_end",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ReasonCommand",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "session_events",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "EventView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "messages_read",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "PageQuery",
+      "response": "MessagePage",
+      "kind": "Query",
+      "purpose": "support"
+    },
+    {
+      "id": "message_send",
+      "owner": "session",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "MessageSubmit",
+      "response": "MessageView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "queue_list",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "PageQuery",
+      "response": "QueuePage",
+      "kind": "Query",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "workforce_reserve",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "AssignmentCommand",
+      "response": "AssignmentView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "workforce_accept",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "AssignmentView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "workforce_prepare_transfer",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "TransferPreparation",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "workforce_confirm_transfer",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "TransferConfirm",
+      "response": "SessionView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "workforce_transfer_failed",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ReasonCommand",
+      "response": "QueueView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "workforce_observe",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ObserveCommand",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "workforce_takeover",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "AssignmentCommand",
+      "response": "SessionView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "plan_create",
+      "owner": "plan",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "PlanCreate",
+      "response": "PlanView",
+      "kind": "Command",
+      "purpose": "plan"
+    },
+    {
+      "id": "plan_read",
+      "owner": "plan",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "PlanView",
+      "kind": "Command",
+      "purpose": "plan"
+    },
+    {
+      "id": "plan_field_append",
+      "owner": "plan",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "PlanFieldCreate",
+      "response": "PlanView",
+      "kind": "Command",
+      "purpose": "plan"
+    },
+    {
+      "id": "plan_retire",
+      "owner": "plan",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "PlanView",
+      "kind": "Command",
+      "purpose": "plan"
+    },
+    {
+      "id": "consent_grant",
+      "owner": "consent",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ConsentGrant",
+      "response": "ConsentView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "consent_read",
+      "owner": "consent",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "ConsentView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "consent_revoke",
+      "owner": "consent",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "directory_search",
+      "owner": "directory",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "DirectoryQuery",
+      "response": "DirectoryPage",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "directory_read",
+      "owner": "directory",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "DirectoryView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "directory_ingest",
+      "owner": "directory",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "DirectoryIngest",
+      "response": "DirectoryView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "directory_suspend",
+      "owner": "directory",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ReasonCommand",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "referral_draft",
+      "owner": "referral",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ReferralDraftCreate",
+      "response": "ReferralView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "referral_read",
+      "owner": "referral",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "ReferralView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "referral_review",
+      "owner": "referral",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ReviewCommand",
+      "response": "ReviewView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "referral_dispatch",
+      "owner": "referral",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "DispatchRequest",
+      "response": "DispatchView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "dispatch_read",
+      "owner": "referral",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "DispatchView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "receipt_read",
+      "owner": "referral",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "ReceiptView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "dispatch_reconcile",
+      "owner": "referral",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "DispatchView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "receiver_decide",
+      "owner": "simulator",
+      "producer": "edge",
+      "consumer": "simulator",
+      "request": "ReceiverDecision",
+      "response": "ReceiptView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "receiver_package",
+      "owner": "simulator",
+      "producer": "edge",
+      "consumer": "simulator",
+      "request": null,
+      "response": "ReferralPayload",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "followup_create",
+      "owner": "follow_up",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "FollowUpCreate",
+      "response": "FollowUpView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "followup_read",
+      "owner": "follow_up",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "FollowUpView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "followup_cancel",
+      "owner": "follow_up",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "FollowUpView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "outcome_append",
+      "owner": "outcome",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "OutcomeCreate",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "task_create",
+      "owner": "tasks",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "TaskCreate",
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "task_read",
+      "owner": "tasks",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "task_cancel",
+      "owner": "tasks",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "task_revise",
+      "owner": "tasks",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "TaskCreate",
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "draft_read",
+      "owner": "tasks",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "DraftView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "draft_review",
+      "owner": "tasks",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ReviewCommand",
+      "response": "ReviewView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "artifact_register",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ArtifactRegister",
+      "response": "ArtifactView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "artifact_review",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ArtifactReview",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "activation_create",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ActivationCreate",
+      "response": "ActivationView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "control_change",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ControlChange",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "hold_create",
+      "owner": "lifecycle",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "HoldCommand",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "exception_create",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ExceptionCreate",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "incident_create",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "IncidentCreate",
+      "response": "IncidentView",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "rights_create",
+      "owner": "rights",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RightsCreate",
+      "response": "RightsView",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "activation_read",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "ActivationView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "activation_commit",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "ActivationView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "hold_release",
+      "owner": "lifecycle",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RevisionCommand",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "incident_read",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "IncidentView",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "rights_read",
+      "owner": "rights",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "RightsView",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "export_download",
+      "owner": "rights",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "ExportView",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "audit_query",
+      "owner": "audit",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "AuditQuery",
+      "response": "AuditPage",
+      "kind": "Command",
+      "purpose": "audit"
+    },
+    {
+      "id": "metrics_query",
+      "owner": "quality",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "MetricsQuery",
+      "response": "MetricsView",
+      "kind": "Command",
+      "purpose": "audit"
+    },
+    {
+      "id": "scenario_create",
+      "owner": "simulator",
+      "producer": "edge",
+      "consumer": "simulator",
+      "request": "ScenarioCreate",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "training"
+    },
+    {
+      "id": "replay_create",
+      "owner": "quality",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ReplayCreate",
+      "response": "EvaluationView",
+      "kind": "Command",
+      "purpose": "training"
+    },
+    {
+      "id": "help_create",
+      "owner": "help",
+      "producer": "edge",
+      "consumer": "help",
+      "request": "HelpCreate",
+      "response": "HelpView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "help_status",
+      "owner": "help",
+      "producer": "edge",
+      "consumer": "help",
+      "request": null,
+      "response": "HelpView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "help_accept",
+      "owner": "help",
+      "producer": "edge",
+      "consumer": "help",
+      "request": "RevisionCommand",
+      "response": "HelpView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "help_cancel",
+      "owner": "help",
+      "producer": "edge",
+      "consumer": "help",
+      "request": "RevisionCommand",
+      "response": "HelpView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "help_reconcile",
+      "owner": "help",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "HelpReconcile",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "signal_ingest",
+      "owner": "identity",
+      "producer": "identity_provider",
+      "consumer": "identity",
+      "request": "Signal",
+      "response": "SignalAck",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "step_lease",
+      "owner": "tasks",
+      "producer": "runtime",
+      "consumer": "core",
+      "request": "LeaseCommand",
+      "response": "LeaseView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "step_renew",
+      "owner": "tasks",
+      "producer": "runtime",
+      "consumer": "core",
+      "request": "LeaseCommand",
+      "response": "LeaseView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "proposal_submit",
+      "owner": "tasks",
+      "producer": "runtime",
+      "consumer": "core",
+      "request": "Proposal",
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "tool_invoke",
+      "owner": "tasks",
+      "producer": "runtime",
+      "consumer": "core",
+      "request": "ToolInvoke",
+      "response": "Observation",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "inference_request",
+      "owner": "tasks",
+      "producer": "runtime",
+      "consumer": "core",
+      "request": "RuntimeInferenceRequest",
+      "response": "InferenceResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "inference_execute",
+      "owner": "inference",
+      "producer": "core",
+      "consumer": "inference",
+      "request": "InferenceRequest",
+      "response": "InferenceResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "policy_evaluate",
+      "owner": "policy",
+      "producer": "core",
+      "consumer": "policy",
+      "request": "PolicyInput",
+      "response": "PolicyDecision",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "activation_ack",
+      "owner": "control",
+      "producer": "enforcer",
+      "consumer": "control",
+      "request": "ActivationAck",
+      "response": "ActivationView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "simulator_send",
+      "owner": "simulator",
+      "producer": "core",
+      "consumer": "simulator",
+      "request": "SimulatorSend",
+      "response": "ReceiptView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "journal_append",
+      "owner": "recovery",
+      "producer": "control",
+      "consumer": "recovery-control",
+      "request": "JournalAppend",
+      "response": "JournalHead",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "help_authorize",
+      "owner": "identity",
+      "producer": "help",
+      "consumer": "identity",
+      "request": "HelpAuthorityRequest",
+      "response": "FreshHelpAuthority",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "journal_head",
+      "owner": "recovery",
+      "producer": "data",
+      "consumer": "recovery-control",
+      "request": null,
+      "response": "JournalHead",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "backup_capture",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": "Empty",
+      "response": "BackupView",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "backup_read",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": null,
+      "response": "BackupView",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "restore_create",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": "RestoreCreate",
+      "response": "RestoreView",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "restore_read",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": null,
+      "response": "RestoreView",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "restore_validate",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": "RevisionCommand",
+      "response": "RestoreView",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "promotion_propose",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": "PromotionPropose",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "promotion_approve",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": "PromotionApprove",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "promotion_execute",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": "PromotionExecute",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "health_read",
+      "owner": "operations",
+      "producer": "edge",
+      "consumer": "telemetry",
+      "request": null,
+      "response": "HealthView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "static_manifest",
+      "owner": "static",
+      "producer": "browser",
+      "consumer": "static",
+      "request": null,
+      "response": "StaticManifest",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "authority_metadata",
+      "owner": "authorization",
+      "producer": "core",
+      "consumer": "data",
+      "request": "MetadataRequest",
+      "response": "MetadataResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_continuation_rotate",
+      "owner": "data.continuation",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_continuation_rotate",
+      "response": "ContinuationIssued",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_continuation_recover",
+      "owner": "data.continuation",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_continuation_recover",
+      "response": "ContinuationIssued",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_operation_status",
+      "owner": "data.durable",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_operation_status",
+      "response": "OperationStatus",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_create",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_create",
+      "response": "SessionView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_read",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_read",
+      "response": "SessionView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_disclosure",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_disclosure",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_turns",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_turns",
+      "response": "AssessmentView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_assertions",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_assertions",
+      "response": "AssertionView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_choices",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_choices",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_human_request",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_human_request",
+      "response": "QueueView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_end",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_end",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_session_events",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_session_events",
+      "response": "EventView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_messages_read",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_messages_read",
+      "response": "MessagePage",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_message_send",
+      "owner": "data.session",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_message_send",
+      "response": "MessageView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_queue_list",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_queue_list",
+      "response": "QueuePage",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_workforce_reserve",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_workforce_reserve",
+      "response": "AssignmentView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_workforce_accept",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_workforce_accept",
+      "response": "AssignmentView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_workforce_prepare_transfer",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_workforce_prepare_transfer",
+      "response": "AssignmentView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_workforce_confirm_transfer",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_workforce_confirm_transfer",
+      "response": "SessionView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_workforce_transfer_failed",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_workforce_transfer_failed",
+      "response": "QueueView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_workforce_observe",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_workforce_observe",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_workforce_takeover",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_workforce_takeover",
+      "response": "SessionView",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_plan_create",
+      "owner": "data.plan",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_plan_create",
+      "response": "PlanView",
+      "kind": "Command",
+      "purpose": "plan"
+    },
+    {
+      "id": "data_plan_read",
+      "owner": "data.plan",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_plan_read",
+      "response": "PlanView",
+      "kind": "Command",
+      "purpose": "plan"
+    },
+    {
+      "id": "data_plan_field_append",
+      "owner": "data.plan",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_plan_field_append",
+      "response": "PlanView",
+      "kind": "Command",
+      "purpose": "plan"
+    },
+    {
+      "id": "data_plan_retire",
+      "owner": "data.plan",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_plan_retire",
+      "response": "PlanView",
+      "kind": "Command",
+      "purpose": "plan"
+    },
+    {
+      "id": "data_consent_grant",
+      "owner": "data.consent",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_consent_grant",
+      "response": "ConsentView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_consent_read",
+      "owner": "data.consent",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_consent_read",
+      "response": "ConsentView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_consent_revoke",
+      "owner": "data.consent",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_consent_revoke",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_directory_search",
+      "owner": "data.directory",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_directory_search",
+      "response": "DirectoryPage",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_directory_read",
+      "owner": "data.directory",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_directory_read",
+      "response": "DirectoryView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_directory_ingest",
+      "owner": "data.directory",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_directory_ingest",
+      "response": "DirectoryView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "data_directory_suspend",
+      "owner": "data.directory",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_directory_suspend",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "data_referral_draft",
+      "owner": "data.referral",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_referral_draft",
+      "response": "ReferralView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "data_referral_read",
+      "owner": "data.referral",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_referral_read",
+      "response": "ReferralView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "data_referral_review",
+      "owner": "data.referral",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_referral_review",
+      "response": "ReviewView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "data_referral_dispatch",
+      "owner": "data.referral",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_referral_dispatch",
+      "response": "DispatchView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "data_dispatch_read",
+      "owner": "data.referral",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_dispatch_read",
+      "response": "DispatchView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "data_receipt_read",
+      "owner": "data.referral",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_receipt_read",
+      "response": "ReceiptView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "data_dispatch_reconcile",
+      "owner": "data.referral",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_dispatch_reconcile",
+      "response": "DispatchView",
+      "kind": "Command",
+      "purpose": "referral"
+    },
+    {
+      "id": "data_followup_create",
+      "owner": "data.follow_up",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_followup_create",
+      "response": "FollowUpView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "data_followup_read",
+      "owner": "data.follow_up",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_followup_read",
+      "response": "FollowUpView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "data_followup_cancel",
+      "owner": "data.follow_up",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_followup_cancel",
+      "response": "FollowUpView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "data_outcome_append",
+      "owner": "data.outcome",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_outcome_append",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_task_create",
+      "owner": "data.tasks",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_task_create",
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_task_read",
+      "owner": "data.tasks",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_task_read",
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_task_cancel",
+      "owner": "data.tasks",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_task_cancel",
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_task_revise",
+      "owner": "data.tasks",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_task_revise",
+      "response": "TaskView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_draft_read",
+      "owner": "data.tasks",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_draft_read",
+      "response": "DraftView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_draft_review",
+      "owner": "data.tasks",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_draft_review",
+      "response": "ReviewView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_artifact_register",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_artifact_register",
+      "response": "ArtifactView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "data_artifact_review",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_artifact_review",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "data_activation_create",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_activation_create",
+      "response": "ActivationView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "data_control_change",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_control_change",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "service_operations"
+    },
+    {
+      "id": "data_hold_create",
+      "owner": "data.lifecycle",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_hold_create",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "data_exception_create",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_exception_create",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "data_incident_create",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_incident_create",
+      "response": "IncidentView",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "data_rights_create",
+      "owner": "data.rights",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_rights_create",
+      "response": "RightsView",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "data_activation_read",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_activation_read",
+      "response": "ActivationView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "data_activation_commit",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_activation_commit",
+      "response": "ActivationView",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "data_hold_release",
+      "owner": "data.lifecycle",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_hold_release",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "data_incident_read",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_incident_read",
+      "response": "IncidentView",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "data_rights_read",
+      "owner": "data.rights",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_rights_read",
+      "response": "RightsView",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "data_export_download",
+      "owner": "data.rights",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_export_download",
+      "response": "ExportView",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "data_audit_query",
+      "owner": "data.audit",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_audit_query",
+      "response": "AuditPage",
+      "kind": "Command",
+      "purpose": "audit"
+    },
+    {
+      "id": "data_metrics_query",
+      "owner": "data.quality",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_metrics_query",
+      "response": "MetricsView",
+      "kind": "Command",
+      "purpose": "audit"
+    },
+    {
+      "id": "data_replay_create",
+      "owner": "data.quality",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_replay_create",
+      "response": "EvaluationView",
+      "kind": "Command",
+      "purpose": "training"
+    },
+    {
+      "id": "post_crisis_record",
+      "owner": "follow_up",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "PostCrisisRecord",
+      "response": "PostCrisisView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "receiver_inbox",
+      "owner": "simulator",
+      "producer": "edge",
+      "consumer": "simulator",
+      "request": "ReceiverPackageQuery",
+      "response": "ReceiverPackagePage",
+      "kind": "Query",
+      "purpose": "referral"
+    },
+    {
+      "id": "scoped_access_grant",
+      "owner": "access",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ScopeGrantCreate",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "identity_link_request",
+      "owner": "access",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "RightsCreate",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "job_execute",
+      "owner": "job_domain_owner",
+      "producer": "jobs",
+      "consumer": "core",
+      "request": "DueJob",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "promotion_read",
+      "owner": "recovery",
+      "producer": "edge",
+      "consumer": "recovery-control",
+      "request": null,
+      "response": "PromotionView",
+      "kind": "Command",
+      "purpose": "recovery"
+    },
+    {
+      "id": "participant_inbox",
+      "owner": "follow_up",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "InboxQuery",
+      "response": "InboxPage",
+      "kind": "Query",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "outcomes_read",
+      "owner": "outcome",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "PageQuery",
+      "response": "OutcomePage",
+      "kind": "Query",
+      "purpose": "support"
+    },
+    {
+      "id": "scenario_stop",
+      "owner": "simulator",
+      "producer": "edge",
+      "consumer": "simulator",
+      "request": "RevisionCommand",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "training"
+    },
+    {
+      "id": "evaluation_read",
+      "owner": "quality",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "EvaluationView",
+      "kind": "Command",
+      "purpose": "training"
+    },
+    {
+      "id": "scenario_read",
+      "owner": "simulator",
+      "producer": "edge",
+      "consumer": "simulator",
+      "request": null,
+      "response": "ScenarioView",
+      "kind": "Command",
+      "purpose": "training"
+    },
+    {
+      "id": "incident_transition",
+      "owner": "control",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "IncidentTransition",
+      "response": "IncidentView",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "evidence_export",
+      "owner": "audit",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "AuditQuery",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "audit"
+    },
+    {
+      "id": "identity_revoke",
+      "owner": "control",
+      "producer": "identity",
+      "consumer": "control",
+      "request": "Signal",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "lifecycle_due",
+      "owner": "lifecycle",
+      "producer": "jobs",
+      "consumer": "core",
+      "request": "LifecycleDueRequest",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "audit_export_read",
+      "owner": "audit",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "AuditQuery",
+      "response": "AuditPage",
+      "kind": "Query",
+      "purpose": "audit"
+    },
+    {
+      "id": "static_publish",
+      "owner": "static",
+      "producer": "operator",
+      "consumer": "static",
+      "request": "StaticPublish",
+      "response": "StaticManifest",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "followup_bind_anchor",
+      "owner": "follow_up",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "FollowUpBindAnchor",
+      "response": "FollowUpView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "inbox_message_read",
+      "owner": "follow_up",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "InboxMessageView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "channel_challenge_read",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": null,
+      "response": "ChannelChallengeView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "channel_ack",
+      "owner": "workforce",
+      "producer": "edge",
+      "consumer": "core",
+      "request": "ChannelAckSubmit",
+      "response": "ChannelAckView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_post_crisis_record",
+      "owner": "data.follow_up",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_post_crisis_record",
+      "response": "PostCrisisView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "data_scoped_access_grant",
+      "owner": "data.access",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_scoped_access_grant",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "governance"
+    },
+    {
+      "id": "data_identity_link_request",
+      "owner": "data.access",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_identity_link_request",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "rights"
+    },
+    {
+      "id": "data_participant_inbox",
+      "owner": "data.follow_up",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_participant_inbox",
+      "response": "InboxPage",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "data_outcomes_read",
+      "owner": "data.outcome",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_outcomes_read",
+      "response": "OutcomePage",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_evaluation_read",
+      "owner": "data.quality",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_evaluation_read",
+      "response": "EvaluationView",
+      "kind": "Command",
+      "purpose": "training"
+    },
+    {
+      "id": "data_incident_transition",
+      "owner": "data.control",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_incident_transition",
+      "response": "IncidentView",
+      "kind": "Command",
+      "purpose": "security"
+    },
+    {
+      "id": "data_evidence_export",
+      "owner": "data.audit",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_evidence_export",
+      "response": "CommandResult",
+      "kind": "Command",
+      "purpose": "audit"
+    },
+    {
+      "id": "data_audit_export_read",
+      "owner": "data.audit",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_audit_export_read",
+      "response": "AuditPage",
+      "kind": "Command",
+      "purpose": "audit"
+    },
+    {
+      "id": "data_followup_bind_anchor",
+      "owner": "data.follow_up",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_followup_bind_anchor",
+      "response": "FollowUpView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "data_inbox_message_read",
+      "owner": "data.follow_up",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_inbox_message_read",
+      "response": "InboxMessageView",
+      "kind": "Command",
+      "purpose": "follow_up"
+    },
+    {
+      "id": "data_channel_challenge_read",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_channel_challenge_read",
+      "response": "ChannelChallengeView",
+      "kind": "Command",
+      "purpose": "support"
+    },
+    {
+      "id": "data_channel_ack",
+      "owner": "data.workforce",
+      "producer": "core",
+      "consumer": "data",
+      "request": "Gateway_channel_ack",
+      "response": "ChannelAckView",
+      "kind": "Command",
+      "purpose": "support"
+    }
+  ],
+  "records": [
+    {
+      "id": "control.guard",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 7,
+      "types": {
+        "text": 2,
+        "bigint": 4,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "control.principal_guard",
+      "database": "business",
+      "classification": "access metadata",
+      "fields": 5,
+      "types": {
+        "uuid": 1,
+        "bigint": 3,
+        "boolean": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "core.subject_guard",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 3,
+      "types": {
+        "uuid": 1,
+        "bigint": 1,
+        "text": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "core.session_guard",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 4,
+      "types": {
+        "uuid": 1,
+        "bigint": 3
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "core.persona",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 10,
+      "types": {
+        "uuid": 1,
+        "text": 4,
+        "bigint": 1,
+        "timestamptz": 3,
+        "jsonb": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "core.session",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 17,
+      "types": {
+        "uuid": 5,
+        "text": 8,
+        "bigint": 1,
+        "timestamptz": 3
+      },
+      "keyFields": 1,
+      "relationships": 2
+    },
+    {
+      "id": "core.session_acl",
+      "database": "business",
+      "classification": "access metadata",
+      "fields": 7,
+      "types": {
+        "uuid": 2,
+        "text": 1,
+        "text[]": 1,
+        "timestamptz": 2,
+        "bigint": 1
+      },
+      "keyFields": 3,
+      "relationships": 1
+    },
+    {
+      "id": "core.turn",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 13,
+      "types": {
+        "uuid": 4,
+        "text": 3,
+        "bigint": 3,
+        "timestamptz": 2,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "core.assertion",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 16,
+      "types": {
+        "uuid": 5,
+        "text": 4,
+        "bigint": 1,
+        "timestamptz": 3,
+        "jsonb": 2,
+        "boolean": 1
+      },
+      "keyFields": 1,
+      "relationships": 3
+    },
+    {
+      "id": "core.assessment",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 14,
+      "types": {
+        "uuid": 3,
+        "text": 3,
+        "bigint": 1,
+        "timestamptz": 2,
+        "jsonb": 2,
+        "bytea": 1,
+        "boolean": 1,
+        "text[]": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "core.message",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 13,
+      "types": {
+        "uuid": 4,
+        "text": 4,
+        "bigint": 2,
+        "timestamptz": 2,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "workforce.queue_entry",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 12,
+      "types": {
+        "uuid": 2,
+        "text": 4,
+        "bigint": 2,
+        "timestamptz": 4
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "workforce.assignment",
+      "database": "business",
+      "classification": "access metadata with synthetic resource link",
+      "fields": 14,
+      "types": {
+        "uuid": 4,
+        "text": 3,
+        "bigint": 2,
+        "timestamptz": 5
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "plans.plan",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 9,
+      "types": {
+        "uuid": 2,
+        "text": 3,
+        "bigint": 1,
+        "timestamptz": 3
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "plans.field",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 15,
+      "types": {
+        "uuid": 4,
+        "text": 4,
+        "bigint": 1,
+        "timestamptz": 2,
+        "jsonb": 2,
+        "boolean": 2
+      },
+      "keyFields": 1,
+      "relationships": 2
+    },
+    {
+      "id": "consent.event",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 15,
+      "types": {
+        "uuid": 7,
+        "text": 3,
+        "bytea": 1,
+        "text[]": 1,
+        "timestamptz": 2,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "consent.current_grant",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 13,
+      "types": {
+        "uuid": 4,
+        "text": 2,
+        "text[]": 1,
+        "timestamptz": 3,
+        "bytea": 1,
+        "jsonb": 1,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "knowledge.service_version",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 13,
+      "types": {
+        "uuid": 2,
+        "text": 4,
+        "bigint": 2,
+        "timestamptz": 3,
+        "jsonb": 2
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "knowledge.service_guard",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 4,
+      "types": {
+        "uuid": 1,
+        "bigint": 2,
+        "boolean": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "tasks.task",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 22,
+      "types": {
+        "uuid": 4,
+        "text": 6,
+        "bigint": 6,
+        "timestamptz": 3,
+        "jsonb": 3
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "tasks.step",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 11,
+      "types": {
+        "uuid": 3,
+        "bigint": 3,
+        "text": 3,
+        "bytea": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 2,
+      "relationships": 1
+    },
+    {
+      "id": "tasks.context_item",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 12,
+      "types": {
+        "uuid": 3,
+        "text": 3,
+        "bigint": 1,
+        "timestamptz": 2,
+        "jsonb": 1,
+        "text[]": 1,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "tasks.draft",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 12,
+      "types": {
+        "uuid": 2,
+        "text": 4,
+        "bigint": 1,
+        "timestamptz": 2,
+        "jsonb": 2,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "tasks.review",
+      "database": "business",
+      "classification": "access metadata and review provenance",
+      "fields": 10,
+      "types": {
+        "uuid": 5,
+        "text": 1,
+        "bytea": 1,
+        "jsonb": 1,
+        "bigint": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "tasks.observation",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 10,
+      "types": {
+        "uuid": 4,
+        "bigint": 2,
+        "jsonb": 2,
+        "bytea": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "tasks.inference_job",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 11,
+      "types": {
+        "uuid": 5,
+        "bigint": 1,
+        "bytea": 3,
+        "text": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "tasks.compute_slot",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 4,
+      "types": {
+        "uuid": 2,
+        "text": 1,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "referral.referral",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 19,
+      "types": {
+        "uuid": 8,
+        "text": 4,
+        "bigint": 3,
+        "timestamptz": 2,
+        "text[]": 1,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 3
+    },
+    {
+      "id": "referral.dispatch",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 13,
+      "types": {
+        "uuid": 4,
+        "text": 3,
+        "bigint": 2,
+        "timestamptz": 4
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "referral.attempt",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 8,
+      "types": {
+        "uuid": 2,
+        "bigint": 1,
+        "text": 2,
+        "timestamptz": 2,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "referral.receipt",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 8,
+      "types": {
+        "uuid": 4,
+        "bytea": 1,
+        "text": 1,
+        "text[]": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "care.post_crisis_event",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 7,
+      "types": {
+        "uuid": 4,
+        "timestamptz": 2,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "care.follow_up",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 15,
+      "types": {
+        "uuid": 7,
+        "text": 3,
+        "bigint": 1,
+        "timestamptz": 4
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "care.outcome",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 14,
+      "types": {
+        "uuid": 4,
+        "text": 4,
+        "bigint": 1,
+        "timestamptz": 3,
+        "jsonb": 1,
+        "boolean": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "control.artifact",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 8,
+      "types": {
+        "bytea": 1,
+        "uuid": 1,
+        "text": 5,
+        "jsonb": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "control.approval",
+      "database": "business",
+      "classification": "access metadata and approval",
+      "fields": 8,
+      "types": {
+        "uuid": 2,
+        "bytea": 2,
+        "text": 3,
+        "timestamptz": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "control.activation",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 12,
+      "types": {
+        "uuid": 2,
+        "text": 3,
+        "bigint": 2,
+        "timestamptz": 3,
+        "bytea": 1,
+        "text[]": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "control.enforcer_ack",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 7,
+      "types": {
+        "uuid": 2,
+        "text": 2,
+        "bytea": 1,
+        "bigint": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 2,
+      "relationships": 1
+    },
+    {
+      "id": "control.security_event",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 10,
+      "types": {
+        "uuid": 3,
+        "text": 3,
+        "bigint": 1,
+        "bytea": 1,
+        "timestamptz": 2
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "control.incident",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 14,
+      "types": {
+        "uuid": 2,
+        "text": 6,
+        "bigint": 1,
+        "timestamptz": 3,
+        "jsonb": 1,
+        "text[]": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "control.exception",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 13,
+      "types": {
+        "uuid": 2,
+        "text": 3,
+        "bigint": 2,
+        "timestamptz": 3,
+        "jsonb": 1,
+        "bytea": 2
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "durable.operation",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 14,
+      "types": {
+        "uuid": 7,
+        "text": 5,
+        "bytea": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "durable.outbox",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 10,
+      "types": {
+        "uuid": 4,
+        "text": 3,
+        "timestamptz": 2,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "durable.event",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 7,
+      "types": {
+        "uuid": 3,
+        "bigint": 2,
+        "text": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 2,
+      "relationships": 1
+    },
+    {
+      "id": "audit.head",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 4,
+      "types": {
+        "uuid": 1,
+        "bigint": 2,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "audit.event",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 15,
+      "types": {
+        "uuid": 3,
+        "bigint": 1,
+        "boolean": 1,
+        "jsonb": 2,
+        "text": 2,
+        "text[]": 1,
+        "bytea": 4,
+        "timestamptz": 1
+      },
+      "keyFields": 2,
+      "relationships": 0
+    },
+    {
+      "id": "rights.request",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 15,
+      "types": {
+        "uuid": 4,
+        "text": 4,
+        "bigint": 1,
+        "timestamptz": 5,
+        "text[]": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "lifecycle.copy",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 12,
+      "types": {
+        "uuid": 3,
+        "text": 6,
+        "timestamptz": 2,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "lifecycle.dependency",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 4,
+      "types": {
+        "uuid": 2,
+        "text": 1,
+        "boolean": 1
+      },
+      "keyFields": 3,
+      "relationships": 2
+    },
+    {
+      "id": "lifecycle.hold",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 13,
+      "types": {
+        "uuid": 3,
+        "text": 3,
+        "bigint": 1,
+        "timestamptz": 5,
+        "jsonb": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "recovery.command",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 7,
+      "types": {
+        "uuid": 2,
+        "bigint": 2,
+        "bytea": 1,
+        "text": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "recovery.backup",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 9,
+      "types": {
+        "uuid": 1,
+        "bytea": 2,
+        "timestamptz": 2,
+        "text": 3,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "recovery.target",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 9,
+      "types": {
+        "uuid": 2,
+        "bytea": 3,
+        "bigint": 3,
+        "text": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "quality.aggregate",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 7,
+      "types": {
+        "text": 2,
+        "timestamptz": 1,
+        "bigint": 2,
+        "jsonb": 1,
+        "boolean": 1
+      },
+      "keyFields": 3,
+      "relationships": 0
+    },
+    {
+      "id": "access.continuation_family",
+      "database": "business",
+      "classification": "access metadata",
+      "fields": 7,
+      "types": {
+        "uuid": 3,
+        "text": 2,
+        "bigint": 2
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "access.continuation_token",
+      "database": "business",
+      "classification": "access metadata",
+      "fields": 6,
+      "types": {
+        "uuid": 2,
+        "bigint": 1,
+        "bytea": 1,
+        "timestamptz": 2
+      },
+      "keyFields": 2,
+      "relationships": 2
+    },
+    {
+      "id": "access.scoped_grant",
+      "database": "business",
+      "classification": "access metadata",
+      "fields": 12,
+      "types": {
+        "uuid": 3,
+        "text": 2,
+        "bigint": 1,
+        "timestamptz": 4,
+        "jsonb": 1,
+        "text[]": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "identity.account",
+      "database": "identity",
+      "classification": "access metadata",
+      "fields": 5,
+      "types": {
+        "uuid": 1,
+        "text": 3,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "identity.browser_session",
+      "database": "identity",
+      "classification": "access metadata",
+      "fields": 9,
+      "types": {
+        "bytea": 3,
+        "uuid": 1,
+        "text": 2,
+        "timestamptz": 3
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "identity.login_intent",
+      "database": "identity",
+      "classification": "access metadata",
+      "fields": 12,
+      "types": {
+        "uuid": 2,
+        "bytea": 4,
+        "text": 4,
+        "timestamptz": 2
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "identity.assurance_ceremony",
+      "database": "identity",
+      "classification": "access metadata",
+      "fields": 11,
+      "types": {
+        "uuid": 3,
+        "text": 3,
+        "bytea": 1,
+        "timestamptz": 3,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "identity.signal_inbox",
+      "database": "identity",
+      "classification": "access metadata",
+      "fields": 9,
+      "types": {
+        "text": 2,
+        "uuid": 2,
+        "bigint": 1,
+        "bytea": 2,
+        "jsonb": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 2,
+      "relationships": 0
+    },
+    {
+      "id": "help.request",
+      "database": "host_help",
+      "classification": "access metadata minimal help no business content",
+      "fields": 7,
+      "types": {
+        "TEXT": 5,
+        "INTEGER": 1,
+        "BLOB": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "help.operation",
+      "database": "host_help",
+      "classification": "access metadata",
+      "fields": 5,
+      "types": {
+        "TEXT": 4,
+        "BLOB": 1
+      },
+      "keyFields": 2,
+      "relationships": 0
+    },
+    {
+      "id": "help.local_event",
+      "database": "host_help",
+      "classification": "access metadata",
+      "fields": 6,
+      "types": {
+        "INTEGER": 1,
+        "BLOB": 2,
+        "TEXT": 3
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "help.reconciliation",
+      "database": "host_help",
+      "classification": "access metadata",
+      "fields": 3,
+      "types": {
+        "TEXT": 3
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "sim.inbox",
+      "database": "simulator",
+      "classification": "synthetic package with access references",
+      "fields": 6,
+      "types": {
+        "uuid": 2,
+        "bytea": 2,
+        "text": 1,
+        "bigint": 1
+      },
+      "keyFields": 2,
+      "relationships": 0
+    },
+    {
+      "id": "sim.receipt",
+      "database": "simulator",
+      "classification": "synthetic package with access references",
+      "fields": 6,
+      "types": {
+        "uuid": 3,
+        "text": 1,
+        "text[]": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 2,
+      "relationships": 0
+    },
+    {
+      "id": "sim.scenario",
+      "database": "simulator",
+      "classification": "synthetic scenario with access references",
+      "fields": 7,
+      "types": {
+        "uuid": 2,
+        "text": 2,
+        "jsonb": 1,
+        "timestamptz": 1,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "sim.event",
+      "database": "simulator",
+      "classification": "synthetic scenario with access references",
+      "fields": 6,
+      "types": {
+        "uuid": 2,
+        "bigint": 1,
+        "text": 1,
+        "timestamptz": 1,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "care.inbox_message",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 13,
+      "types": {
+        "uuid": 7,
+        "bytea": 2,
+        "timestamptz": 3,
+        "bigint": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "workforce.channel_challenge",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 10,
+      "types": {
+        "uuid": 3,
+        "bigint": 2,
+        "bytea": 2,
+        "timestamptz": 2,
+        "text": 1
+      },
+      "keyFields": 1,
+      "relationships": 2
+    },
+    {
+      "id": "workforce.channel_ack",
+      "database": "business",
+      "classification": "access metadata",
+      "fields": 7,
+      "types": {
+        "uuid": 3,
+        "text": 1,
+        "bytea": 1,
+        "bigint": 1,
+        "timestamptz": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "workforce.channel_evidence",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 10,
+      "types": {
+        "uuid": 5,
+        "bigint": 2,
+        "timestamptz": 2,
+        "text": 1
+      },
+      "keyFields": 1,
+      "relationships": 2
+    },
+    {
+      "id": "lifecycle.tombstone",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 7,
+      "types": {
+        "uuid": 3,
+        "bigint": 2,
+        "timestamptz": 1,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 0
+    },
+    {
+      "id": "recovery.promotion",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 9,
+      "types": {
+        "uuid": 3,
+        "jsonb": 1,
+        "bytea": 1,
+        "text": 1,
+        "bigint": 1,
+        "timestamptz": 2
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "recovery.promotion_review",
+      "database": "business",
+      "classification": "access metadata and approval",
+      "fields": 8,
+      "types": {
+        "uuid": 4,
+        "bytea": 1,
+        "timestamptz": 1,
+        "text": 2
+      },
+      "keyFields": 1,
+      "relationships": 1
+    },
+    {
+      "id": "tasks.capability",
+      "database": "business",
+      "classification": "mixed synthetic and access metadata",
+      "fields": 14,
+      "types": {
+        "uuid": 2,
+        "jsonb": 3,
+        "text[]": 1,
+        "text": 2,
+        "timestamptz": 2,
+        "bigint": 3,
+        "bytea": 1
+      },
+      "keyFields": 1,
+      "relationships": 1
+    }
+  ],
+  "machines": [
+    {
+      "id": "session",
+      "states": [
+        "active",
+        "human_requested",
+        "queued",
+        "worker_assigned",
+        "handoff_pending",
+        "human_controlled",
+        "ended"
+      ],
+      "initial": "active",
+      "terminal": [
+        "ended"
+      ],
+      "transitions": [
+        {
+          "event": "human_request",
+          "source": [
+            "active"
+          ],
+          "target": "human_requested"
+        },
+        {
+          "event": "enqueue",
+          "source": [
+            "human_requested"
+          ],
+          "target": "queued"
+        },
+        {
+          "event": "accept",
+          "source": [
+            "queued",
+            "human_requested"
+          ],
+          "target": "worker_assigned"
+        },
+        {
+          "event": "prepare_transfer",
+          "source": [
+            "worker_assigned"
+          ],
+          "target": "handoff_pending"
+        },
+        {
+          "event": "confirm_transfer",
+          "source": [
+            "handoff_pending"
+          ],
+          "target": "human_controlled"
+        },
+        {
+          "event": "transfer_failed",
+          "source": [
+            "worker_assigned",
+            "handoff_pending"
+          ],
+          "target": "queued"
+        },
+        {
+          "event": "takeover_unconnected",
+          "source": [
+            "active",
+            "human_requested",
+            "queued",
+            "worker_assigned",
+            "handoff_pending",
+            "human_controlled"
+          ],
+          "target": "handoff_pending"
+        },
+        {
+          "event": "takeover_connected",
+          "source": [
+            "active",
+            "human_requested",
+            "queued",
+            "worker_assigned",
+            "handoff_pending",
+            "human_controlled"
+          ],
+          "target": "human_controlled"
+        },
+        {
+          "event": "user_end",
+          "source": [
+            "active",
+            "human_requested",
+            "queued",
+            "worker_assigned",
+            "handoff_pending",
+            "human_controlled"
+          ],
+          "target": "ended"
+        },
+        {
+          "event": "human_request",
+          "source": [
+            "human_requested"
+          ],
+          "target": "human_requested"
+        },
+        {
+          "event": "human_request",
+          "source": [
+            "queued"
+          ],
+          "target": "queued"
+        },
+        {
+          "event": "human_request",
+          "source": [
+            "worker_assigned"
+          ],
+          "target": "worker_assigned"
+        },
+        {
+          "event": "human_request",
+          "source": [
+            "handoff_pending"
+          ],
+          "target": "handoff_pending"
+        },
+        {
+          "event": "human_request",
+          "source": [
+            "human_controlled"
+          ],
+          "target": "human_controlled"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "states": [
+        "connected",
+        "reconnecting",
+        "disconnected"
+      ],
+      "initial": "connected",
+      "terminal": [],
+      "transitions": [
+        {
+          "event": "lost",
+          "source": [
+            "connected",
+            "reconnecting"
+          ],
+          "target": "disconnected"
+        },
+        {
+          "event": "retry",
+          "source": [
+            "disconnected"
+          ],
+          "target": "reconnecting"
+        },
+        {
+          "event": "reconnected",
+          "source": [
+            "reconnecting"
+          ],
+          "target": "connected"
+        }
+      ]
+    },
+    {
+      "id": "task",
+      "states": [
+        "requested",
+        "scoped",
+        "planning",
+        "awaiting_authorization",
+        "running",
+        "awaiting_observation",
+        "awaiting_human",
+        "completed",
+        "cancelled",
+        "failed"
+      ],
+      "initial": "requested",
+      "terminal": [
+        "completed",
+        "cancelled",
+        "failed"
+      ],
+      "transitions": [
+        {
+          "event": "scope",
+          "source": [
+            "requested"
+          ],
+          "target": "scoped"
+        },
+        {
+          "event": "plan",
+          "source": [
+            "scoped"
+          ],
+          "target": "planning"
+        },
+        {
+          "event": "tool_proposed",
+          "source": [
+            "planning"
+          ],
+          "target": "awaiting_authorization"
+        },
+        {
+          "event": "authorize",
+          "source": [
+            "awaiting_authorization"
+          ],
+          "target": "running"
+        },
+        {
+          "event": "observe_wait",
+          "source": [
+            "running"
+          ],
+          "target": "awaiting_observation"
+        },
+        {
+          "event": "observation",
+          "source": [
+            "awaiting_observation"
+          ],
+          "target": "planning"
+        },
+        {
+          "event": "review",
+          "source": [
+            "planning",
+            "awaiting_authorization",
+            "awaiting_observation"
+          ],
+          "target": "awaiting_human"
+        },
+        {
+          "event": "resume",
+          "source": [
+            "awaiting_human"
+          ],
+          "target": "scoped"
+        },
+        {
+          "event": "complete",
+          "source": [
+            "planning",
+            "awaiting_observation",
+            "awaiting_human"
+          ],
+          "target": "completed"
+        },
+        {
+          "event": "cancel",
+          "source": [
+            "requested",
+            "scoped",
+            "planning",
+            "awaiting_authorization",
+            "running",
+            "awaiting_observation",
+            "awaiting_human"
+          ],
+          "target": "cancelled"
+        },
+        {
+          "event": "fail",
+          "source": [
+            "requested",
+            "scoped",
+            "planning",
+            "awaiting_authorization",
+            "running",
+            "awaiting_observation",
+            "awaiting_human"
+          ],
+          "target": "failed"
+        }
+      ]
+    },
+    {
+      "id": "dispatch",
+      "states": [
+        "pending",
+        "authorized",
+        "attempted",
+        "unknown",
+        "received",
+        "partial",
+        "accepted",
+        "rejected",
+        "cancelled",
+        "reconciliation_needed"
+      ],
+      "initial": "pending",
+      "terminal": [
+        "accepted",
+        "rejected",
+        "cancelled"
+      ],
+      "transitions": [
+        {
+          "event": "authorize",
+          "source": [
+            "pending"
+          ],
+          "target": "authorized"
+        },
+        {
+          "event": "consume",
+          "source": [
+            "authorized"
+          ],
+          "target": "attempted"
+        },
+        {
+          "event": "timeout",
+          "source": [
+            "attempted"
+          ],
+          "target": "unknown"
+        },
+        {
+          "event": "receipt",
+          "source": [
+            "attempted",
+            "unknown",
+            "reconciliation_needed"
+          ],
+          "target": "received"
+        },
+        {
+          "event": "partial",
+          "source": [
+            "received"
+          ],
+          "target": "partial"
+        },
+        {
+          "event": "accept",
+          "source": [
+            "received",
+            "partial"
+          ],
+          "target": "accepted"
+        },
+        {
+          "event": "reject",
+          "source": [
+            "received",
+            "partial"
+          ],
+          "target": "rejected"
+        },
+        {
+          "event": "cancel",
+          "source": [
+            "pending",
+            "authorized"
+          ],
+          "target": "cancelled"
+        },
+        {
+          "event": "reconcile",
+          "source": [
+            "unknown",
+            "partial"
+          ],
+          "target": "reconciliation_needed"
+        },
+        {
+          "event": "not_found_retry",
+          "source": [
+            "reconciliation_needed"
+          ],
+          "target": "pending"
+        }
+      ]
+    },
+    {
+      "id": "follow_up",
+      "states": [
+        "anchor_pending",
+        "scheduled",
+        "claimed",
+        "authorized",
+        "sent",
+        "cancelled",
+        "expired",
+        "unknown",
+        "reconciliation_needed"
+      ],
+      "initial": "anchor_pending",
+      "terminal": [
+        "sent",
+        "cancelled",
+        "expired"
+      ],
+      "transitions": [
+        {
+          "event": "anchor",
+          "source": [
+            "anchor_pending"
+          ],
+          "target": "scheduled"
+        },
+        {
+          "event": "claim",
+          "source": [
+            "scheduled"
+          ],
+          "target": "claimed"
+        },
+        {
+          "event": "authorize",
+          "source": [
+            "claimed"
+          ],
+          "target": "authorized"
+        },
+        {
+          "event": "send",
+          "source": [
+            "authorized"
+          ],
+          "target": "sent"
+        },
+        {
+          "event": "timeout",
+          "source": [
+            "authorized"
+          ],
+          "target": "unknown"
+        },
+        {
+          "event": "reconcile",
+          "source": [
+            "unknown"
+          ],
+          "target": "reconciliation_needed"
+        },
+        {
+          "event": "found",
+          "source": [
+            "reconciliation_needed"
+          ],
+          "target": "sent"
+        },
+        {
+          "event": "cancel",
+          "source": [
+            "anchor_pending",
+            "scheduled",
+            "claimed"
+          ],
+          "target": "cancelled"
+        },
+        {
+          "event": "expire",
+          "source": [
+            "scheduled",
+            "claimed"
+          ],
+          "target": "expired"
+        },
+        {
+          "event": "proven_absent",
+          "source": [
+            "reconciliation_needed"
+          ],
+          "target": "scheduled"
+        },
+        {
+          "event": "absent_cancelled",
+          "source": [
+            "reconciliation_needed"
+          ],
+          "target": "cancelled"
+        },
+        {
+          "event": "absent_expired",
+          "source": [
+            "reconciliation_needed"
+          ],
+          "target": "expired"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "states": [
+        "recorded",
+        "accepted_unconnected",
+        "cancelled",
+        "reconciled"
+      ],
+      "initial": "recorded",
+      "terminal": [
+        "cancelled",
+        "reconciled"
+      ],
+      "transitions": [
+        {
+          "event": "accept",
+          "source": [
+            "recorded"
+          ],
+          "target": "accepted_unconnected"
+        },
+        {
+          "event": "cancel",
+          "source": [
+            "recorded",
+            "accepted_unconnected"
+          ],
+          "target": "cancelled"
+        },
+        {
+          "event": "reconcile",
+          "source": [
+            "recorded",
+            "accepted_unconnected"
+          ],
+          "target": "reconciled"
+        }
+      ]
+    },
+    {
+      "id": "activation",
+      "states": [
+        "proposed",
+        "staged",
+        "ready",
+        "active",
+        "rejected",
+        "superseded"
+      ],
+      "initial": "proposed",
+      "terminal": [
+        "rejected",
+        "superseded"
+      ],
+      "transitions": [
+        {
+          "event": "stage",
+          "source": [
+            "proposed"
+          ],
+          "target": "staged"
+        },
+        {
+          "event": "acks",
+          "source": [
+            "staged"
+          ],
+          "target": "ready"
+        },
+        {
+          "event": "commit",
+          "source": [
+            "ready"
+          ],
+          "target": "active"
+        },
+        {
+          "event": "restrict_commit",
+          "source": [
+            "staged"
+          ],
+          "target": "active"
+        },
+        {
+          "event": "reject",
+          "source": [
+            "proposed",
+            "staged",
+            "ready"
+          ],
+          "target": "rejected"
+        },
+        {
+          "event": "supersede",
+          "source": [
+            "active"
+          ],
+          "target": "superseded"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "states": [
+        "requested",
+        "eligible",
+        "held",
+        "active_purged",
+        "backup_pending",
+        "completed",
+        "completed_with_exceptions",
+        "reconciliation_needed",
+        "failed"
+      ],
+      "initial": "requested",
+      "terminal": [
+        "completed",
+        "completed_with_exceptions"
+      ],
+      "transitions": [
+        {
+          "event": "eligible",
+          "source": [
+            "requested",
+            "held"
+          ],
+          "target": "eligible"
+        },
+        {
+          "event": "hold",
+          "source": [
+            "requested",
+            "eligible"
+          ],
+          "target": "held"
+        },
+        {
+          "event": "purge",
+          "source": [
+            "eligible"
+          ],
+          "target": "active_purged"
+        },
+        {
+          "event": "backup_wait",
+          "source": [
+            "active_purged"
+          ],
+          "target": "backup_pending"
+        },
+        {
+          "event": "complete",
+          "source": [
+            "backup_pending"
+          ],
+          "target": "completed"
+        },
+        {
+          "event": "exceptions",
+          "source": [
+            "backup_pending",
+            "held"
+          ],
+          "target": "completed_with_exceptions"
+        },
+        {
+          "event": "uncertain",
+          "source": [
+            "requested",
+            "eligible",
+            "active_purged",
+            "backup_pending"
+          ],
+          "target": "reconciliation_needed"
+        },
+        {
+          "event": "retry",
+          "source": [
+            "failed",
+            "reconciliation_needed"
+          ],
+          "target": "requested"
+        },
+        {
+          "event": "fail",
+          "source": [
+            "requested",
+            "eligible",
+            "held",
+            "active_purged",
+            "backup_pending",
+            "reconciliation_needed"
+          ],
+          "target": "failed"
+        },
+        {
+          "event": "export_materialized",
+          "source": [
+            "eligible"
+          ],
+          "target": "completed"
+        },
+        {
+          "event": "no_backup_remaining",
+          "source": [
+            "active_purged"
+          ],
+          "target": "completed"
+        }
+      ]
+    },
+    {
+      "id": "restore",
+      "states": [
+        "requested",
+        "restoring",
+        "quarantined",
+        "reconciling",
+        "validated",
+        "promotion_pending",
+        "fenced",
+        "serving",
+        "failed"
+      ],
+      "initial": "requested",
+      "terminal": [
+        "serving",
+        "failed"
+      ],
+      "transitions": [
+        {
+          "event": "restore",
+          "source": [
+            "requested"
+          ],
+          "target": "restoring"
+        },
+        {
+          "event": "copied",
+          "source": [
+            "restoring"
+          ],
+          "target": "quarantined"
+        },
+        {
+          "event": "reconcile",
+          "source": [
+            "quarantined"
+          ],
+          "target": "reconciling"
+        },
+        {
+          "event": "validate",
+          "source": [
+            "reconciling"
+          ],
+          "target": "validated"
+        },
+        {
+          "event": "propose",
+          "source": [
+            "validated"
+          ],
+          "target": "promotion_pending"
+        },
+        {
+          "event": "fence",
+          "source": [
+            "promotion_pending"
+          ],
+          "target": "fenced"
+        },
+        {
+          "event": "serve",
+          "source": [
+            "fenced"
+          ],
+          "target": "serving"
+        },
+        {
+          "event": "changed",
+          "source": [
+            "validated",
+            "promotion_pending",
+            "fenced"
+          ],
+          "target": "quarantined"
+        },
+        {
+          "event": "fail",
+          "source": [
+            "requested",
+            "restoring",
+            "quarantined",
+            "reconciling",
+            "validated",
+            "promotion_pending",
+            "fenced"
+          ],
+          "target": "failed"
+        }
+      ]
+    },
+    {
+      "id": "compute",
+      "states": [
+        "queued",
+        "running",
+        "compute_unknown",
+        "completed",
+        "cancelled_verified",
+        "quarantined"
+      ],
+      "initial": "queued",
+      "terminal": [
+        "completed",
+        "cancelled_verified"
+      ],
+      "transitions": [
+        {
+          "event": "start",
+          "source": [
+            "queued"
+          ],
+          "target": "running"
+        },
+        {
+          "event": "complete",
+          "source": [
+            "running",
+            "compute_unknown"
+          ],
+          "target": "completed"
+        },
+        {
+          "event": "timeout",
+          "source": [
+            "running"
+          ],
+          "target": "compute_unknown"
+        },
+        {
+          "event": "cancel_verified",
+          "source": [
+            "running",
+            "compute_unknown"
+          ],
+          "target": "cancelled_verified"
+        },
+        {
+          "event": "quarantine",
+          "source": [
+            "running",
+            "compute_unknown"
+          ],
+          "target": "quarantined"
+        },
+        {
+          "event": "recovered",
+          "source": [
+            "quarantined"
+          ],
+          "target": "cancelled_verified"
+        }
+      ]
+    }
+  ]
+}

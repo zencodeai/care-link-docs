@@ -1,0 +1,32 @@
+---
+title: "Local inference integration"
+description: "Inference mediates a bounded function request to the local model provider."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Inference mediates a bounded function request to the local model provider.
+
+## Technical explanation
+
+The inference gateway binds admitted model identity, function, context and output constraints to its request. LM Studio is a host-side provider accessed through a separate bridge.
+
+Provider compatibility includes actual artifact/template/tokenizer identity and observable result behavior. In the scoped summary profile the output is compact evidence selection, reconstructed and validated deterministically.
+
+A provider timeout does not prove compute cancellation; occupied work remains an operational concern.
+
+## Visual reference
+
+<DiagramViewer diagramId="ai" client:visible />
+
+## Boundary and evidence
+
+No remote fallback, arbitrary model mutation or permission from generated output.
+
+Project sources: [D5 — Current inference model decision, 20 November](/care-link-docs/references/#source-d5); [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D44 — Inference implementation overview](/care-link-docs/references/#source-d44); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10).
+
+## Related technical reference
+
+- [Bounded inference](/care-link-docs/architecture/flows/inference/)
+- [LM Studio](/care-link-docs/engineering/technologies/lm-studio/)

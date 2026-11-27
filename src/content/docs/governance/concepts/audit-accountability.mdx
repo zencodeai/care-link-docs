@@ -1,0 +1,32 @@
+---
+title: "Audit and accountability"
+description: "Audit records the relationship between actor, decision, effect and observed outcome."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Audit records the relationship between actor, decision, effect and observed outcome.
+
+## Technical explanation
+
+Canonical audit is coupled to accepted durable business/control transitions; a result must not claim an effect that has not been recorded.
+
+Structured metadata and scoped references support evidence without copying all input content. Reviewer access is purpose-limited; operational observation is distinct from business-state authority.
+
+Reliable work intent and external receipt are separate, so accountability can distinguish approval, attempted effect and unknown outcome.
+
+## Visual reference
+
+<DiagramViewer diagramId="data" client:visible />
+
+## Boundary and evidence
+
+Audit integrity is scoped; same-host or privileged compromise remains a residual risk.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D26 — Audit, rights and analytics LLD](/care-link-docs/references/#source-d26); [D3 — Security and governance design](/care-link-docs/references/#source-d3).
+
+## Related technical reference
+
+- [Canonical audit](/care-link-docs/architecture/flows/audit/)
+- [Protected persistence and information custody](/care-link-docs/security/concepts/data-protection/)

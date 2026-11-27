@@ -1,0 +1,33 @@
+---
+title: "Node.js"
+description: "JavaScript runtime for the frontend build and verification workspace."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Source toolchain • Node 22.14.0**
+
+JavaScript runtime for the frontend build and verification workspace.
+
+## Selection, placement and operation
+
+The demo root tooling pins Node.js 22.14.0 and pnpm 10.20.0. Node executes build, typechecking and browser-test tooling; the delivered actor application is browser code, not a Node-owned clinical service.
+
+Deployment evidence binds built artifacts separately from developer tools. Compatibility of Node, package manager and frontend dependency lock matters for reproducible builds.
+
+Server-side domain authority belongs to Python service boundaries, not the Node build pipeline.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-nodejs" client:visible />
+
+## Boundary and evidence
+
+The source runtime pin is not a claim that every deployed workload runs Node.
+
+Project sources: [D59 — Root web toolchain and dependency manifest](/care-link-docs/references/#source-d59); [D60 — Pinned Node developer runtime](/care-link-docs/references/#source-d60); [D39 — Actor web manifest](/care-link-docs/references/#source-d39); [D50 — Final integrated qualification and closure](/care-link-docs/references/#source-d50).
+- [Official documentation](https://nodejs.org/learn/getting-started/introduction-to-nodejs) — reviewed November 27, 2026; project pins determine the binding.
+
+## Related technical reference
+
+- [Vite](/care-link-docs/engineering/technologies/vite/)
+- [Technology bindings](/care-link-docs/engineering/)

@@ -1,0 +1,35 @@
+---
+title: "AI task preparation"
+description: "Prepare a bounded worker proposal under an admitted human task."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Prepare a bounded worker proposal under an admitted human task.
+
+## Data and authority flow
+
+**Information and ownership.** Task ownership, function, actor and current session are bound independently of model output; runtime does not own consent or action.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-ai-preparation" />
+
+**Alternative outcomes.** Unavailable candidate, stale scope or invalid proposal leaves manual service usable; no automatic committed effect.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-ai-preparation" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D10 — Bounded AI qualification](/care-link-docs/references/#source-d10).
+
+## Related technical reference
+
+- [Bounded task lifecycle](/care-link-docs/ai-agents/concepts/task-lifecycle/)
+- [Human review of AI proposals](/care-link-docs/architecture/flows/human-review/)

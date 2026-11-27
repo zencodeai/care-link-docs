@@ -1,0 +1,33 @@
+---
+title: "Policy and control responsibilities"
+description: "Deterministic policy decisions and governance state constrain actions before business effects."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+Deterministic policy decisions and governance state constrain actions before business effects.
+
+## Responsibilities and integrations
+
+Policy context is constructed from typed authority facts rather than model text. Policy evaluation returns an attributable disposition; enforcement remains at the responsible service and persistence boundary.
+
+Governance control owns reviewed artifact/version activation, scoped approvals, restrictions and operating decisions. This is a logical responsibility; actual code may co-locate domain modules.
+
+Current authority is re-evaluated at the appropriate effect boundary; audit preserves decision versions and outcome distinctions.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+A policy allow is neither a human consent grant nor independent proof of execution. Unknown or unavailable required authority restricts the affected action.
+
+Project sources: [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D32 — Runtime control register](/care-link-docs/references/#source-d32); [D51 — Runtime controls requirements](/care-link-docs/references/#source-d51).
+
+## Related technical reference
+
+- [Deterministic policy decisions](/care-link-docs/governance/concepts/policy-decisions/)
+- [Open Policy Agent (OPA)](/care-link-docs/engineering/technologies/opa/)
+- [Decision and enforcement points](/care-link-docs/security/concepts/enforcement/)

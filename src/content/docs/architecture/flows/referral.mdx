@@ -1,0 +1,35 @@
+---
+title: "Simulated referral and receipt"
+description: "Keep referral authorization, intent and observed receipt separate."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Keep referral authorization, intent and observed receipt separate.
+
+## Data and authority flow
+
+**Information and ownership.** Referral owns approved package, attempts and receipt; receiving role sees only the allowed fictional service information.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-referral" />
+
+**Alternative outcomes.** A timeout or partial receipt remains uncertain/partial; reconcile through the owning workflow, not inferred success.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-referral" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D7 — Integrated synthetic demo runbook](/care-link-docs/references/#source-d7); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [Consent and sharing authorization](/care-link-docs/architecture/flows/consent/)
+- [Simulated services and training](/care-link-docs/architecture/subsystems/simulators/)

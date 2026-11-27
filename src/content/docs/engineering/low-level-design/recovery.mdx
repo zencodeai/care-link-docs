@@ -1,0 +1,32 @@
+---
+title: "Backup, recovery and serving design"
+description: "Restore involves data compatibility and preservation of current governing state."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Restore involves data compatibility and preservation of current governing state.
+
+## Technical explanation
+
+A compatible protected backup is a historical snapshot, not current permission. Independent recovery control preserves applicable restrictions and lifecycle metadata.
+
+A target remains quarantined until compatible, reconciled and separately authorized; controlled promotion fences obsolete serving ownership.
+
+Uncertain effects must retain their recorded state. Ordinary restart, restored data and authorized serving are distinct events.
+
+## Visual reference
+
+<DiagramViewer diagramId="continuity" client:visible />
+
+## Boundary and evidence
+
+Same-host failures and unobserved state remain residuals; restore qualification is candidate-specific.
+
+Project sources: [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29); [D48 — Recovery control implementation](/care-link-docs/references/#source-d48); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D30 — Verification and traceability LLD](/care-link-docs/references/#source-d30); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [Protected recovery and promotion](/care-link-docs/architecture/flows/recovery/)
+- [Reliability and continuity](/care-link-docs/assurance/continuity/)

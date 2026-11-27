@@ -1,0 +1,32 @@
+---
+title: "Human identity and sessions"
+description: "Authentication establishes an attributable account, not every business entitlement."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Authentication establishes an attributable account, not every business entitlement.
+
+## Technical explanation
+
+Identity holds account, authentication and revocation evidence. Separate role-specific sessions and workforce scopes prevent a UI selection from becoming authority.
+
+Continuation and reauthentication retain the current human identity; stronger assurance may be required for a particular sensitive operation.
+
+Core maps authenticated principals to current business ownership, assignment and purpose independently of identity provider claims.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+Account access is distinct from a fictional persona; no automatic identity linking or role elevation.
+
+Project sources: [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D43 — Identity implementation overview](/care-link-docs/references/#source-d43); [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D3 — Security and governance design](/care-link-docs/references/#source-d3).
+
+## Related technical reference
+
+- [Keycloak](/care-link-docs/engineering/technologies/keycloak/)
+- [Actor authentication](/care-link-docs/architecture/flows/authentication/)

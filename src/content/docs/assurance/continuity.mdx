@@ -1,0 +1,32 @@
+---
+title: "Reliability and continuity"
+description: "Continuity distinguishes optional feature outage, unavailable authority, main-service failure and whole-host loss."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Continuity distinguishes optional feature outage, unavailable authority, main-service failure and whole-host loss.
+
+## Technical explanation
+
+Manual service has a distinct usable path when optional AI is unavailable. Independent host help requires current private authority and limited local custody; static information is separately published.
+
+Backpressure, recovery and observable state prevent false completion. A restored snapshot requires current restrictions, compatibility and separate serving authorization.
+
+G-10 reported protected synthetic warm/error qualification; waived true cold-start and single-host limitations remain.
+
+## Visual reference
+
+<DiagramViewer diagramId="continuity" client:visible />
+
+## Boundary and evidence
+
+No guarantee of staffed support or multi-region redundancy.
+
+Project sources: [D16 — Reliability and operations design](/care-link-docs/references/#source-d16); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29); [D46 — Independent help implementation](/care-link-docs/references/#source-d46); [D47 — Static information implementation](/care-link-docs/references/#source-d47); [D48 — Recovery control implementation](/care-link-docs/references/#source-d48); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [Manual continuity and fallback](/care-link-docs/architecture/flows/degradation/)
+- [Protected recovery and promotion](/care-link-docs/architecture/flows/recovery/)

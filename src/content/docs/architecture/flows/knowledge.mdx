@@ -1,0 +1,35 @@
+---
+title: "Scoped knowledge retrieval"
+description: "Retrieve provenance-bearing reference context without granting clinical authority."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Retrieve provenance-bearing reference context without granting clinical authority.
+
+## Data and authority flow
+
+**Information and ownership.** Reference catalogue is patient-independent and role/locale/purpose scoped; patient assertions are distinct.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-knowledge" />
+
+**Alternative outcomes.** Unavailable catalogue, uncertain applicability or expired information is explicit. No runtime web scraping.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-knowledge" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D4 — Agentic workflows and knowledge decision, 20 November](/care-link-docs/references/#source-d4); [D31 — Current agent and scoped knowledge LLD](/care-link-docs/references/#source-d31); [D52 — Actor assistance requirements](/care-link-docs/references/#source-d52).
+
+## Related technical reference
+
+- [Versioned knowledge catalogue](/care-link-docs/ai-agents/concepts/knowledge/)
+- [Knowledge integrity and disclosure](/care-link-docs/ai-agents/security/knowledge-security/)

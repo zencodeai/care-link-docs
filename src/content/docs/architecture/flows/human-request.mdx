@@ -1,0 +1,35 @@
+---
+title: "Human support request"
+description: "A human request is distinct from optional assessment or AI assistance."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+A human request is distinct from optional assessment or AI assistance.
+
+## Data and authority flow
+
+**Information and ownership.** Workforce owns queue and assignment facts. Status is not a promise of immediate staffed connection.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-human-request" />
+
+**Alternative outcomes.** Unavailability remains explicit; loss of optional AI does not turn the human request into a resolved case.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-human-request" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D13 — Service workflows high-level design](/care-link-docs/references/#source-d13); [D16 — Reliability and operations design](/care-link-docs/references/#source-d16); [D22 — Actor UI and state LLD](/care-link-docs/references/#source-d22).
+
+## Related technical reference
+
+- [Worker assignment and handoff](/care-link-docs/architecture/flows/handoff/)
+- [Reliability and continuity](/care-link-docs/assurance/continuity/)

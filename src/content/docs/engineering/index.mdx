@@ -1,0 +1,22 @@
+---
+title: Technology bindings
+description: Browse architectural responsibilities and technology selections.
+---
+Technology bindings translate logical responsibilities into implementation-specific choices. The following map is grounded in the demo design and observed source; it does not assert every deployment currently uses a given version or has an enabled function.
+
+import Explorer from '../../../components/Explorer';
+
+<Explorer mode="technology" client:load />
+
+## Detailed engineering reference
+
+- [Technology product catalogue](technologies/) — individual pages for frontend, backend, persistence, identity, workload trust, policy, AI, containers and delivery tools.
+- [Low-level design](low-level-design/) — interfaces, modules, physical data model, events, state machines and recovery.
+- [Technical decisions](low-level-design/decisions/) — rationale, decisions, supersession and evidence.
+- [Requirements traceability](../references/traceability/) — navigable source and local requirement mappings.
+
+The quick finder above maps components to products. The catalogue explains the product and its independent binding status, rather than implying a named dependency is running in every candidate.
+
+The source tree also contains typed contracts, domain libraries, knowledge resources, policy and workload-trust packages, plus deployment and verification artifacts. Exact runtime pins belong to the candidate manifest and dependency records.
+
+[Low-level design](low-level-design/) · [Architecture](../architecture/) · [Evidence](../references/)

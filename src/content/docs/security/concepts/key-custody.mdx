@@ -1,0 +1,32 @@
+---
+title: "Secrets and key lifecycle"
+description: "Credentials and encryption/signing material belong to scoped owners and controlled lifecycles."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Credentials and encryption/signing material belong to scoped owners and controlled lifecycles.
+
+## Technical explanation
+
+Human credentials, workload identities and service/persistence keys have different subjects and purposes. Configured artifact identities describe versions, not secrets.
+
+Reviewed deployments separate secret management from repository content, images, prompts and telemetry. Rotation and revocation are tracked as trust changes.
+
+Recovery and signing custody are distinct from ordinary business read/write responsibilities.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+No secret values, internal credential locations or private operational instructions belong in this portal.
+
+Project sources: [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D28 — Deployment and configuration LLD](/care-link-docs/references/#source-d28); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29).
+
+## Related technical reference
+
+- [Workload identity and attestation](/care-link-docs/security/concepts/workload-identity/)
+- [Artifact and knowledge governance](/care-link-docs/governance/concepts/artifact-governance/)

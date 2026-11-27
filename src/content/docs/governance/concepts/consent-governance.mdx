@@ -1,0 +1,33 @@
+---
+title: "Consent governance"
+description: "Consent is an attributable, scope-specific human decision distinct from authentication."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Consent is an attributable, scope-specific human decision distinct from authentication.
+
+## Technical explanation
+
+The consent ledger captures subject, grantor, purpose, recipient, fields and lifecycle. Values are not inferred merely because someone is a caregiver or professional.
+
+The domain checks current scope before sharing; refusal, correction, expiry and revocation remain separate recorded states.
+
+A referral has a distinct approval, intent and observed receipt; revocation does not magically recall information already delivered.
+
+## Visual reference
+
+<DiagramViewer diagramId="data" client:visible />
+
+## Boundary and evidence
+
+A consent record does not confer unrelated authority. Synthetic decisions do not establish legal consent compliance.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25).
+
+## Related technical reference
+
+- [Consent and sharing authorization](/care-link-docs/architecture/flows/consent/)
+- [Simulated referral and receipt](/care-link-docs/architecture/flows/referral/)
+- [Privacy, data rights and consent](/care-link-docs/assurance/privacy/)

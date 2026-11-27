@@ -1,0 +1,35 @@
+---
+title: "Worker assignment and handoff"
+description: "Transfer responsibility through an explicit authorized human acceptance."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Transfer responsibility through an explicit authorized human acceptance.
+
+## Data and authority flow
+
+**Information and ownership.** Assignment and conversation owner are deterministic domain facts; confirmation is separate from attempt or offer.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-handoff" />
+
+**Alternative outcomes.** Dropped transfer retains active or uncertain state; disconnect does not infer resolution.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-handoff" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D13 — Service workflows high-level design](/care-link-docs/references/#source-d13); [D22 — Actor UI and state LLD](/care-link-docs/references/#source-d22); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11).
+
+## Related technical reference
+
+- [Human support request](/care-link-docs/architecture/flows/human-request/)
+- [Human authority and oversight](/care-link-docs/governance/concepts/human-authority/)

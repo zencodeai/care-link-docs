@@ -1,0 +1,468 @@
+{
+  "baseline": {
+    "model": "7ede3b722a63fac860dd830ef5ea09aae135913e",
+    "demo": "a8521139e1f2eac02d69cef68d13c446eb810d92",
+    "reviewed": "2026-11-27"
+  },
+  "sources": [
+    {
+      "id": "M1",
+      "title": "CARE-Link model README and source model",
+      "project": "model",
+      "path": "README.md"
+    },
+    {
+      "id": "M2",
+      "title": "CARE-Link assurance and evidence distinctions",
+      "project": "model",
+      "path": "decisions/ADR-11-separate-model-validation-from-system-assurance.md"
+    },
+    {
+      "id": "D1",
+      "title": "Actors, permissions and workflows",
+      "project": "demo",
+      "path": "doc/REQ/02-actors-and-workflows.md"
+    },
+    {
+      "id": "D2",
+      "title": "Demo architecture and context",
+      "project": "demo",
+      "path": "doc/HLD/01-context-and-architecture.md"
+    },
+    {
+      "id": "D3",
+      "title": "Security and governance design",
+      "project": "demo",
+      "path": "doc/HLD/04-safety-security-and-governance.md"
+    },
+    {
+      "id": "D4",
+      "title": "Agentic workflows and knowledge decision, 20 November",
+      "project": "demo",
+      "path": "doc/decisions/2026-11-20-agentic-workflows-and-clinical-rag.md"
+    },
+    {
+      "id": "D5",
+      "title": "Current inference model decision, 20 November",
+      "project": "demo",
+      "path": "doc/decisions/2026-11-20-qwen-lm-studio-integration.md"
+    },
+    {
+      "id": "D6",
+      "title": "Integrated synthetic candidate handoff",
+      "project": "demo",
+      "path": "doc/IMP/slices/IMP-10-integrated-demonstrator/README.md"
+    },
+    {
+      "id": "D7",
+      "title": "Integrated synthetic demo runbook",
+      "project": "demo",
+      "path": "doc/runbooks/imp10-integrated-demo.md"
+    },
+    {
+      "id": "D8",
+      "title": "Low-level design index",
+      "project": "demo",
+      "path": "doc/LLD/README.md"
+    },
+    {
+      "id": "D9",
+      "title": "Scoped local development and demonstration instructions",
+      "project": "demo",
+      "path": "README.md"
+    },
+    {
+      "id": "D10",
+      "title": "Bounded AI qualification",
+      "project": "demo",
+      "path": "doc/IMP/slices/IMP-06-bounded-ai-assistance/sessions/007-g06-automated-closure/README.md"
+    },
+    {
+      "id": "D11",
+      "title": "Data and audit architecture",
+      "project": "demo",
+      "path": "doc/HLD/05-data-and-audit.md"
+    },
+    {
+      "id": "D12",
+      "title": "Deployment and delivery architecture",
+      "project": "demo",
+      "path": "doc/HLD/07-deployment-and-delivery.md"
+    },
+    {
+      "id": "M3",
+      "title": "Model registry and authority schema",
+      "project": "model",
+      "path": "model/meta/element.schema.json"
+    },
+    {
+      "id": "M4",
+      "title": "Governed invariant inventory",
+      "project": "model",
+      "path": "model/invariants/index.json"
+    },
+    {
+      "id": "M5",
+      "title": "Model requirement coverage report",
+      "project": "model",
+      "path": "generated/traceability/coverage-report.md"
+    },
+    {
+      "id": "M6",
+      "title": "Generated architecture views",
+      "project": "model",
+      "path": "generated/diagrams/README.md"
+    },
+    {
+      "id": "M7",
+      "title": "Model bindings and policy concern",
+      "project": "model",
+      "path": "model/bindings/BND-POLICY-ENGINE.json"
+    },
+    {
+      "id": "M8",
+      "title": "Model governance working agreement",
+      "project": "model",
+      "path": "AGENTS.md"
+    },
+    {
+      "id": "M9",
+      "title": "Model policy definitions",
+      "project": "model",
+      "path": "model/policies/PL-CONSENT.json"
+    },
+    {
+      "id": "M10",
+      "title": "Model data classes and scope",
+      "project": "model",
+      "path": "model/meta/data_class.schema.json"
+    },
+    {
+      "id": "D13",
+      "title": "Service workflows high-level design",
+      "project": "demo",
+      "path": "doc/HLD/02-actors-and-service-workflows.md"
+    },
+    {
+      "id": "D14",
+      "title": "AI high-level design",
+      "project": "demo",
+      "path": "doc/HLD/03-agentic-assistance-and-inference.md"
+    },
+    {
+      "id": "D15",
+      "title": "Interface and integration design",
+      "project": "demo",
+      "path": "doc/HLD/06-interfaces-and-integration.md"
+    },
+    {
+      "id": "D16",
+      "title": "Reliability and operations design",
+      "project": "demo",
+      "path": "doc/HLD/08-reliability-and-operations.md"
+    },
+    {
+      "id": "D17",
+      "title": "Design decisions and implementation boundaries",
+      "project": "demo",
+      "path": "doc/HLD/10-decisions-and-implementation-boundaries.md"
+    },
+    {
+      "id": "D18",
+      "title": "Module and process LLD",
+      "project": "demo",
+      "path": "doc/LLD/01-modules-and-build-boundaries.md"
+    },
+    {
+      "id": "D19",
+      "title": "Contract and protocol LLD",
+      "project": "demo",
+      "path": "doc/LLD/02-contracts-and-protocols.md"
+    },
+    {
+      "id": "D20",
+      "title": "Identity and workload trust LLD",
+      "project": "demo",
+      "path": "doc/LLD/03-identity-and-workload-trust.md"
+    },
+    {
+      "id": "D21",
+      "title": "Physical data and transactions LLD",
+      "project": "demo",
+      "path": "doc/LLD/04-data-model-and-transactions.md"
+    },
+    {
+      "id": "D22",
+      "title": "Actor UI and state LLD",
+      "project": "demo",
+      "path": "doc/LLD/05-actor-workflows-and-ui.md"
+    },
+    {
+      "id": "D23",
+      "title": "Consent, directory and referral LLD",
+      "project": "demo",
+      "path": "doc/LLD/06-consent-directory-and-referrals.md"
+    },
+    {
+      "id": "D24",
+      "title": "Bounded agent runtime LLD",
+      "project": "demo",
+      "path": "doc/LLD/07-agent-runtime-and-inference.md"
+    },
+    {
+      "id": "D25",
+      "title": "Runtime security and governance LLD",
+      "project": "demo",
+      "path": "doc/LLD/08-runtime-security-and-governance.md"
+    },
+    {
+      "id": "D26",
+      "title": "Audit, rights and analytics LLD",
+      "project": "demo",
+      "path": "doc/LLD/09-audit-rights-and-analytics.md"
+    },
+    {
+      "id": "D27",
+      "title": "Simulators and replay LLD",
+      "project": "demo",
+      "path": "doc/LLD/10-simulators-and-replay.md"
+    },
+    {
+      "id": "D28",
+      "title": "Deployment and configuration LLD",
+      "project": "demo",
+      "path": "doc/LLD/11-deployment-and-configuration.md"
+    },
+    {
+      "id": "D29",
+      "title": "Continuity and operations LLD",
+      "project": "demo",
+      "path": "doc/LLD/12-continuity-and-operations.md"
+    },
+    {
+      "id": "D30",
+      "title": "Verification and traceability LLD",
+      "project": "demo",
+      "path": "doc/LLD/13-verification-and-traceability.md"
+    },
+    {
+      "id": "D31",
+      "title": "Current agent and scoped knowledge LLD",
+      "project": "demo",
+      "path": "doc/LLD/18-agentic-knowledge-workflows.md"
+    },
+    {
+      "id": "D32",
+      "title": "Runtime control register",
+      "project": "demo",
+      "path": "doc/LLD/control-register.json"
+    },
+    {
+      "id": "D33",
+      "title": "Storage model",
+      "project": "demo",
+      "path": "doc/LLD/storage-model.json"
+    },
+    {
+      "id": "D34",
+      "title": "Contract operation ownership",
+      "project": "demo",
+      "path": "doc/LLD/contracts/operations.json"
+    },
+    {
+      "id": "D35",
+      "title": "State-machine definitions",
+      "project": "demo",
+      "path": "doc/LLD/contracts/state-machines.json"
+    },
+    {
+      "id": "D36",
+      "title": "Design traceability matrix",
+      "project": "demo",
+      "path": "doc/LLD/traceability.json"
+    },
+    {
+      "id": "D37",
+      "title": "Python workspace and development tooling",
+      "project": "demo",
+      "path": "pyproject.toml"
+    },
+    {
+      "id": "D38",
+      "title": "Locked Python dependencies",
+      "project": "demo",
+      "path": "uv.lock"
+    },
+    {
+      "id": "D39",
+      "title": "Actor web manifest",
+      "project": "demo",
+      "path": "apps/web/package.json"
+    },
+    {
+      "id": "D40",
+      "title": "Workload trust implementation overview",
+      "project": "demo",
+      "path": "packages/workload-trust/README.md"
+    },
+    {
+      "id": "D41",
+      "title": "Core implementation overview",
+      "project": "demo",
+      "path": "services/core/README.md"
+    },
+    {
+      "id": "D42",
+      "title": "Data implementation overview",
+      "project": "demo",
+      "path": "services/data/README.md"
+    },
+    {
+      "id": "D43",
+      "title": "Identity implementation overview",
+      "project": "demo",
+      "path": "services/identity/README.md"
+    },
+    {
+      "id": "D44",
+      "title": "Inference implementation overview",
+      "project": "demo",
+      "path": "services/inference/README.md"
+    },
+    {
+      "id": "D45",
+      "title": "Simulators implementation overview",
+      "project": "demo",
+      "path": "services/simulators/README.md"
+    },
+    {
+      "id": "D46",
+      "title": "Independent help implementation",
+      "project": "demo",
+      "path": "host/help/README.md"
+    },
+    {
+      "id": "D47",
+      "title": "Static information implementation",
+      "project": "demo",
+      "path": "host/static/README.md"
+    },
+    {
+      "id": "D48",
+      "title": "Recovery control implementation",
+      "project": "demo",
+      "path": "host/recovery-control/README.md"
+    },
+    {
+      "id": "D49",
+      "title": "Protected Kubernetes workload trust composition",
+      "project": "demo",
+      "path": "deploy/k8s/imp-02/README.md"
+    },
+    {
+      "id": "D50",
+      "title": "Final integrated qualification and closure",
+      "project": "demo",
+      "path": "doc/IMP/slices/IMP-10-integrated-demonstrator/sessions/010-closure-and-pr/handoff.md"
+    },
+    {
+      "id": "D51",
+      "title": "Runtime controls requirements",
+      "project": "demo",
+      "path": "doc/REQ/09-standards-and-runtime-controls.md"
+    },
+    {
+      "id": "D52",
+      "title": "Actor assistance requirements",
+      "project": "demo",
+      "path": "doc/REQ/10-agentic-ai-and-service-model.md"
+    },
+    {
+      "id": "D53",
+      "title": "Source requirements and scope dispositions",
+      "project": "demo",
+      "path": "doc/REQ/07-source-requirements.md"
+    },
+    {
+      "id": "D54",
+      "title": "Local design decisions",
+      "project": "demo",
+      "path": "doc/HLD/decisions/2026-11-06-local-design-baseline.md"
+    },
+    {
+      "id": "D55",
+      "title": "Deployment qualification handoff",
+      "project": "demo",
+      "path": "doc/IMP/slices/IMP-10-integrated-demonstrator/sessions/008-deployed-qualification/handoff.md"
+    },
+    {
+      "id": "D56",
+      "title": "Cross-language contract implementation",
+      "project": "demo",
+      "path": "packages/contracts/typescript/README.md"
+    },
+    {
+      "id": "D57",
+      "title": "Role-specific web composition",
+      "project": "demo",
+      "path": "apps/web/README.md"
+    },
+    {
+      "id": "D58",
+      "title": "Demo dependency and tool pins",
+      "project": "demo",
+      "path": "pnpm-lock.yaml"
+    },
+    {
+      "id": "D59",
+      "title": "Root web toolchain and dependency manifest",
+      "project": "demo",
+      "path": "package.json"
+    },
+    {
+      "id": "D60",
+      "title": "Pinned Node developer runtime",
+      "project": "demo",
+      "path": ".node-version"
+    },
+    {
+      "id": "D61",
+      "title": "Pinned Python developer runtime",
+      "project": "demo",
+      "path": ".python-version"
+    },
+    {
+      "id": "D62",
+      "title": "Data service dependency manifest",
+      "project": "demo",
+      "path": "services/data/pyproject.toml"
+    },
+    {
+      "id": "D63",
+      "title": "Host static service dependencies",
+      "project": "demo",
+      "path": "host/static/pyproject.toml"
+    },
+    {
+      "id": "D64",
+      "title": "Core OpenAPI design contract",
+      "project": "demo",
+      "path": "doc/LLD/contracts/openapi.json"
+    },
+    {
+      "id": "D65",
+      "title": "Shared JSON Schema definitions",
+      "project": "demo",
+      "path": "doc/LLD/contracts/definitions.schema.json"
+    }
+  ],
+  "scope": "Read-only tracked source snapshot; source paths not published. Publication audience not yet confirmed.",
+  "repositories": {
+    "model": "https://github.com/zencodeai/care-link",
+    "demo": "https://github.com/zencodeai/care-link-demo"
+  },
+  "technicalExpansion": {
+    "reviewed": "2026-11-27",
+    "note": "Technical topic source inventory, exact tracked paths. Public portal selects titles and IDs, not restricted file contents."
+  }
+}

@@ -1,0 +1,766 @@
+[
+  {
+    "label": "Start here",
+    "items": [
+      {
+        "label": "Introduction",
+        "slug": "discover"
+      },
+      {
+        "label": "Two projects",
+        "slug": "discover/projects"
+      }
+    ]
+  },
+  {
+    "label": "Use & validate",
+    "items": [
+      {
+        "label": "Roles and features",
+        "slug": "features"
+      },
+      {
+        "label": "Usage workflows",
+        "slug": "use"
+      },
+      {
+        "label": "Manual validation",
+        "slug": "validate"
+      }
+    ]
+  },
+  {
+    "label": "Understand the system",
+    "items": [
+      {
+        "label": "CARE-Link model",
+        "slug": "projects/care-link"
+      },
+      {
+        "label": "Model reference",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "projects/care-link/model"
+          },
+          {
+            "label": "Model-driven architecture",
+            "slug": "projects/care-link/model/model-driven"
+          },
+          {
+            "label": "Requirements and architectural elements",
+            "slug": "projects/care-link/model/requirements-elements"
+          },
+          {
+            "label": "Authority type system",
+            "slug": "projects/care-link/model/authority"
+          },
+          {
+            "label": "Architectural planes and trust zones",
+            "slug": "projects/care-link/model/planes-zones"
+          },
+          {
+            "label": "Invariants and their verification",
+            "slug": "projects/care-link/model/invariants"
+          },
+          {
+            "label": "Policy model",
+            "slug": "projects/care-link/model/policy-model"
+          },
+          {
+            "label": "Information classification",
+            "slug": "projects/care-link/model/data-classification"
+          },
+          {
+            "label": "Technology binding model",
+            "slug": "projects/care-link/model/bindings"
+          },
+          {
+            "label": "Model validation",
+            "slug": "projects/care-link/model/validation"
+          },
+          {
+            "label": "Evidence layers and governance",
+            "slug": "projects/care-link/model/assurance"
+          }
+        ]
+      },
+      {
+        "label": "CARE-Link Demo",
+        "slug": "projects/care-link-demo"
+      },
+      {
+        "label": "System architecture",
+        "slug": "architecture"
+      },
+      {
+        "label": "Architecture views",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "architecture/views"
+          },
+          {
+            "label": "System context",
+            "slug": "architecture/views/context"
+          },
+          {
+            "label": "Functional architecture",
+            "slug": "architecture/views/functional"
+          },
+          {
+            "label": "Software architecture",
+            "slug": "architecture/views/software"
+          },
+          {
+            "label": "Integration architecture",
+            "slug": "architecture/views/integration"
+          },
+          {
+            "label": "Information and data architecture",
+            "slug": "architecture/views/data-architecture"
+          },
+          {
+            "label": "Service orchestration",
+            "slug": "architecture/views/orchestration"
+          },
+          {
+            "label": "Deployment architecture",
+            "slug": "architecture/views/deployment"
+          },
+          {
+            "label": "Operational architecture",
+            "slug": "architecture/views/operations"
+          }
+        ]
+      },
+      {
+        "label": "Subsystems",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "architecture/subsystems"
+          },
+          {
+            "label": "Actor web applications",
+            "slug": "architecture/subsystems/actor-apps"
+          },
+          {
+            "label": "Edge and identity services",
+            "slug": "architecture/subsystems/edge-identity"
+          },
+          {
+            "label": "Deterministic service core",
+            "slug": "architecture/subsystems/core"
+          },
+          {
+            "label": "Data and audit gateway",
+            "slug": "architecture/subsystems/data"
+          },
+          {
+            "label": "Policy and control responsibilities",
+            "slug": "architecture/subsystems/policy-control"
+          },
+          {
+            "label": "Bounded agent runtime",
+            "slug": "architecture/subsystems/runtime"
+          },
+          {
+            "label": "Inference gateway",
+            "slug": "architecture/subsystems/inference"
+          },
+          {
+            "label": "Knowledge catalogue and retrieval",
+            "slug": "architecture/subsystems/knowledge"
+          },
+          {
+            "label": "Simulated services and training",
+            "slug": "architecture/subsystems/simulators"
+          },
+          {
+            "label": "Host inference bridge",
+            "slug": "architecture/subsystems/host-bridge"
+          },
+          {
+            "label": "Independent minimal help",
+            "slug": "architecture/subsystems/minimal-help"
+          },
+          {
+            "label": "Independent static information",
+            "slug": "architecture/subsystems/static-info"
+          },
+          {
+            "label": "Recovery control",
+            "slug": "architecture/subsystems/recovery"
+          },
+          {
+            "label": "Jobs and operational telemetry",
+            "slug": "architecture/subsystems/jobs-telemetry"
+          }
+        ]
+      },
+      {
+        "label": "Data flows",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "architecture/flows"
+          },
+          {
+            "label": "Actor authentication",
+            "slug": "architecture/flows/authentication"
+          },
+          {
+            "label": "Session initiation",
+            "slug": "architecture/flows/session"
+          },
+          {
+            "label": "Participant intake and assertions",
+            "slug": "architecture/flows/intake"
+          },
+          {
+            "label": "Human support request",
+            "slug": "architecture/flows/human-request"
+          },
+          {
+            "label": "Worker assignment and handoff",
+            "slug": "architecture/flows/handoff"
+          },
+          {
+            "label": "Service discovery",
+            "slug": "architecture/flows/service-discovery"
+          },
+          {
+            "label": "Consent and sharing authorization",
+            "slug": "architecture/flows/consent"
+          },
+          {
+            "label": "Simulated referral and receipt",
+            "slug": "architecture/flows/referral"
+          },
+          {
+            "label": "Crisis-plan sharing and correction",
+            "slug": "architecture/flows/crisis-plan"
+          },
+          {
+            "label": "AI task preparation",
+            "slug": "architecture/flows/ai-preparation"
+          },
+          {
+            "label": "Scoped knowledge retrieval",
+            "slug": "architecture/flows/knowledge"
+          },
+          {
+            "label": "Bounded inference",
+            "slug": "architecture/flows/inference"
+          },
+          {
+            "label": "Human review of AI proposals",
+            "slug": "architecture/flows/human-review"
+          },
+          {
+            "label": "Canonical audit",
+            "slug": "architecture/flows/audit"
+          },
+          {
+            "label": "Authorized follow-up",
+            "slug": "architecture/flows/follow-up"
+          },
+          {
+            "label": "Data rights and lifecycle",
+            "slug": "architecture/flows/data-rights"
+          },
+          {
+            "label": "Manual continuity and fallback",
+            "slug": "architecture/flows/degradation"
+          },
+          {
+            "label": "Protected recovery and promotion",
+            "slug": "architecture/flows/recovery"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Assurance",
+    "items": [
+      {
+        "label": "Security architecture",
+        "slug": "security"
+      },
+      {
+        "label": "Security concepts",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "security/concepts"
+          },
+          {
+            "label": "Trust boundaries",
+            "slug": "security/concepts/trust-boundaries"
+          },
+          {
+            "label": "Human identity and sessions",
+            "slug": "security/concepts/human-identity"
+          },
+          {
+            "label": "Authorization and access scope",
+            "slug": "security/concepts/authorization"
+          },
+          {
+            "label": "Workload identity and attestation",
+            "slug": "security/concepts/workload-identity"
+          },
+          {
+            "label": "Network and workload isolation",
+            "slug": "security/concepts/network-isolation"
+          },
+          {
+            "label": "Decision and enforcement points",
+            "slug": "security/concepts/enforcement"
+          },
+          {
+            "label": "Protected persistence and information custody",
+            "slug": "security/concepts/data-protection"
+          },
+          {
+            "label": "Secrets and key lifecycle",
+            "slug": "security/concepts/key-custody"
+          },
+          {
+            "label": "Security monitoring and response",
+            "slug": "security/concepts/monitoring"
+          },
+          {
+            "label": "Security assurance evidence",
+            "slug": "security/concepts/verification"
+          }
+        ]
+      },
+      {
+        "label": "Governance architecture",
+        "slug": "governance"
+      },
+      {
+        "label": "Governance concepts",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "governance/concepts"
+          },
+          {
+            "label": "Human authority and oversight",
+            "slug": "governance/concepts/human-authority"
+          },
+          {
+            "label": "Realtime runtime governance",
+            "slug": "governance/concepts/realtime"
+          },
+          {
+            "label": "Deterministic policy decisions",
+            "slug": "governance/concepts/policy-decisions"
+          },
+          {
+            "label": "Consent governance",
+            "slug": "governance/concepts/consent-governance"
+          },
+          {
+            "label": "Scoped approvals and reviewer separation",
+            "slug": "governance/concepts/approvals"
+          },
+          {
+            "label": "Change classification",
+            "slug": "governance/concepts/change-classification"
+          },
+          {
+            "label": "Artifact and knowledge governance",
+            "slug": "governance/concepts/artifact-governance"
+          },
+          {
+            "label": "Release qualification and activation",
+            "slug": "governance/concepts/release-governance"
+          },
+          {
+            "label": "Knowledge governance",
+            "slug": "governance/concepts/knowledge-governance"
+          },
+          {
+            "label": "Audit and accountability",
+            "slug": "governance/concepts/audit-accountability"
+          },
+          {
+            "label": "Equity, accessibility and evidence",
+            "slug": "governance/concepts/equity"
+          }
+        ]
+      },
+      {
+        "label": "Generative AI & agents",
+        "slug": "ai-agents"
+      },
+      {
+        "label": "AI & agentic concepts",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "ai-agents/concepts"
+          },
+          {
+            "label": "Generative AI fundamentals",
+            "slug": "ai-agents/concepts/generative-ai"
+          },
+          {
+            "label": "Role-scoped AI service model",
+            "slug": "ai-agents/concepts/actor-assistance"
+          },
+          {
+            "label": "Language model and selected Qwen artifact",
+            "slug": "ai-agents/concepts/model"
+          },
+          {
+            "label": "Bounded task lifecycle",
+            "slug": "ai-agents/concepts/task-lifecycle"
+          },
+          {
+            "label": "Coordinator and tool brokerage",
+            "slug": "ai-agents/concepts/coordination"
+          },
+          {
+            "label": "Local inference integration",
+            "slug": "ai-agents/concepts/inference"
+          },
+          {
+            "label": "Context assembly and attribution",
+            "slug": "ai-agents/concepts/context"
+          },
+          {
+            "label": "Structured proposals",
+            "slug": "ai-agents/concepts/proposals"
+          },
+          {
+            "label": "Versioned knowledge catalogue",
+            "slug": "ai-agents/concepts/knowledge"
+          },
+          {
+            "label": "Retrieval-augmented generation",
+            "slug": "ai-agents/concepts/rag"
+          },
+          {
+            "label": "Human-in-the-loop review",
+            "slug": "ai-agents/concepts/human-review"
+          },
+          {
+            "label": "AI resource constraints and continuity",
+            "slug": "ai-agents/concepts/performance"
+          }
+        ]
+      },
+      {
+        "label": "AI security",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "ai-agents/security"
+          },
+          {
+            "label": "AI trust and threat model",
+            "slug": "ai-agents/security/trust-model"
+          },
+          {
+            "label": "Proposal versus action authority",
+            "slug": "ai-agents/security/agent-authority"
+          },
+          {
+            "label": "Tool authorization and broker mediation",
+            "slug": "ai-agents/security/tool-authorization"
+          },
+          {
+            "label": "Prompt and context security",
+            "slug": "ai-agents/security/context-security"
+          },
+          {
+            "label": "Knowledge integrity and disclosure",
+            "slug": "ai-agents/security/knowledge-security"
+          },
+          {
+            "label": "Bounded task and resource governance",
+            "slug": "ai-agents/security/bounded-execution"
+          },
+          {
+            "label": "Structured output validation",
+            "slug": "ai-agents/security/output-validation"
+          },
+          {
+            "label": "Human approval and AI failure handling",
+            "slug": "ai-agents/security/human-approval"
+          },
+          {
+            "label": "AI security assurance evidence",
+            "slug": "ai-agents/security/evidence"
+          }
+        ]
+      },
+      {
+        "label": "Cross-cutting assurance",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "assurance"
+          },
+          {
+            "label": "Privacy, data rights and consent",
+            "slug": "assurance/privacy"
+          },
+          {
+            "label": "Reliability and continuity",
+            "slug": "assurance/continuity"
+          },
+          {
+            "label": "Assurance evidence and coverage",
+            "slug": "assurance/evidence"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Engineering",
+    "items": [
+      {
+        "label": "Technology bindings",
+        "slug": "engineering"
+      },
+      {
+        "label": "Technology products",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "engineering/technologies"
+          },
+          {
+            "label": "React",
+            "slug": "engineering/technologies/react"
+          },
+          {
+            "label": "TypeScript",
+            "slug": "engineering/technologies/typescript"
+          },
+          {
+            "label": "Python",
+            "slug": "engineering/technologies/python"
+          },
+          {
+            "label": "FastAPI",
+            "slug": "engineering/technologies/fastapi"
+          },
+          {
+            "label": "Pydantic",
+            "slug": "engineering/technologies/pydantic"
+          },
+          {
+            "label": "PostgreSQL",
+            "slug": "engineering/technologies/postgresql"
+          },
+          {
+            "label": "Keycloak",
+            "slug": "engineering/technologies/keycloak"
+          },
+          {
+            "label": "OpenID Connect",
+            "slug": "engineering/technologies/oidc"
+          },
+          {
+            "label": "SPIFFE",
+            "slug": "engineering/technologies/spiffe"
+          },
+          {
+            "label": "SPIRE",
+            "slug": "engineering/technologies/spire"
+          },
+          {
+            "label": "Mutual TLS",
+            "slug": "engineering/technologies/mtls"
+          },
+          {
+            "label": "Envoy",
+            "slug": "engineering/technologies/envoy"
+          },
+          {
+            "label": "Open Policy Agent (OPA)",
+            "slug": "engineering/technologies/opa"
+          },
+          {
+            "label": "Rego",
+            "slug": "engineering/technologies/rego"
+          },
+          {
+            "label": "LangGraph",
+            "slug": "engineering/technologies/langgraph"
+          },
+          {
+            "label": "LM Studio",
+            "slug": "engineering/technologies/lm-studio"
+          },
+          {
+            "label": "Qwen",
+            "slug": "engineering/technologies/qwen"
+          },
+          {
+            "label": "Docker",
+            "slug": "engineering/technologies/docker"
+          },
+          {
+            "label": "Kubernetes",
+            "slug": "engineering/technologies/kubernetes"
+          },
+          {
+            "label": "Git",
+            "slug": "engineering/technologies/git"
+          },
+          {
+            "label": "GitHub",
+            "slug": "engineering/technologies/github"
+          },
+          {
+            "label": "GitHub Actions",
+            "slug": "engineering/technologies/github-actions"
+          },
+          {
+            "label": "Playwright",
+            "slug": "engineering/technologies/playwright"
+          },
+          {
+            "label": "uv",
+            "slug": "engineering/technologies/uv"
+          },
+          {
+            "label": "Node.js",
+            "slug": "engineering/technologies/nodejs"
+          },
+          {
+            "label": "Vite",
+            "slug": "engineering/technologies/vite"
+          },
+          {
+            "label": "pnpm",
+            "slug": "engineering/technologies/pnpm"
+          },
+          {
+            "label": "Psycopg",
+            "slug": "engineering/technologies/psycopg"
+          },
+          {
+            "label": "Uvicorn",
+            "slug": "engineering/technologies/uvicorn"
+          },
+          {
+            "label": "OpenAPI",
+            "slug": "engineering/technologies/openapi"
+          },
+          {
+            "label": "JSON Schema",
+            "slug": "engineering/technologies/json-schema"
+          },
+          {
+            "label": "pytest",
+            "slug": "engineering/technologies/pytest"
+          },
+          {
+            "label": "Vitest",
+            "slug": "engineering/technologies/vitest"
+          },
+          {
+            "label": "HTTPX",
+            "slug": "engineering/technologies/httpx"
+          }
+        ]
+      },
+      {
+        "label": "Low-level design",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "engineering/low-level-design"
+          },
+          {
+            "label": "Module architecture and build boundaries",
+            "slug": "engineering/low-level-design/modules"
+          },
+          {
+            "label": "Interface contracts and operation catalogue",
+            "slug": "engineering/low-level-design/interfaces"
+          },
+          {
+            "label": "Events and reliable work intent",
+            "slug": "engineering/low-level-design/events"
+          },
+          {
+            "label": "State-machine reference",
+            "slug": "engineering/low-level-design/state-machines"
+          },
+          {
+            "label": "Physical data model and entity relationships",
+            "slug": "engineering/low-level-design/data-model"
+          },
+          {
+            "label": "Consistency and transactions",
+            "slug": "engineering/low-level-design/transactions"
+          },
+          {
+            "label": "Error and uncertainty model",
+            "slug": "engineering/low-level-design/errors"
+          },
+          {
+            "label": "Typed configuration and release bindings",
+            "slug": "engineering/low-level-design/configuration"
+          },
+          {
+            "label": "Platform engineering",
+            "slug": "engineering/low-level-design/platform"
+          },
+          {
+            "label": "Backup, recovery and serving design",
+            "slug": "engineering/low-level-design/recovery"
+          },
+          {
+            "label": "Verification and traceability design",
+            "slug": "engineering/low-level-design/verification"
+          },
+          {
+            "label": "Technical decisions and supersession",
+            "slug": "engineering/low-level-design/decisions"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Reference",
+    "items": [
+      {
+        "label": "Requirements traceability",
+        "slug": "references/traceability"
+      },
+      {
+        "label": "Evidence and revisions",
+        "slug": "references"
+      },
+      {
+        "label": "Glossary",
+        "slug": "references/glossary"
+      }
+    ]
+  }
+]

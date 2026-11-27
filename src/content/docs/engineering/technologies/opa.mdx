@@ -1,0 +1,33 @@
+---
+title: "Open Policy Agent (OPA)"
+description: "A general-purpose deterministic policy evaluation engine."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Selected / integrated fixture evidence**
+
+A general-purpose deterministic policy evaluation engine.
+
+## Selection, placement and operation
+
+The demo selects OPA for evaluating rules from typed authoritative context. The upstream model leaves its policy-engine binding unbound with alternatives; the demo is a separate choice.
+
+OPA returns a policy disposition, which is consumed by the owning enforcement point. It does not own consent, user identity, durable business state or observed receipts.
+
+The synthetic integrated runbook describes real PostgreSQL and OPA checks; policy artifact identity and scope matter more than the product label.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-opa" client:visible />
+
+## Boundary and evidence
+
+Passing policy evaluation cannot establish a clinical decision or replace application enforcement.
+
+Project sources: [M7 — Model bindings and policy concern](/care-link-docs/references/#source-m7); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D51 — Runtime controls requirements](/care-link-docs/references/#source-d51); [D7 — Integrated synthetic demo runbook](/care-link-docs/references/#source-d7); [D54 — Local design decisions](/care-link-docs/references/#source-d54).
+- [Official documentation](https://www.openpolicyagent.org/docs) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Rego](/care-link-docs/engineering/technologies/rego/)
+- [Deterministic policy decisions](/care-link-docs/governance/concepts/policy-decisions/)

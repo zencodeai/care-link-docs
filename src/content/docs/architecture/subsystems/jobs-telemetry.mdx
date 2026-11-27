@@ -1,0 +1,32 @@
+---
+title: "Jobs and operational telemetry"
+description: "Background work and observation have bounded, explicitly owned responsibilities."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+Background work and observation have bounded, explicitly owned responsibilities.
+
+## Responsibilities and integrations
+
+Job intent belongs to the originating domain operation; background executors re-enter current policy and domain authority. Timed work, retention, reconciliation and checkpoints are distinguished from interactive human commands.
+
+Operational signals measure health, errors, workload and bounded security/quality indicators. Raw business content and private prompt material are not normal telemetry.
+
+Observability supports accountable response and capacity evaluation; a dashboard is never an authorization service.
+
+## Visual reference
+
+<DiagramViewer diagramId="continuity" client:visible />
+
+## Boundary and evidence
+
+Deployed runtime responsibilities must be confirmed in candidate artifacts, not inferred from planned stand-alone service names.
+
+Project sources: [D18 — Module and process LLD](/care-link-docs/references/#source-d18); [D16 — Reliability and operations design](/care-link-docs/references/#source-d16); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29).
+
+## Related technical reference
+
+- [Operational architecture](/care-link-docs/architecture/views/operations/)
+- [Audit and accountability](/care-link-docs/governance/concepts/audit-accountability/)

@@ -1,0 +1,39 @@
+---
+title: "State-machine reference"
+description: "Explicit state transitions make pending, final, unavailable and uncertain outcomes visible."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import EngineeringRegistry from '@/components/reference/EngineeringRegistry.tsx';
+
+**Design reference • candidate evidence separate**
+
+Explicit state transitions make pending, final, unavailable and uncertain outcomes visible.
+
+## Technical explanation
+
+The LLD machine-readable state registry records states and permitted transitions. Participant sessions distinguish active support, human request/queue, assignment, handoff, human control, degraded and ended states.
+
+Referrals distinguish approved intent, attempt, uncertain outcome and receipt; AI tasks distinguish scoped preparation, ready draft and human review. Recovery distinguishes quarantine, validation and admitted serving.
+
+Each transition is owned by a domain action and current authority, not merely a visual screen state.
+
+## Visual reference
+
+<DiagramViewer diagramId="session-state" client:visible />
+
+## State-machine registry
+
+Browse the 10 declared machines, their initial, terminal and intermediate states, and named transitions. The design-source guards and effects are intentionally not reproduced as operational procedures.
+
+<EngineeringRegistry kind="machines" client:visible />
+
+## Boundary and evidence
+
+Conceptual state views here summarize design; actual normative transitions and fixtures remain in the existing LLD.
+
+Project sources: [D35 — State-machine definitions](/care-link-docs/references/#source-d35); [D22 — Actor UI and state LLD](/care-link-docs/references/#source-d22); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D24 — Bounded agent runtime LLD](/care-link-docs/references/#source-d24); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29).
+
+## Related technical reference
+
+- [Worker assignment and handoff](/care-link-docs/architecture/flows/handoff/)
+- [Bounded task lifecycle](/care-link-docs/ai-agents/concepts/task-lifecycle/)

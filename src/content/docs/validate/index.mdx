@@ -1,0 +1,20 @@
+---
+title: Manual validation
+description: Record observations about an authorized synthetic candidate.
+---
+Use this guide with a separately provided demo candidate. The runner describes expected observations; it does not run the demo or access its accounts.
+
+1. Confirm that the supplied candidate and role are applicable.
+2. Use only fictional data and simulated services.
+3. Perform each step separately and choose the observed result.
+4. Export your observations and retain the candidate's own evidence reference separately.
+
+import ValidationRunner from '../../../components/ValidationRunner';
+
+<ValidationRunner client:load />
+
+## Interpret the result
+
+**Pass** means you observed the stated expectation. **Fail** means you observed a discrepancy. **Blocked** means prerequisites or access were unavailable. **Not tested** means no observation was made. None of these results is a clinical, release or production approval.
+
+[Evidence and revisions](../references/) · [Usage workflows](../use/)

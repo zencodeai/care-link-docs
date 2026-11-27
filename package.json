@@ -1,0 +1,33 @@
+{
+  "name": "care-link-docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.20.0",
+  "engines": {
+    "node": ">=22.14.0 <23"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check && node validation/checks/content.mjs && node validation/checks/technical.mjs",
+    "test": "node --test validation/tests/*.test.mjs",
+    "test:e2e": "playwright test --config validation/playwright.config.ts"
+  },
+  "dependencies": {
+    "@astrojs/react": "4.4.2",
+    "@astrojs/starlight": "0.36.3",
+    "astro": "5.18.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.4",
+    "@axe-core/playwright": "4.10.2",
+    "@playwright/test": "1.56.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

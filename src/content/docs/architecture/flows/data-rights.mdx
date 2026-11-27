@@ -1,0 +1,35 @@
+---
+title: "Data rights and lifecycle"
+description: "Track scoped correction, export and deletion as accountable dispositions."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Track scoped correction, export and deletion as accountable dispositions.
+
+## Data and authority flow
+
+**Information and ownership.** Rights and lifecycle ownership covers purpose copies, holds, exports and backup dependencies; no other person’s private record is included by default.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-data-rights" />
+
+**Alternative outcomes.** Eligibility, active-store deletion and backup expiry are distinct; retained exceptions must be explicit.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-data-rights" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D26 — Audit, rights and analytics LLD](/care-link-docs/references/#source-d26); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D7 — Integrated synthetic demo runbook](/care-link-docs/references/#source-d7).
+
+## Related technical reference
+
+- [Privacy, data rights and consent](/care-link-docs/assurance/privacy/)
+- [Physical data model and entity relationships](/care-link-docs/engineering/low-level-design/data-model/)

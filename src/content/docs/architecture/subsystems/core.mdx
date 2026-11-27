@@ -1,0 +1,33 @@
+---
+title: "Deterministic service core"
+description: "Core owns deterministic domain meaning and coordinates admitted service actions."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+Core owns deterministic domain meaning and coordinates admitted service actions.
+
+## Responsibilities and integrations
+
+The design groups session/assertion, workforce, plan/consent, directory, referral, follow-up and task coordination responsibilities. Each command is attributed to a verified actor or scoped workload.
+
+The coordinator and broker mediate optional AI requests and expose permitted observations; policy and current data authority govern committed effects. Core obtains named data operations rather than introducing a generic persistence interface.
+
+Durable business state belongs to Data; reliable work intent and explicit result state distinguish accepted commands from external observations.
+
+## Visual reference
+
+<DiagramViewer diagramId="logical" client:visible />
+
+## Boundary and evidence
+
+Core is not a clinical decision maker; non-clinical stub decisions and synthetic service effects remain scoped.
+
+Project sources: [D18 — Module and process LLD](/care-link-docs/references/#source-d18); [D41 — Core implementation overview](/care-link-docs/references/#source-d41); [D13 — Service workflows high-level design](/care-link-docs/references/#source-d13); [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19).
+
+## Related technical reference
+
+- [Service orchestration](/care-link-docs/architecture/views/orchestration/)
+- [Worker assignment and handoff](/care-link-docs/architecture/flows/handoff/)
+- [Realtime runtime governance](/care-link-docs/governance/concepts/realtime/)

@@ -1,0 +1,32 @@
+---
+title: "Realtime runtime governance"
+description: "Governance applies while the service is operating, before consequential effects."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Governance applies while the service is operating, before consequential effects.
+
+## Technical explanation
+
+The core coordinates an actor request with current identity, domain scope, consent and effective policy. Deterministic decision and enforcement points constrain named effects.
+
+Governance artifacts and current restrictions are themselves versioned and attributable. Changes in current authority affect later disclosure and execution.
+
+Local business transition, audit and reliable work intent remain consistent; asynchronous observations are distinct from an accepted local decision.
+
+## Visual reference
+
+<DiagramViewer diagramId="authority" client:visible />
+
+## Boundary and evidence
+
+Governance is not a dashboard or retrospective review only; no model score is an authority input.
+
+Project sources: [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D32 — Runtime control register](/care-link-docs/references/#source-d32).
+
+## Related technical reference
+
+- [Decision and enforcement points](/care-link-docs/security/concepts/enforcement/)
+- [Canonical audit](/care-link-docs/architecture/flows/audit/)

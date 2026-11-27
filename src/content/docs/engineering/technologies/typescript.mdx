@@ -1,0 +1,35 @@
+---
+title: "TypeScript"
+description: "A typed extension of JavaScript used for frontend and shared contract development."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Source binding • TypeScript 5.9.3**
+
+A typed extension of JavaScript used for frontend and shared contract development.
+
+## Selection, placement and operation
+
+TypeScript makes declared shapes, state and component properties explicit. Shared contract bindings support cross-language meaning between the demo frontend and Python services.
+
+Static type checking is useful during builds, while runtime validation remains necessary for incoming network data and persisted records. The domain service, not a TypeScript type, enforces authority.
+
+The demo uses its locked frontend toolchain and contract adapters; exact package version belongs to the manifest/lock snapshot.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-typescript" client:visible />
+
+## Boundary and evidence
+
+Compile-time type safety does not guarantee authorization, semantic correctness or compatibility with an arbitrary runtime payload.
+
+The demo root manifest records the stated version.
+
+Project sources: [D59 — Root web toolchain and dependency manifest](/care-link-docs/references/#source-d59); [D39 — Actor web manifest](/care-link-docs/references/#source-d39); [D56 — Cross-language contract implementation](/care-link-docs/references/#source-d56); [D58 — Demo dependency and tool pins](/care-link-docs/references/#source-d58); [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19).
+- [Official documentation](https://www.typescriptlang.org/docs/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Actor web applications](/care-link-docs/architecture/subsystems/actor-apps/)
+- [Interface contracts and operation catalogue](/care-link-docs/engineering/low-level-design/interfaces/)

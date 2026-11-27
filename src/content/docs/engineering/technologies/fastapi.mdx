@@ -1,0 +1,33 @@
+---
+title: "FastAPI"
+description: "An ASGI-oriented Python framework for typed HTTP services."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Source binding • FastAPI 0.162.2**
+
+An ASGI-oriented Python framework for typed HTTP services.
+
+## Selection, placement and operation
+
+The design selects FastAPI for named service operations, typed request/response integration and predictable errors. The service adapters map API input to deterministic domain logic rather than exposing persistence directly.
+
+Contract validation separates malformed input, authorization, domain transitions and outcomes. Core/Data own scope and business semantics; generated OpenAPI alone does not enforce them.
+
+The pinned Python lock records FastAPI 0.162.2 at the reviewed source; deployed compatibility is candidate-specific.
+
+## Visual reference
+
+<DiagramViewer diagramId="product-fastapi" client:visible />
+
+## Boundary and evidence
+
+An API framework does not replace authorization, persistence boundaries or independent review.
+
+Project sources: [D18 — Module and process LLD](/care-link-docs/references/#source-d18); [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19); [D38 — Locked Python dependencies](/care-link-docs/references/#source-d38); [D41 — Core implementation overview](/care-link-docs/references/#source-d41).
+- [Official documentation](https://fastapi.tiangolo.com/) — reference reviewed November 27, 2026. The project lock/candidate, not the current vendor documentation, determines the binding version.
+
+## Related technical reference
+
+- [Interface contracts and operation catalogue](/care-link-docs/engineering/low-level-design/interfaces/)
+- [Deterministic service core](/care-link-docs/architecture/subsystems/core/)

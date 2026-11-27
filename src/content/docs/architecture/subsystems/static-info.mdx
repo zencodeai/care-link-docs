@@ -1,0 +1,32 @@
+---
+title: "Independent static information"
+description: "The static service publishes reviewed information without depending on optional AI or business persistence."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design and implementation mapping • scoped evidence**
+
+The static service publishes reviewed information without depending on optional AI or business persistence.
+
+## Responsibilities and integrations
+
+Content publication is governed separately from private actor access. It consumes a reviewed content artifact, rather than generating crisis information dynamically.
+
+Static reads have no request-time business-store, model or policy dependency. A missing or incompatible reviewed publication is an explicit unavailable state.
+
+It is distinct from authenticated minimal help, human connection and the CARE-Link documentation portal itself.
+
+## Visual reference
+
+<DiagramViewer diagramId="continuity" client:visible />
+
+## Boundary and evidence
+
+A static page cannot represent service availability or guaranteed connection; whole-host loss is a residual.
+
+Project sources: [D47 — Static information implementation](/care-link-docs/references/#source-d47); [D2 — Demo architecture and context](/care-link-docs/references/#source-d2); [D16 — Reliability and operations design](/care-link-docs/references/#source-d16); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29).
+
+## Related technical reference
+
+- [Reliability and continuity](/care-link-docs/assurance/continuity/)
+- [Manual continuity and fallback](/care-link-docs/architecture/flows/degradation/)

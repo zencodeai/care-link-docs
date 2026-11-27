@@ -1,0 +1,32 @@
+---
+title: "Authorization and access scope"
+description: "Authorization binds identity to current resource, action, purpose and information scope."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Authorization binds identity to current resource, action, purpose and information scope.
+
+## Technical explanation
+
+Role establishes a broad responsibility; ownership or assignment narrows the reachable subject. Consent and sharing define what fields may be used for a specific purpose.
+
+Decision and enforcement points distinguish a permitted scoped command from a rejected, stale, or unavailable one. Protected data projections are restricted to the actual authority.
+
+Current revocation and takeover create changes in authority; cached views or previous decisions do not become fresh permission.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+Authentication or an old allowed action never grants unrestricted access.
+
+Project sources: [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1); [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D20 — Identity and workload trust LLD](/care-link-docs/references/#source-d20); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11).
+
+## Related technical reference
+
+- [Consent governance](/care-link-docs/governance/concepts/consent-governance/)
+- [Consent and sharing authorization](/care-link-docs/architecture/flows/consent/)

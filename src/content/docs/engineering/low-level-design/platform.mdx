@@ -1,0 +1,32 @@
+---
+title: "Platform engineering"
+description: "Deployment engineering maps container and host responsibilities to scoped operations."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Deployment engineering maps container and host responsibilities to scoped operations.
+
+## Technical explanation
+
+The local design selects Docker/Kubernetes and a separately composed host boundary for model, help/static and recovery. Source packaging, identity, readiness, storage and configuration are independently verified.
+
+Operational responsibilities include workload trust, service admission, protected persistence and coherent recovery. Shared host constraints are explicit.
+
+Protected candidate qualification documents actual observations; technical artifacts do not imply unrestricted public ingress or ongoing deployment health.
+
+## Visual reference
+
+<DiagramViewer diagramId="deployment" client:visible />
+
+## Boundary and evidence
+
+Do not publish private topology addresses, credentials or operational access material.
+
+Project sources: [D28 — Deployment and configuration LLD](/care-link-docs/references/#source-d28); [D12 — Deployment and delivery architecture](/care-link-docs/references/#source-d12); [D49 — Protected Kubernetes workload trust composition](/care-link-docs/references/#source-d49); [D55 — Deployment qualification handoff](/care-link-docs/references/#source-d55); [D6 — Integrated synthetic candidate handoff](/care-link-docs/references/#source-d6).
+
+## Related technical reference
+
+- [Deployment architecture](/care-link-docs/architecture/views/deployment/)
+- [Kubernetes](/care-link-docs/engineering/technologies/kubernetes/)

@@ -1,0 +1,33 @@
+---
+title: "Security monitoring and response"
+description: "Security events support accountable response without granting new access."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Security events support accountable response without granting new access.
+
+## Technical explanation
+
+Monitoring observes scoped errors, control signals and health. Review roles have distinct access and attribution; redacted signals avoid turning telemetry into a repository of private conversation content.
+
+Containment and restriction changes are deterministic, governed actions, not actions inferred from a severity score.
+
+Evidence distinguishes detection, review, response and observed recovery; unavailable data is marked unknown.
+
+## Visual reference
+
+<DiagramViewer diagramId="trust" client:visible />
+
+## Boundary and evidence
+
+Observation alone does not establish prevention, authorization or successful remediation.
+
+Project sources: [D3 — Security and governance design](/care-link-docs/references/#source-d3); [D25 — Runtime security and governance LLD](/care-link-docs/references/#source-d25); [D29 — Continuity and operations LLD](/care-link-docs/references/#source-d29); [D51 — Runtime controls requirements](/care-link-docs/references/#source-d51).
+
+## Related technical reference
+
+- [Jobs and operational telemetry](/care-link-docs/architecture/subsystems/jobs-telemetry/)
+- [Audit and accountability](/care-link-docs/governance/concepts/audit-accountability/)
+- [Assurance evidence and coverage](/care-link-docs/assurance/evidence/)

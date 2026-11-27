@@ -1,0 +1,35 @@
+---
+title: "Authorized follow-up"
+description: "Represent continuation as a distinct owned workflow."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+import FlowSteps from '@/components/diagrams/FlowSteps.astro';
+
+**Design reference • candidate evidence separate**
+
+Represent continuation as a distinct owned workflow.
+
+## Data and authority flow
+
+**Information and ownership.** Follow-up service owns schedule and observed outcomes; contact consent is distinct from initial intake.
+
+### Interaction steps
+
+<FlowSteps diagramId="flow-follow-up" />
+
+**Alternative outcomes.** No contact is presumed when permission is absent, service unavailable or outcome unknown.
+
+## Visual reference
+
+<DiagramViewer diagramId="flow-follow-up" client:visible />
+
+## Boundary and evidence
+
+Expected design behavior; exact UI and candidate evidence are scoped. No live service effects are implied.
+
+Project sources: [D13 — Service workflows high-level design](/care-link-docs/references/#source-d13); [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D23 — Consent, directory and referral LLD](/care-link-docs/references/#source-d23); [D1 — Actors, permissions and workflows](/care-link-docs/references/#source-d1).
+
+## Related technical reference
+
+- [Service orchestration](/care-link-docs/architecture/views/orchestration/)
+- [Consent governance](/care-link-docs/governance/concepts/consent-governance/)

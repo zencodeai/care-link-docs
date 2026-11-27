@@ -1,0 +1,34 @@
+---
+title: "Interface contracts and operation catalogue"
+description: "Contracts define what information and responsibility cross a component boundary."
+---
+import EngineeringRegistry from '@/components/reference/EngineeringRegistry.tsx';
+
+**Design reference • candidate evidence separate**
+
+Contracts define what information and responsibility cross a component boundary.
+
+## Technical explanation
+
+The LLD includes OpenAPI, shared definitions, operation ownership, state machines and fixtures. Cross-language adapters validate the named forms; actor UI and domain services share semantic types.
+
+Commands identify actor purpose and expected state; projections return scoped data. Contract/state/version references support compatibility and clear failure meanings.
+
+A structurally accepted request may still be denied for current authority or domain state. Schema validation and authorization are separate verification concerns.
+
+## Operation ownership registry
+
+Browse all 206 design operation identifiers, request and response model names, state owner and producer/consumer responsibilities. These are semantic design records, not live endpoints; private routes, credentials and authorization configuration are not included.
+
+<EngineeringRegistry kind="operations" client:visible />
+
+## Boundary and evidence
+
+Published reference avoids private operational addresses and restricted runtime contract detail; authoritative exact specifications remain in source.
+
+Project sources: [D19 — Contract and protocol LLD](/care-link-docs/references/#source-d19); [D34 — Contract operation ownership](/care-link-docs/references/#source-d34); [D56 — Cross-language contract implementation](/care-link-docs/references/#source-d56); [D30 — Verification and traceability LLD](/care-link-docs/references/#source-d30).
+
+## Related technical reference
+
+- [Integration architecture](/care-link-docs/architecture/views/integration/)
+- [FastAPI](/care-link-docs/engineering/technologies/fastapi/)

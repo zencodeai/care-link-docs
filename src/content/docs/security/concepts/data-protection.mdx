@@ -1,0 +1,33 @@
+---
+title: "Protected persistence and information custody"
+description: "Security concerns both data confidentiality and the integrity of authoritative state."
+---
+import DiagramViewer from '@/components/diagrams/DiagramViewer.tsx';
+
+**Design reference • candidate evidence separate**
+
+Security concerns both data confidentiality and the integrity of authoritative state.
+
+## Technical explanation
+
+Distinct identity and business ownership minimizes broad custody. Scoped queries/projections expose only applicable information; canonical audit records decision metadata and outcomes without routinely copying full business content.
+
+Local persistence can bind accepted transitions and audit consistently. Encryption and key custody are distinct from authorization and retention.
+
+Backup and recovery restrictions remain current independently from restored values, so old state does not silently regain access.
+
+## Visual reference
+
+<DiagramViewer diagramId="data" client:visible />
+
+## Boundary and evidence
+
+A database or encrypted artifact does not prove deletion, privacy compliance or whole-host resilience.
+
+Project sources: [D11 — Data and audit architecture](/care-link-docs/references/#source-d11); [D21 — Physical data and transactions LLD](/care-link-docs/references/#source-d21); [D26 — Audit, rights and analytics LLD](/care-link-docs/references/#source-d26); [D48 — Recovery control implementation](/care-link-docs/references/#source-d48).
+
+## Related technical reference
+
+- [Information and data architecture](/care-link-docs/architecture/views/data-architecture/)
+- [Privacy, data rights and consent](/care-link-docs/assurance/privacy/)
+- [PostgreSQL](/care-link-docs/engineering/technologies/postgresql/)
