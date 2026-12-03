@@ -456,7 +456,7 @@
       "path": "doc/LLD/contracts/definitions.schema.json"
     }
   ],
-  "scope": "Read-only tracked source snapshot; source paths not published. Publication audience not yet confirmed.",
+  "scope": "Read-only tracked source snapshot; the source ledger links to pinned files on GitHub. Repository access permissions remain unchanged.",
   "repositories": {
     "model": "https://github.com/zencodeai/care-link",
     "demo": "https://github.com/zencodeai/care-link-demo"

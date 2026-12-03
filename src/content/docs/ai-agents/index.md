@@ -33,4 +33,4 @@ The dedicated [AI security reference](security/) covers the trust and threat mod
 
 The model cannot grant consent, change live policy, choose an unauthorized recipient or approve its own work. Local synthetic worker-summary qualification and later integrated candidate evidence are scoped; they do not establish clinical applicability. No prompt or model is claimed to eliminate all risks.
 
-Sources D4, D5, D10, D6. [Worker workflow](../use/#summary) · [Validation](../validate/) · [Governance](../governance/)
+Sources D4, D5, D10, D6. [Worker workflow](../use/#summary) · [Governance](../governance/)

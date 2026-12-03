@@ -43,7 +43,7 @@ Configured project URL: https://payzensecurity.ca/care-link-docs/ (organizationâ
 | / (Discover) | Landing, audience cards, concept introduction, project comparison, limits | DOC-01,02 |
 | /features/ | Feature and role explorers, status, responsibilities, links | DOC-03,04 |
 | /use/ | Role-specific usage guide, workflow explorer, help/limitations | DOC-05 |
-| /validate/ | Scenario finder, scenario runner, report export, validation interpretation | DOC-06,17 |
+| /validate/ (retired 2026-12-03) | Manual validation page removed from the published portal at the userâ€™s request; original design and internal validation records retained. | DOC-06,17 (historical) |
 | /projects/care-link/ | Technical model, authority/invariants, evidence and binding context | DOC-07 |
 | /projects/care-link-demo/ | Technical overview, source/realization boundaries | DOC-08 |
 | /security/ | Security model, trust relationships, control/evidence references | DOC-09 |

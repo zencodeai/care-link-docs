@@ -13,7 +13,7 @@
     ]
   },
   {
-    "label": "Use & validate",
+    "label": "Use the system",
     "items": [
       {
         "label": "Roles and features",
@@ -22,10 +22,6 @@
       {
         "label": "Usage workflows",
         "slug": "use"
-      },
-      {
-        "label": "Manual validation",
-        "slug": "validate"
       }
     ]
   },

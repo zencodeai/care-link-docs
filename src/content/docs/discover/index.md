@@ -8,15 +8,13 @@ When someone is experiencing a mental health or substance use crisis, finding th
 
 ## Our inspiration: community-led crisis response in Ottawa
 
-CARE-Link is inspired by the work of **[Liz Wigfull](https://www.ottawagcmha.ca/about)** and the [Ottawa Guiding Council for Mental Health and Addictions](https://www.ottawagcmha.ca/). Liz's contribution to the Council's work, including its community engagement and crisis-response strategy, is an important inspiration for this project.
+CARE-Link draws inspiration from community-led efforts in Ottawa to improve how people experiencing mental health or substance use crises can access compassionate, appropriate support.
 
-The Council was established in 2021 to examine gaps in Ottawa's mental health and substance use crisis response. Its approach brought together community perspectives, service providers, research and people with lived and living experience to inform recommendations for more compassionate, accessible and culturally responsive support.
+These approaches recognize the importance of listening to people with lived and living experience, involving caregivers and frontline service providers, and understanding the different needs of the communities they serve. They emphasize accessible, culturally responsive care and alternatives to police-led crisis responses.
 
-Its [report and strategy, *Transforming Mental Health and Substance Use Crisis Response in Ottawa*](https://www.ottawagcmha.ca/report), describes the community consultation process and the case for alternative crisis response. The Council's work also recognizes the role of family and friends, including [resources developed with caregivers and service providers](https://www.ottawagcmha.ca/caregiver-resources).
+They also recognize that effective support extends beyond the immediate crisis. Helping people navigate available resources, make informed choices and connect with human support can contribute to better continuity of care.
 
-A practical example of community-led innovation is [Alternate Neighbourhood Crisis Response (ANCHOR)](https://www.ottawagcmha.ca/post/anchor-prototype-launched), whose initial 2024 launch demonstrated an alternative, non-police approach to community crisis support.
-
-This work is the inspiration for CARE-Link's independent exploration of how digital tools might support, rather than replace, community-based and human-led services. CARE-Link is not an official Guiding Council or ANCHOR initiative, and does not claim endorsement, partnership or integration with either.
+CARE-Link is an independent exploration of how digital tools might support these principles, complementing community-based and human-led services rather than replacing them.
 
 ## Why CARE-Link?
 
@@ -77,12 +75,4 @@ The demonstrator does not handle real crisis cases, perform clinical triage or t
 - [Compare the two projects](projects/)
 - [Explore the actors and features](../features/)
 - [Follow usage workflows](../use/)
-- [Manually validate a synthetic scenario](../validate/)
 - [Read the architecture](../architecture/)
-
-## Learn more about the inspiration
-
-- [Ottawa Guiding Council for Mental Health and Addictions — official website](https://www.ottawagcmha.ca/)
-- [About the Council and its Secretariat](https://www.ottawagcmha.ca/about)
-- [Community engagement and the Council's journey](https://www.ottawagcmha.ca/our-journey)
-- [Persons with Lived and Living Experience Reference Group](https://www.ottawagcmha.ca/pwlle)
