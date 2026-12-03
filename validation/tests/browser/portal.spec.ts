@@ -5,11 +5,11 @@ test('home, deep links, responsive layout',async({page})=>{
  await page.goto('./architecture/'); await page.getByRole('button',{name:'Bounded agent runtime'}).click(); await expect(page.getByRole('heading',{name:'Bounded agent runtime'})).toBeVisible();
  await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy();
 });
-test('roles, workflow filters, validation persistence',async({page})=>{
+test('roles, workflow filters, removed validation route',async({page})=>{
  await page.goto('./features/');await page.getByLabel('Role',{exact:true}).selectOption('worker');await expect(page.getByRole('heading',{name:'Crisis worker role-player'})).toBeVisible();await expect(page.getByRole('heading',{name:'Carer',exact:true})).toHaveCount(0);
- await page.goto('./validate/');const first=page.getByRole('group',{name:'Step 1'});await first.getByLabel('Pass',{exact:true}).check();await expect(page.getByRole('status').filter({hasText:'1 of 3 steps marked'})).toBeVisible();
- await page.reload();await expect(first.getByLabel('Pass',{exact:true})).toBeChecked();const download=page.waitForEvent('download');await page.getByRole('button',{name:'Download JSON report'}).click();expect((await download).suggestedFilename()).toContain('validation.json');
- await page.getByRole('button',{name:'Reset this scenario'}).click();await expect(first.getByLabel('Not tested',{exact:true})).toBeChecked();
+ await expect(page.locator('a[href$="/validate/"]')).toHaveCount(0);
+ const removed=await page.goto('./validate/');
+ expect(removed?.status()).toBe(404);
 });
 
 import AxeBuilder from '@axe-core/playwright';
@@ -19,7 +19,7 @@ test('search and accessibility',async({page})=>{
  await page.locator('input[type="text"], input[type="search"]').filter({visible:true}).first().fill('governance');
  await expect(page.getByRole('link',{name:/Governance model/i}).first()).toBeVisible({timeout:10000});
  await page.keyboard.press('Escape');
- for(const route of ['./','./features/','./validate/','./architecture/']){
+ for(const route of ['./','./features/','./use/','./architecture/']){
    await page.goto(route);
    const results=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
    expect(results.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);
@@ -29,7 +29,7 @@ test('search and accessibility',async({page})=>{
 test('reader layout and visual snapshots', async ({page},testInfo)=>{
   await page.goto('./'); await page.screenshot({path:testInfo.outputPath('home.png'),fullPage:true});
   await page.goto('./architecture/'); await page.screenshot({path:testInfo.outputPath('architecture.png'),fullPage:true});
-  for (const route of ['./','./discover/','./features/','./use/','./validate/','./projects/care-link/','./projects/care-link-demo/','./architecture/','./security/','./governance/','./ai-agents/','./engineering/','./engineering/low-level-design/','./references/','./references/glossary/']){
+  for (const route of ['./','./discover/','./features/','./use/','./projects/care-link/','./projects/care-link-demo/','./architecture/','./security/','./governance/','./ai-agents/','./engineering/','./engineering/low-level-design/','./references/','./references/glossary/']){
     const response=await page.goto(route); expect(response?.ok() || response?.status()===304, route+': HTTP '+response?.status()).toBeTruthy(); await expect(page.getByRole('heading',{level:1})).toBeVisible();
     await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2)).toBeTruthy();
   }
@@ -37,7 +37,7 @@ test('reader layout and visual snapshots', async ({page},testInfo)=>{
 
 test('dark theme and static reading fallback',async({page,browser,baseURL})=>{
   await page.emulateMedia({colorScheme:'dark'});
-  await page.goto('./validate/');
+  await page.goto('./features/');
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
   expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);

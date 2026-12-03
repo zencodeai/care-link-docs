@@ -15,18 +15,18 @@ A passed check is not a universal safety proof; a candidate qualification is not
 
 ## Source ledger
 
-The technical reference uses stable source IDs. Titles and source revision provenance are published; the exact tracked paths are retained in the non-published source manifest for authorized source readers.
+The technical reference uses stable source IDs. Select a source title to open the exact file on GitHub at the reviewed commit. Both CARE-Link and CARE-Link Demo were verified to be publicly accessible on December 3, 2026.
 
-import catalog from '../../../data/catalog.json';
+import manifest from '../../../../validation/evidence/source-manifest.json';
 
-<div class="cl-note"><strong>Reviewed source snapshot:</strong> {catalog.baseline.reviewed}. Documentation version 0.1.0. Current operational status may differ; consult the authorized candidate's latest handoff.</div>
-<table><thead><tr><th>ID</th><th>Source</th><th>Project</th></tr></thead><tbody>{catalog.sources.map(s=><tr key={s.id} id={'source-'+s.id.toLowerCase()}><td>{s.id}</td><td>{s.title}</td><td>{s.project==='model'?'CARE-Link':'CARE-Link Demo'}</td></tr>)}</tbody></table>
+<div class="cl-note"><strong>Reviewed source snapshot:</strong> {manifest.baseline.reviewed}. Documentation version 0.1.0. Current operational status may differ; consult the authorized candidate's latest handoff.</div>
+<table tabIndex={0} aria-label="Pinned source ledger"><thead><tr><th scope="col">ID</th><th scope="col">Source</th><th scope="col">Project</th></tr></thead><tbody>{manifest.sources.map(s=><tr key={s.id} id={'source-'+s.id.toLowerCase()}><td>{s.id}</td><td><a href={manifest.repositories[s.project==='model'?'model':'demo']+'/blob/'+manifest.baseline[s.project==='model'?'model':'demo']+'/'+s.path.split('/').map(encodeURIComponent).join('/')}>{s.title}</a></td><td>{s.project==='model'?'CARE-Link':'CARE-Link Demo'}</td></tr>)}</tbody></table>
 
 **Revision references**
 
-- CARE-Link: `7ede3b722a63fac860dd830ef5ea09aae135913e`
-- CARE-Link Demo: `a8521139e1f2eac02d69cef68d13c446eb810d92`
+- CARE-Link: <a href={manifest.repositories.model+'/commit/'+manifest.baseline.model}><code>{manifest.baseline.model}</code></a>
+- CARE-Link Demo: <a href={manifest.repositories.demo+'/commit/'+manifest.baseline.demo}><code>{manifest.baseline.demo}</code></a>
 
-Full source locations are recorded in the repository's non-published provenance manifest for authorized readers. No raw logs, credentials or untracked research are imported into the documentation build.
+The links are derived from the tracked source manifest and are pinned rather than pointing to a moving branch. The documentation site does not copy the underlying files or change access to either repository.
 
 [Glossary](glossary/) · [Project comparison](../discover/projects/)
